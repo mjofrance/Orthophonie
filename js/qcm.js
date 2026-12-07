@@ -136,6 +136,24 @@ document.addEventListener('DOMContentLoaded', () => {
             updateProgress();
         };
 
+        questionElements.forEach(question => {
+            const textarea = question.querySelector('textarea');
+            const hasOptions = question.querySelector('.option');
+            if (!textarea || hasOptions) return;
+
+            const validateButtons = [...question.querySelectorAll('button')].filter(button => !button.classList.contains('reset-quiz'));
+            validateButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    const explanation = question.querySelector('.explanation');
+                    if (explanation) {
+                        explanation.style.display = 'block';
+                        explanation.removeAttribute('hidden');
+                        markAnswered(question);
+                    }
+                });
+            });
+        });
+
         container.addEventListener('click', event => {
             const option = event.target.closest('.option');
             if (option) {
@@ -154,6 +172,19 @@ document.addEventListener('DOMContentLoaded', () => {
             const question = validateButton.closest('.question');
             if (!question) return;
 
+            // Réponses ouvertes / QROC : affiche toujours la correction la plus proche.
+            const textarea = question.querySelector('textarea');
+            const hasOptions = question.querySelector('.option');
+            if (textarea && !hasOptions) {
+                const explanation = question.querySelector('.explanation');
+                if (explanation) {
+                    explanation.style.display = 'block';
+                    explanation.removeAttribute('hidden');
+                    markAnswered(question);
+                }
+                return;
+            }
+
             if (validateButton.dataset.correctAnswers) {
                 const answers = JSON.parse(validateButton.dataset.correctAnswers);
                 const explanationId = validateButton.dataset.explanationId;
@@ -166,12 +197,12 @@ document.addEventListener('DOMContentLoaded', () => {
                 return;
             }
 
-            // Questionnaire à saisie libre / QROC.
-            const textarea = question.querySelector('textarea');
+            // Fallback universel pour les anciens boutons QROC.
             if (textarea) {
                 const explanation = question.querySelector('.explanation');
                 if (explanation) {
                     explanation.style.display = 'block';
+                    explanation.removeAttribute('hidden');
                     markAnswered(question);
                 }
             }
