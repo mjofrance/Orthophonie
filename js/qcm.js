@@ -14,7 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         const homeLinks = document.querySelectorAll('.home-link');
         homeLinks.forEach(link => {
-            link.href = '../../index.html';
+            link.href = 'https://mjofrance.github.io/Orthophonie/';
             link.setAttribute('aria-label', "Retour à l'accueil");
         });
 
