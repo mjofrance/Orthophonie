@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Grand QCM : Phonation et Deglutition</title>
     <link rel="stylesheet" href="../css/styles.css">
+    <script src="../js/qcm.js" defer></script>
 </head>
 <body>
     <div class="container">
@@ -1043,7 +1044,7 @@
 
         <div class="question">
             <h3>69- Chez l'enfant, la muqueuse des cordes vocales est :</h3>
-            <div class="options">
+            <div class="options>
                 <div class="option" onclick="toggleSelection(this)">A. Très épaisse et fibreuse</div>
                 <div class="option" onclick="toggleSelection(this)">B. Indifférenciée (pas de structure en couches distinctes)</div>
                 <div class="option" onclick="toggleSelection(this)">C. Identique à celle de l'adulte</div>
@@ -1641,7 +1642,7 @@
             <button type="button" onclick="validateMultipleAnswer(108, ['B'])">Valider</button>
             <div class="explanation" id="explanation108">
                 <div class="result">Bonne réponse : B</div>
-                <p>Le muscle crico-aryténoïdien postérieur (CAP) est le seul muscle dilatateur de la glotte (muscle respiratoire).</p>
+                [cite_start]<p>Le muscle crico-aryténoïdien postérieur (CAP) est le seul muscle dilatateur de la glotte (muscle respiratoire).</p>
             </div>
         </div>
 
@@ -1756,7 +1757,7 @@
                 <div class="option" onclick="toggleSelection(this)">A. Le nerf laryngé inférieur (récurrent)</div>
                 <div class="option" onclick="toggleSelection(this)">B. Le nerf laryngé supérieur (NLS)</div>
                 <div class="option" onclick="toggleSelection(this)">C. Le nerf hypoglosse</div>
-                <div class="option" onclick="toggleSelection(this)">D. Le nerf glossopharyngien</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le nerf facial</div>
             </div>
             <button type="button" onclick="validateMultipleAnswer(116, ['B'])">Valider</button>
             <div class="explanation" id="explanation116">
@@ -1821,7 +1822,7 @@
             <button type="button" onclick="validateMultipleAnswer(120, ['A'])">Valider</button>
             <div class="explanation" id="explanation120">
                 <div class="result">Bonne réponse : A</div>
-                <p>L'épiglotte est rattachée par sa partie inférieure (pétiole) à l'angle rentrant du thyroïde.</p>
+                <p>L'épiglotte est rattachée par sa partie inférieure (pétiole) à l'angle rentrant du thyroïde par ce ligament.</p>
             </div>
         </div>
 
@@ -2263,7 +2264,7 @@
         </div>
 
         <div class="question">
-            <h3>150- Quel est le rôle global du pharynx ?</h3>
+            <h3>150- Quel est le rôle global du pharynx lors de la déglutition ?</h3>
             <div class="options">
                 <div class="option" onclick="toggleSelection(this)">A. Uniquement la phonation</div>
                 <div class="option" onclick="toggleSelection(this)">B. Un carrefour aéro-digestif impliqué dans la respiration, la déglutition et la phonation</div>
@@ -2384,10 +2385,6 @@
             </div>
         </div>
 
-        <div class="explanation" id="explanation158">
-            <div class="result">Bonne réponse : C</div>
-            <p>Le muscle crico-aryténoïdien postérieur (CAP) est le seul muscle capable d'écarter les cordes vocales pour la respiration.</p>
-        </div>
         <div class="question">
             <h3>158- Quel muscle est l'unique dilatateur de la glotte (ouvreur) ?</h3>
             <div class="options">
@@ -2635,800 +2632,1455 @@
             <button type="button" onclick="validateMultipleAnswer(174, ['B'])">Valider</button>
             <div class="explanation" id="explanation174">
                 <div class="result">Bonne réponse : B</div>
-                <p>C'est le point d'attache antérieur commun des deux cordes vocales sur le cartilage thyroïde.</p>
+                <p>C'est le point d'attache antérieur commun des deux cordes vocales sur le cartilage thyroïdien.</p>
             </div>
         </div>
 
         <div class="question">
-            <h3>175- Le nerf laryngé supérieur traverse quelle structure pour entrer dans le larynx ?</h3>
+            <h3>175- Quel muscle est le principal abducteur (ouvreur) des plis vocaux ?</h3>
             <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Le cartilage cricoïde</div>
-                <div class="option" onclick="toggleSelection(this)">B. La membrane thyro-hyoïdienne</div>
-                <div class="option" onclick="toggleSelection(this)">C. Le muscle thyro-hyoïdien</div>
-                <div class="option" onclick="toggleSelection(this)">D. L'espace entre deux anneaux trachéaux</div>
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle crico-aryténoïdien latéral</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle thyro-aryténoïdien</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle crico-aryténoïdien postérieur (CAP)</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle inter-aryténoïdien</div>
             </div>
-            <button type="button" onclick="validateMultipleAnswer(175, ['B'])">Valider</button>
+            <button type="button" onclick="validateMultipleAnswer(175, ['C'])">Valider</button>
             <div class="explanation" id="explanation175">
-                <div class="result">Bonne réponse : B</div>
-                <p>Sa branche interne perfore la membrane thyro-hyoïdienne accompagnée de l'artère laryngée supérieure.</p>
+                <div class="result">Bonne réponse : C</div>
+                [cite_start]<p>Le muscle crico-aryténoïdien postérieur (CAP) est le seul muscle abducteur des plis vocaux[cite: 2688, 2691].</p>
             </div>
         </div>
-		
-		<h2 class="section-title">Partie 8 : Physiologie et troubles de la déglutition</h2>
 
         <div class="question">
-            <h3>176- Quelle est la définition de la déglutition ?</h3>
+            <h3>176- Quelle est la longueur approximative de la trachée chez l'adulte ?</h3>
             <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Le broyage des aliments par les dents</div>
-                <div class="option" onclick="toggleSelection(this)">B. Le passage des aliments de la cavité buccale jusqu'à l'estomac</div>
-                <div class="option" onclick="toggleSelection(this)">C. L'absorption des nutriments dans l'intestin</div>
-                <div class="option" onclick="toggleSelection(this)">D. La production de salive par les glandes parotides</div>
+                <div class="option" onclick="toggleSelection(this)">A. 5 cm</div>
+                <div class="option" onclick="toggleSelection(this)">B. 12 cm</div>
+                <div class="option" onclick="toggleSelection(this)">C. 20 cm</div>
+                <div class="option" onclick="toggleSelection(this)">D. 25 cm</div>
             </div>
             <button type="button" onclick="validateMultipleAnswer(176, ['B'])">Valider</button>
             <div class="explanation" id="explanation176">
                 <div class="result">Bonne réponse : B</div>
-                <p>La déglutition est le processus physiologique permettant le transport du bol alimentaire de la bouche à l'estomac.</p>
+                <p>La trachée mesure environ 12 cm de long[cite: 2965].</p>
             </div>
         </div>
 
         <div class="question">
-            <h3>177- Combien de fois par jour déglutit-on en moyenne ?</h3>
+            <h3>177- Quelle est la définition de la phonation ?</h3>
             <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Environ 100 fois</div>
-                <div class="option" onclick="toggleSelection(this)">B. Entre 600 et 1000 fois</div>
-                <div class="option" onclick="toggleSelection(this)">C. Exactement 2000 fois</div>
-                <div class="option" onclick="toggleSelection(this)">D. Seulement pendant les repas</div>
+                <div class="option" onclick="toggleSelection(this)">A. La transformation de la voix en parole porteuse de sens</div>
+                <div class="option" onclick="toggleSelection(this)">B. L'ensemble des phénomènes concourant à la production d'un son par les organes de la voix</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le mouvement des articulateurs pour créer des consonnes</div>
+                <div class="option" onclick="toggleSelection(this)">D. La mastication et la déglutition du bol alimentaire</div>
             </div>
             <button type="button" onclick="validateMultipleAnswer(177, ['B'])">Valider</button>
             <div class="explanation" id="explanation177">
                 <div class="result">Bonne réponse : B</div>
-                <p>On déglutit environ 600 à 1000 fois par 24 heures, dont une grande partie de façon inconsciente pour évacuer la salive.</p>
+                <p>La phonation est l'ensemble des phénomènes concourant à la production d'un son, tandis que l'articulation transforme ce son en parole[cite: 1704, 2974, 2976].</p>
             </div>
         </div>
 
         <div class="question">
-            <h3>178- Quelles sont les trois phases de la déglutition ?</h3>
+            <h3>178- Quel muscle masticateur est un puissant élévateur de la mandibule (fermeture) ?</h3>
             <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Buccale, Pharyngée, Œsophagienne</div>
-                <div class="option" onclick="toggleSelection(this)">B. Orale, Laryngée, Trachéale</div>
-                <div class="option" onclick="toggleSelection(this)">C. Masticatoire, Salivaire, Gastrique</div>
-                <div class="option" onclick="toggleSelection(this)">D. Nasale, Buccale, Pharyngée</div>
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle ptérygoïdien latéral</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle génio-hyoïdien</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle masséter</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle digastrique</div>
             </div>
-            <button type="button" onclick="validateMultipleAnswer(178, ['A'])">Valider</button>
+            <button type="button" onclick="validateMultipleAnswer(178, ['C'])">Valider</button>
             <div class="explanation" id="explanation178">
-                <div class="result">Bonne réponse : A</div>
-                <p>La déglutition se décompose en une phase buccale (volontaire), une phase pharyngée (réflexe) et une phase œsophagienne (involontaire).</p>
+                <div class="result">Bonne réponse : C</div>
+                <p>Le muscle masséter est un muscle élévateur qui ferme la mandibule[cite: 3016, 3017, 3022].</p>
             </div>
         </div>
 
         <div class="question">
-            <h3>179- Quel est le rôle du voile du palais lors de la phase pharyngée ?</h3>
+            <h3>179- Par quel nerf sont innervés les muscles masticateurs ?</h3>
             <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Pousser les aliments vers les dents</div>
-                <div class="option" onclick="toggleSelection(this)">B. S'élever pour isoler les fosses nasales (fermeture du rhinopharynx)</div>
-                <div class="option" onclick="toggleSelection(this)">C. S'abaisser pour bloquer la langue</div>
-                <div class="option" onclick="toggleSelection(this)">D. Sécréter des enzymes digestives</div>
+                <div class="option" onclick="toggleSelection(this)">A. Le nerf facial (VII)</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le nerf trijumeau (V)</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le nerf vague (X)</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le nerf accessoire (XI)</div>
             </div>
             <button type="button" onclick="validateMultipleAnswer(179, ['B'])">Valider</button>
             <div class="explanation" id="explanation179">
                 <div class="result">Bonne réponse : B</div>
-                <p>L'élévation du voile évite le reflux des aliments ou des liquides vers le nez (reflux nasal).</p>
+                <p>Les muscles masticateurs sont innervés par le nerf trijumeau (V)[cite: 3015].</p>
             </div>
         </div>
 
         <div class="question">
-            <h3>180- Qu'est-ce qu'une "fausse route" ?</h3>
-            <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Un aliment qui reste coincé dans les dents</div>
-                <div class="option" onclick="toggleSelection(this)">B. Le passage d'aliments dans les voies aériennes (larynx/trachée)</div>
-                <div class="option" onclick="toggleSelection(this)">C. Une digestion trop lente dans l'estomac</div>
-                <div class="option" onclick="toggleSelection(this)">D. Un hoquet persistant</div>
-            </div>
-            <button type="button" onclick="validateMultipleAnswer(180, ['B'])">Valider</button>
-            <div class="explanation" id="explanation180">
-                <div class="result">Bonne réponse : B</div>
-                <p>La fausse route survient lorsque les mécanismes de protection du larynx échouent, laissant pénétrer le bolus dans l'arbre respiratoire.</p>
-            </div>
-        </div>
-
-        <div class="question">
-            <h3>181- Quel cartilage s'abaisse pour protéger l'entrée du larynx ?</h3>
-            <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Le cartilage cricoïde</div>
-                <div class="option" onclick="toggleSelection(this)">B. L'épiglotte</div>
-                <div class="option" onclick="toggleSelection(this)">C. Le cartilage thyroïde</div>
-                <div class="option" onclick="toggleSelection(this)">D. Les aryténoïdes</div>
-            </div>
-            <button type="button" onclick="validateMultipleAnswer(181, ['B'])">Valider</button>
-            <div class="explanation" id="explanation181">
-                <div class="result">Bonne réponse : B</div>
-                <p>L'épiglotte bascule vers l'arrière et le bas pour recouvrir l'aditus laryngé pendant le passage du bol alimentaire.</p>
-            </div>
-        </div>
-
-        <div class="question">
-            <h3>182- La dysphagie est définie comme :</h3>
-            <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Une perte de goût</div>
-                <div class="option" onclick="toggleSelection(this)">B. Une sensation de gêne ou d'obstacle à la déglutition</div>
-                <div class="option" onclick="toggleSelection(this)">C. Une douleur aux oreilles</div>
-                <div class="option" onclick="toggleSelection(this)">D. Une difficulté à articuler les mots</div>
-            </div>
-            <button type="button" onclick="validateMultipleAnswer(182, ['B'])">Valider</button>
-            <div class="explanation" id="explanation182">
-                <div class="result">Bonne réponse : B</div>
-                <p>La dysphagie est le terme médical désignant les troubles de la déglutition.</p>
-            </div>
-        </div>
-
-        <div class="question">
-            <h3>183- Quel nerf crânien contrôle la motricité de la langue ?</h3>
-            <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Le nerf trijumeau (V)</div>
-                <div class="option" onclick="toggleSelection(this)">B. Le nerf hypoglosse (XII)</div>
-                <div class="option" onclick="toggleSelection(this)">C. Le nerf facial (VII)</div>
-                <div class="option" onclick="toggleSelection(this)">D. Le nerf vague (X)</div>
-            </div>
-            <button type="button" onclick="validateMultipleAnswer(183, ['B'])">Valider</button>
-            <div class="explanation" id="explanation183">
-                <div class="result">Bonne réponse : B</div>
-                <p>Le nerf XII est le nerf moteur pur de la langue, essentiel pour la préparation du bolus et sa propulsion.</p>
-            </div>
-        </div>
-
-        <div class="question">
-            <h3>184- Qu'est-ce que la "stase salivaire" dans les sinus piriformes ?</h3>
-            <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Une production excessive de salive</div>
-                <div class="option" onclick="toggleSelection(this)">B. L'accumulation de salive qui n'est pas évacuée vers l'œsophage</div>
-                <div class="option" onclick="toggleSelection(this)">C. Un signe de bonne santé laryngée</div>
-                <div class="option" onclick="toggleSelection(this)">D. Une infection des gencives</div>
-            </div>
-            <button type="button" onclick="validateMultipleAnswer(184, ['B'])">Valider</button>
-            <div class="explanation" id="explanation184">
-                <div class="result">Bonne réponse : B</div>
-                <p>La stase dans les sinus piriformes indique souvent un défaut d'ouverture de la bouche de l'œsophage ou une faiblesse des muscles constricteurs.</p>
-            </div>
-        </div>
-
-        <div class="question">
-            <h3>185- Un signe clinique de fausse route est :</h3>
-            <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Une toux pendant ou après le repas</div>
-                <div class="option" onclick="toggleSelection(this)">B. Un rougissement des joues</div>
-                <div class="option" onclick="toggleSelection(this)">C. Une envie de dormir après manger</div>
-                <div class="option" onclick="toggleSelection(this)">D. Une augmentation de l'appétit</div>
-            </div>
-            <button type="button" onclick="validateMultipleAnswer(185, ['A'])">Valider</button>
-            <div class="explanation" id="explanation185">
-                <div class="result">Bonne réponse : A</div>
-                <p>La toux réflexe est le mécanisme de défense naturel pour expulser un corps étranger des voies aériennes.</p>
-            </div>
-        </div>
-
-        <div class="question">
-            <h3>186- Qu'est-ce que la "voix mouillée" après déglutition ?</h3>
-            <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Une voix très aiguë</div>
-                <div class="option" onclick="toggleSelection(this)">B. Une voix gargouillante suggérant la présence de liquide sur les cordes vocales</div>
-                <div class="option" onclick="toggleSelection(this)">C. Une voix normale</div>
-                <div class="option" onclick="toggleSelection(this)">D. L'incapacité de chanter</div>
-            </div>
-            <button type="button" onclick="validateMultipleAnswer(186, ['B'])">Valider</button>
-            <div class="explanation" id="explanation186">
-                <div class="result">Bonne réponse : B</div>
-                <p>La voix mouillée est un signe d'alerte majeur indiquant que du liquide stagne au niveau du vestibule laryngé ou des cordes vocales.</p>
-            </div>
-        </div>
-
-        <div class="question">
-            <h3>187- Quel muscle permet l'ouverture du sphincter supérieur de l'œsophage ?</h3>
-            <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Le muscle crico-thyroïdien</div>
-                <div class="option" onclick="toggleSelection(this)">B. Le muscle crico-pharyngien (après relâchement)</div>
-                <div class="option" onclick="toggleSelection(this)">C. Le muscle masséter</div>
-                <div class="option" onclick="toggleSelection(this)">D. Le muscle orbiculaire</div>
-            </div>
-            <button type="button" onclick="validateMultipleAnswer(187, ['B'])">Valider</button>
-            <div class="explanation" id="explanation187">
-                <div class="result">Bonne réponse : B</div>
-                <p>L'ouverture de l'œsophage nécessite le relâchement du muscle crico-pharyngien conjugué à l'ascension du larynx.</p>
-            </div>
-        </div>
-
-        <div class="question">
-            <h3>188- La phase buccale de la déglutition est :</h3>
-            <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Exclusivement réflexe</div>
-                <div class="option" onclick="toggleSelection(this)">B. Volontaire et sous contrôle cortical</div>
-                <div class="option" onclick="toggleSelection(this)">C. Très rapide (moins de 0,1 seconde)</div>
-                <div class="option" onclick="toggleSelection(this)">D. Absente chez le nouveau-né</div>
-            </div>
-            <button type="button" onclick="validateMultipleAnswer(188, ['B'])">Valider</button>
-            <div class="explanation" id="explanation188">
-                <div class="result">Bonne réponse : B</div>
-                <p>C'est la seule phase que nous pouvons contrôler consciemment (mastication, formation du bolus).</p>
-            </div>
-        </div>
-
-        <div class="question">
-            <h3>189- Quel examen permet de visualiser la déglutition de façon dynamique par rayons X ?</h3>
-            <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. L'IRM cérébrale</div>
-                <div class="option" onclick="toggleSelection(this)">B. La vidéofluoroscopie (ou radio-cinéma de déglutition)</div>
-                <div class="option" onclick="toggleSelection(this)">C. L'audiométrie</div>
-                <div class="option" onclick="toggleSelection(this)">D. La spirométrie</div>
-            </div>
-            <button type="button" onclick="validateMultipleAnswer(189, ['B'])">Valider</button>
-            <div class="explanation" id="explanation189">
-                <div class="result">Bonne réponse : B</div>
-                <p>La vidéofluoroscopie est l'examen de référence pour analyser les temps buccaux, pharyngés et détecter les fausses routes.</p>
-            </div>
-        </div>
-
-        <div class="question">
-            <h3>190- Qu'est-ce que l'odynophagie ?</h3>
-            <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Une peur d'avaler</div>
-                <div class="option" onclick="toggleSelection(this)">B. Une douleur provoquée par la déglutition</div>
-                <div class="option" onclick="toggleSelection(this)">C. Une déglutition trop bruyante</div>
-                <div class="option" onclick="toggleSelection(this)">D. Une sensation de bouche sèche</div>
-            </div>
-            <button type="button" onclick="validateMultipleAnswer(190, ['B'])">Valider</button>
-            <div class="explanation" id="explanation190">
-                <div class="result">Bonne réponse : B</div>
-                <p>L'odynophagie est souvent liée à une inflammation de la muqueuse pharyngée ou œsophagienne.</p>
-            </div>
-        </div>
-
-        <div class="question">
-            <h3>191- Le centre de contrôle neurologique de la déglutition se situe dans :</h3>
-            <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Le cervelet</div>
-                <div class="option" onclick="toggleSelection(this)">B. Le tronc cérébral (bulbe rachidien)</div>
-                <div class="option" onclick="toggleSelection(this)">C. Le lobe occipital</div>
-                <div class="option" onclick="toggleSelection(this)">D. La moelle épinière lombaire</div>
-            </div>
-            <button type="button" onclick="validateMultipleAnswer(191, ['B'])">Valider</button>
-            <div class="explanation" id="explanation191">
-                <div class="result">Bonne réponse : B</div>
-                <p>Le tronc cérébral contient les noyaux des nerfs crâniens et les centres réflexes de la déglutition.</p>
-            </div>
-        </div>
-
-        <div class="question">
-            <h3>192- Quelle texture est généralement la plus difficile à gérer en cas de trouble neurologique ?</h3>
-            <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Les purées lisses</div>
-                <div class="option" onclick="toggleSelection(this)">B. Les liquides (eau)</div>
-                <div class="option" onclick="toggleSelection(this)">C. Les yaourts</div>
-                <div class="option" onclick="toggleSelection(this)">D. Le pain de mie</div>
-            </div>
-            <button type="button" onclick="validateMultipleAnswer(192, ['B'])">Valider</button>
-            <div class="explanation" id="explanation192">
-                <div class="result">Bonne réponse : B</div>
-                <p>Les liquides sont rapides et difficiles à contrôler, ils requièrent une fermeture laryngée très réactive.</p>
-            </div>
-        </div>
-
-        <div class="question">
-            <h3>193- Quel muscle est l'élévateur principal de la mandibule lors de la mastication ?</h3>
-            <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Le buccinateur</div>
-                <div class="option" onclick="toggleSelection(this)">B. Le masséter</div>
-                <div class="option" onclick="toggleSelection(this)">C. Le risorius</div>
-                <div class="option" onclick="toggleSelection(this)">D. Le platysma</div>
-            </div>
-            <button type="button" onclick="validateMultipleAnswer(193, ['B'])">Valider</button>
-            <div class="explanation" id="explanation193">
-                <div class="result">Bonne réponse : B</div>
-                <p>Le masséter est l'un des muscles masticateurs les plus puissants pour fermer la mâchoire.</p>
-            </div>
-        </div>
-
-        <div class="question">
-            <h3>194- Qu'est-ce qu'une fausse route "silencieuse" ?</h3>
-            <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Une fausse route sans aucun bruit ni toux</div>
-                <div class="option" onclick="toggleSelection(this)">B. Une fausse route qui ne fait pas peur</div>
-                <div class="option" onclick="toggleSelection(this)">C. Une fausse route uniquement la nuit</div>
-                <div class="option" onclick="toggleSelection(this)">D. Un aliment qui descend très lentement</div>
-            </div>
-            <button type="button" onclick="validateMultipleAnswer(194, ['A'])">Valider</button>
-            <div class="explanation" id="explanation194">
-                <div class="result">Bonne réponse : A</div>
-                <p>Elle est dangereuse car le patient ne s'en rend pas compte et n'expulse pas l'aliment par la toux (souvent par perte de sensibilité).</p>
-            </div>
-        </div>
-
-        <div class="question">
-            <h3>195- Quel est le but de la "manœuvre de Mendelson" ?</h3>
-            <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Accélérer le repas</div>
-                <div class="option" onclick="toggleSelection(this)">B. Maintenir le larynx en position haute pour favoriser l'ouverture de l'œsophage</div>
-                <div class="option" onclick="toggleSelection(this)">C. Empêcher de baver</div>
-                <div class="option" onclick="toggleSelection(this)">D. Faire descendre la langue</div>
-            </div>
-            <button type="button" onclick="validateMultipleAnswer(195, ['B'])">Valider</button>
-            <div class="explanation" id="explanation195">
-                <div class="result">Bonne réponse : B</div>
-                <p>C'est une technique de rééducation visant à prolonger l'ouverture du sphincter œsophagien.</p>
-            </div>
-        </div>
-
-        <div class="question">
-            <h3>196- La pneumopathie d'inhalation est :</h3>
-            <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Une infection pulmonaire causée par des fausses routes répétées</div>
-                <div class="option" onclick="toggleSelection(this)">B. Une maladie de la peau</div>
-                <div class="option" onclick="toggleSelection(this)">C. Une allergie au gluten</div>
-                <div class="option" onclick="toggleSelection(this)">D. Un essoufflement normal pendant l'effort</div>
-            </div>
-            <button type="button" onclick="validateMultipleAnswer(196, ['A'])">Valider</button>
-            <div class="explanation" id="explanation196">
-                <div class="result">Bonne réponse : A</div>
-                <p>C'est une complication grave des troubles de la déglutition pouvant engager le pronostic vital.</p>
-            </div>
-        </div>
-
-        <div class="question">
-            <h3>197- Pourquoi demande-t-on au patient de "baisser le menton" pour avaler ?</h3>
-            <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Pour mieux voir son assiette</div>
-                <div class="option" onclick="toggleSelection(this)">B. Pour élargir les vallécules et favoriser la fermeture laryngée</div>
-                <div class="option" onclick="toggleSelection(this)">C. Pour étirer les muscles du cou</div>
-                <div class="option" onclick="toggleSelection(this)">D. Pour avaler plus d'air</div>
-            </div>
-            <button type="button" onclick="validateMultipleAnswer(197, ['B'])">Valider</button>
-            <div class="explanation" id="explanation197">
-                <div class="result">Bonne réponse : B</div>
-                <p>La flexion antérieure du cou est une posture de sécurité classique en cas de dysphagie.</p>
-            </div>
-        </div>
-
-        <div class="question">
-            <h3>198- Quel élément anatomique sépare l'oropharynx du nasopharynx lors de la déglutition ?</h3>
+            <h3>180- Quelle structure sépare le nasopharynx de l'oropharynx ?</h3>
             <div class="options">
                 <div class="option" onclick="toggleSelection(this)">A. L'épiglotte</div>
                 <div class="option" onclick="toggleSelection(this)">B. Le voile du palais</div>
                 <div class="option" onclick="toggleSelection(this)">C. La base de langue</div>
-                <div class="option" onclick="toggleSelection(this)">D. L'os hyoïde</div>
-            </div>
-            <button type="button" onclick="validateMultipleAnswer(198, ['B'])">Valider</button>
-            <div class="explanation" id="explanation198">
+                <div class="option" onclick="toggleSelection(this)">D. L'uvule palatine uniquement</div>
+            </div>)
+            <button type="button" onclick="validateMultipleAnswer(180, ['B'])">Valider</button>
+            <div class="explanation" id="explanation180">
                 <div class="result">Bonne réponse : B</div>
-                <p>Le voile s'élève contre la paroi postérieure du pharynx pour clore le passage vers le nez.</p>
+                <p>Le voile du palais sépare le nasopharynx (en haut) de l'oropharynx (en bas)[cite: 2358].</p>
             </div>
         </div>
 
         <div class="question">
-            <h3>199- Qu'est-ce qu'une "stase" alimentaire ?</h3>
+            <h3>181- Quel muscle élève le plancher buccal et la langue ?</h3>
             <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Une digestion très rapide</div>
-                <div class="option" onclick="toggleSelection(this)">B. Des résidus alimentaires restant dans le pharynx après la déglutition</div>
-                <div class="option" onclick="toggleSelection(this)">C. Une perte totale d'appétit</div>
-                <div class="option" onclick="toggleSelection(this)">D. Une sensation de brûlure d'estomac</div>
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle temporal</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle mylo-hyoïdien</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle crico-thyroïdien</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle stylo-pharyngien</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(181, ['B'])">Valider</button>
+            <div class="explanation" id="explanation181">
+                <div class="result">Bonne réponse : B</div>
+                [cite_start]<p>Le muscle mylo-hyoïdien constitue le plancher buccal et permet son élévation ainsi que celle de la langue[cite: 3148, 3149].</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>182- Où se situent les tonsilles palatines (amygdales) ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Dans le rhinopharynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Dans l'hypopharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Dans l'oropharynx, entre les piliers du voile</div>
+                <div class="option" onclick="toggleSelection(this)">D. Sous la langue</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(182, ['C'])">Valider</button>
+            <div class="explanation" id="explanation182">
+                <div class="result">Bonne réponse : C</div>
+                [cite_start]<p>Les tonsilles palatines sont situées dans les loges amygdaliennes de l'oropharynx[cite: 2471, 2472].</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>183- Quel muscle du voile permet l'ouverture de la trompe auditive (d'Eustache) ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle élévateur du voile</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle tenseur du voile du palais</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle palatoglosse</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle uvulaire</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(183, ['B'])">Valider</button>
+            <div class="explanation" id="explanation183">
+                <div class="result">Bonne réponse : B</div>
+                [cite_start]<p>Le muscle tenseur du voile du palais assure l'ouverture de la trompe auditive[cite: 1699, 2409].</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>184- Quelle est la première étape de la phonation ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. L'abduction des cordes vocales</div>
+                <div class="option" onclick="toggleSelection(this)">B. L'adduction des plis vocaux (fermeture de la glotte)</div>
+                <div class="option" onclick="toggleSelection(this)">C. L'élévation du voile du palais</div>
+                <div class="option" onclick="toggleSelection(this)">D. La vibration du voile du palais</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(184, ['B'])">Valider</button>
+            <div class="explanation" id="explanation184">
+                <div class="result">Bonne réponse : B</div>
+                [cite_start]<p>La phonation débute par l'adduction des plis vocaux, suivie de l'augmentation de la pression sous-glottique[cite: 1705].</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>185- Le cartilage thyroïde se situe en regard de quelles vertèbres ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. C1-C2</div>
+                <div class="option" onclick="toggleSelection(this)">B. C4-C5-C6</div>
+                <div class="option" onclick="toggleSelection(this)">C. T1-T2</div>
+                <div class="option" onclick="toggleSelection(this)">D. C7-T1</div>)
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(185, ['B'])">Valider</button>
+            <div class="explanation" id="explanation185">
+                <div class="result">Bonne réponse : B</div>
+                [cite_start]<p>Le larynx, incluant le cartilage thyroïde, se situe en regard des vertèbres C4, C5 et C6[cite: 2523].</p>
+            </div>
+        </div>
+
+
+<h2 class="section-title">Partie 2 : Questions sur l'anatomie du pharynx</h2>
+
+        <div class="question">
+            <h3>186- Quels sont les trois étages du pharynx ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Rhinopharynx, Oropharynx, Hypopharynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Nasopharynx, Trachée, Œsophage</div>
+                <div class="option" onclick="toggleSelection(this)">C. Vestibule, Cavité orale, Pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">D. Larynx, Pharynx, Cordes vocales</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(186, ['A'])">Valider</button>
+            <div class="explanation" id="explanation186">
+                <div class="result">Bonne réponse : A</div>
+                <p>Le pharynx est divisé verticalement en trois parties : le nasopharynx (rhinopharynx), l'oropharynx et l'hypopharynx.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>187- Quel nerf assure l'innervation sensitive du rhinopharynx (Nasopharynx) ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Le nerf V (Trijumeau)</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le nerf IX (Glossopharyngien)</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le nerf X (Vague)</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le nerf VII (Facial)</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(187, ['A'])">Valider</button>
+            <div class="explanation" id="explanation187">
+                <div class="result">Bonne réponse : A</div>
+                <p>Selon les planches anatomiques, l'innervation sensitive de la partie haute (nasale) est assurée par le nerf V.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>188- Où se situe la trompe d'Eustache ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Dans l'oropharynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Dans l'hypopharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Dans le nasopharynx (Cavum)</div>
+                <div class="option" onclick="toggleSelection(this)">D. Dans le larynx</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(188, ['C'])">Valider</button>
+            <div class="explanation" id="explanation188">
+                <div class="result">Bonne réponse : C</div>
+                <p>L'orifice de la trompe d'Eustache (trompe auditive) se trouve sur la paroi latérale du nasopharynx.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>189- Quel muscle est un élévateur du voile du palais ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle tenseur du voile</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle péristaphylin interne (m. élévateur)</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle constricteur supérieur</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle hyoglosse</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(189, ['B'])">Valider</button>
+            <div class="explanation" id="explanation189">
+                <div class="result">Bonne réponse : B</div>
+                <p>Le muscle élévateur du voile du palais (anciennement péristaphylin interne) permet de relever le voile lors de la déglutition ou de la phonation.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>190- Quelle structure délimite l'oropharynx en avant ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Les choanes</div>
+                <div class="option" onclick="toggleSelection(this)">B. L'isthme du gosier</div>
+                <div class="option" onclick="toggleSelection(this)">C. L'épiglotte</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le cartilage cricoïde</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(190, ['B'])">Valider</button>
+            <div class="explanation" id="explanation190">
+                <div class="result">Bonne réponse : B</div>
+                <p>L'oropharynx communique avec la cavité buccale par l'isthme du gosier.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>191- Quel nerf innerve la majorité de l'oropharynx sur le plan sensitif ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Le nerf V</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le nerf VII</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le nerf IX</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le nerf XII</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(191, ['C'])">Valider</button>
+            <div class="explanation" id="explanation191">
+                <div class="result">Bonne réponse : C</div>
+                <p>Le nerf glossopharyngien (IX) est le principal nerf sensitif de l'oropharynx et de la base de langue.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>192- Le muscle palatoglosse constitue quel pilier du voile ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Le pilier antérieur</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le pilier postérieur</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le pilier supérieur</div>
+                <div class="option" onclick="toggleSelection(this)">D. Il ne constitue pas un pilier</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(192, ['A'])">Valider</button>
+            <div class="explanation" id="explanation192">
+                <div class="result">Bonne réponse : A</div>
+                <p>Le muscle palatoglosse forme le pilier antérieur du voile du palais.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>193- Quel muscle forme le pilier postérieur du voile ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle tenseur du voile</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle palatopharyngien</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle uvulaire</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle stylo-pharyngien</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(193, ['B'])">Valider</button>
+            <div class="explanation" id="explanation193">
+                <div class="result">Bonne réponse : B</div>
+                <p>Le muscle palatopharyngien constitue la structure musculaire du pilier postérieur.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>194- Quels sont les trois muscles constricteurs du pharynx ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Supérieur, Moyen et Inférieur</div>
+                <div class="option" onclick="toggleSelection(this)">B. Antérieur, Latéral et Postérieur</div>
+                <div class="option" onclick="toggleSelection(this)">C. Interne, Moyen et Externe</div>
+                <div class="option" onclick="toggleSelection(this)">D. Longitudinal, Transverse et Vertical</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(194, ['A'])">Valider</button>
+            <div class="explanation" id="explanation194">
+                <div class="result">Bonne réponse : A</div>
+                <p>Les muscles constricteurs sont au nombre de trois et se chevauchent de bas en haut : le supérieur, le moyen et l'inférieur.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>195- Où s'insère le muscle constricteur supérieur ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Sur l'os hyoïde</div>
+                <div class="option" onclick="toggleSelection(this)">B. Sur le processus ptérygoïde et le raphé ptérygo-mandibulaire</div>
+                <div class="option" onclick="toggleSelection(this)">C. Sur le cartilage thyroïde</div>
+                <div class="option" onclick="toggleSelection(this)">D. Sur le cartilage cricoïde</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(195, ['B'])">Valider</button>
+            <div class="explanation" id="explanation195">
+                <div class="result">Bonne réponse : B</div>
+                <p>Le constricteur supérieur s'attache principalement sur l'apophyse ptérygoïde et la mandibule.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>196- Le muscle constricteur moyen s'insère sur :</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. La mandibule</div>
+                <div class="option" onclick="toggleSelection(this)">B. L'os hyoïde (petites et grandes cornes)</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le processus styloïde</div>
+                <div class="option" onclick="toggleSelection(this)">D. L'épiglotte</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(196, ['B'])">Valider</button>
+            <div class="explanation" id="explanation196">
+                <div class="result">Bonne réponse : B</div>
+                <p>Le muscle constricteur moyen a une forme en éventail et s'attache sur l'os hyoïde.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>197- Quelle est la fonction principale des muscles constricteurs ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Élever le larynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Diminuer le diamètre du pharynx pour la déglutition</div>
+                <div class="option" onclick="toggleSelection(this)">C. Ouvrir la trompe d'Eustache</div>
+                <div class="option" onclick="toggleSelection(this)">D. Tirer la langue en arrière</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(197, ['B'])">Valider</button>
+            <div class="explanation" id="explanation197">
+                <div class="result">Bonne réponse : B</div>
+                <p>Les constricteurs se contractent de façon séquentielle pour propulser le bol alimentaire vers l'œsophage.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>198- Quel muscle est un muscle élévateur (longitudinal) du pharynx ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle stylo-pharyngien</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle masséter</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle buccinateur</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle ptérygoïdien interne</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(198, ['A'])">Valider</button>
+            <div class="explanation" id="explanation198">
+                <div class="result">Bonne réponse : A</div>
+                <p>Le stylo-pharyngien est l'un des muscles élévateurs qui raccourcissent et élargissent le pharynx.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>199- Qu'est-ce que le "sinus piriforme" ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Une cavité dans l'os frontal</div>
+                <div class="option" onclick="toggleSelection(this)">B. Une gouttière pharyngo-laryngée dans l'hypopharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. L'ouverture de la trachée</div>
+                <div class="option" onclick="toggleSelection(this)">D. Un repli du voile du palais</div>
             </div>
             <button type="button" onclick="validateMultipleAnswer(199, ['B'])">Valider</button>
             <div class="explanation" id="explanation199">
                 <div class="result">Bonne réponse : B</div>
-                <p>Les stases peuvent être inhalées secondairement, provoquant une fausse route retardée.</p>
+                <p>Le sinus piriforme est un récessus de l'hypopharynx situé de chaque côté du larynx.</p>
             </div>
         </div>
 
         <div class="question">
-            <h3>200- Quel est l'objectif principal de la rééducation de la déglutition ?</h3>
+            <h3>200- Quelle structure sépare l'épiglotte de la base de langue ?</h3>
             <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Rendre la déglutition sûre (éviter les fausses routes) et efficace (nutrition)</div>
-                <div class="option" onclick="toggleSelection(this)">B. Apprendre à manger plus vite</div>
-                <div class="option" onclick="toggleSelection(this)">C. Muscler uniquement les lèvres</div>
-                <div class="option" onclick="toggleSelection(this)">D. Changer le goût des aliments</div>
+                <div class="option" onclick="toggleSelection(this)">A. Les vallécules</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le vestibule laryngé</div>
+                <div class="option" onclick="toggleSelection(this)">C. L'uvule</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le sinus piriforme</div>
             </div>
             <button type="button" onclick="validateMultipleAnswer(200, ['A'])">Valider</button>
             <div class="explanation" id="explanation200">
                 <div class="result">Bonne réponse : A</div>
-                <p>La sécurité et l'efficacité nutritionnelle sont les deux piliers de la prise en charge orthophonique des dysphagies.</p>
+                <p>Les vallécules sont deux petits creux situés entre la base de la langue et l'épiglotte.</p>
             </div>
         </div>
-		
-		<h2 class="section-title">Partie 9 : Évaluation clinique et échelles perceptives</h2>
 
         <div class="question">
-            <h3>201- Quel muscle est le principal moteur de l'inspiration ?</h3>
+            <h3>201- Quel nerf innerve l'hypopharynx sur le plan sensitif ?</h3>
             <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Les muscles abdominaux</div>
-                <div class="option" onclick="toggleSelection(this)">B. Le diaphragme</div>
-                <div class="option" onclick="toggleSelection(this)">C. Les muscles intercostaux internes</div>
-                <div class="option" onclick="toggleSelection(this)">D. Le muscle sternocléidomastoïdien</div>
+                <div class="option" onclick="toggleSelection(this)">A. Le nerf V</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le nerf IX</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le nerf X (Vague)</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le nerf XII</div>
             </div>
-            <button type="button" onclick="validateMultipleAnswer(201, ['B'])">Valider</button>
+            <button type="button" onclick="validateMultipleAnswer(201, ['C'])">Valider</button>
             <div class="explanation" id="explanation201">
-                <div class="result">Bonne réponse : B</div>
-                <p>L'inspiration est un processus actif dont le diaphragme est le muscle moteur principal (+ de 80% du travail).</p>
+                <div class="result">Bonne réponse : C</div>
+                <p>L'innervation sensitive de l'hypopharynx et du larynx est assurée par le nerf X.</p>
             </div>
         </div>
 
         <div class="question">
-            <h3>202- L'expiration au repos est normalement un processus :</h3>
+            <h3>202- Quel est l'orifice inférieur du pharynx ?</h3>
             <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Actif nécessitant les abdominaux</div>
-                <div class="option" onclick="toggleSelection(this)">B. Passif lié au rappel élastique pulmonaire</div>
-                <div class="option" onclick="toggleSelection(this)">C. Contrôlé par le nerf hypoglosse</div>
-                <div class="option" onclick="toggleSelection(this)">D. Très bruyant</div>
+                <div class="option" onclick="toggleSelection(this)">A. La bouche de l'œsophage (Bouche de Killian)</div>
+                <div class="option" onclick="toggleSelection(this)">B. La glotte</div>
+                <div class="option" onclick="toggleSelection(this)">C. Les choanes</div>
+                <div class="option" onclick="toggleSelection(this)">D. L'isthme du gosier</div>
             </div>
-            <button type="button" onclick="validateMultipleAnswer(202, ['B'])">Valider</button>
+            <button type="button" onclick="validateMultipleAnswer(202, ['A'])">Valider</button>
             <div class="explanation" id="explanation202">
-                <div class="result">Bonne réponse : B</div>
-                <p>Au repos, l'expiration est passive. Elle ne devient active que lors de l'effort ou de la phonation forcée.</p>
+                <div class="result">Bonne réponse : A</div>
+                <p>Le pharynx se continue en bas par l'œsophage au niveau de la bouche œsophagienne.</p>
             </div>
         </div>
 
         <div class="question">
-            <h3>203- Lors de l'interrogatoire, qu'est-ce qu'une "dysphonie de fin de journée" suggère ?</h3>
+            <h3>203- Quel muscle permet de tendre le voile du palais ?</h3>
             <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Une lésion congénitale</div>
-                <div class="option" onclick="toggleSelection(this)">B. Une fatigue vocale (surmenage)</div>
-                <div class="option" onclick="toggleSelection(this)">C. Une infection virale aiguë</div>
-                <div class="option" onclick="toggleSelection(this)">D. Un trouble purement neurologique</div>
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle tenseur du voile (péristaphylin externe)</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle élévateur du voile</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle constricteur moyen</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle palatoglosse</div>
             </div>
-            <button type="button" onclick="validateMultipleAnswer(203, ['B'])">Valider</button>
+            <button type="button" onclick="validateMultipleAnswer(203, ['A'])">Valider</button>
             <div class="explanation" id="explanation203">
-                <div class="result">Bonne réponse : B</div>
-                <p>L'aggravation des troubles au fil de la journée est typique du forçage vocal et du surmenage.</p>
+                <div class="result">Bonne réponse : A</div>
+                <p>Le muscle tenseur du voile du palais s'enroule autour de l'hamulus ptérygoïdien pour tendre le voile transversalement.</p>
             </div>
         </div>
 
         <div class="question">
-            <h3>204- Dans l'échelle GRBAS, que signifie le paramètre "B" ?</h3>
+            <h3>204- Qu'est-ce que l'uvule palatine ?</h3>
             <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Bruit (Noise)</div>
-                <div class="option" onclick="toggleSelection(this)">B. Souffle (Breathiness)</div>
-                <div class="option" onclick="toggleSelection(this)">C. Blocage (Blocking)</div>
-                <div class="option" onclick="toggleSelection(this)">D. Basse fréquence</div>
+                <div class="option" onclick="toggleSelection(this)">A. L'amygdale</div>
+                <div class="option" onclick="toggleSelection(this)">B. La luette</div>
+                <div class="option" onclick="toggleSelection(this)">C. Un cartilage du larynx</div>
+                <div class="option" onclick="toggleSelection(this)">D. Une partie de la langue</div>
             </div>
             <button type="button" onclick="validateMultipleAnswer(204, ['B'])">Valider</button>
             <div class="explanation" id="explanation204">
                 <div class="result">Bonne réponse : B</div>
-                <p>Le "B" (Breathiness) évalue la fuite d'air audible pendant la phonation, souvent liée à un défaut d'accolement des cordes.</p>
+                <p>L'uvule est le nom anatomique de la luette, située au bord postérieur du voile du palais.</p>
             </div>
         </div>
 
         <div class="question">
-            <h3>205- Quel paramètre de l'échelle GRBAS évalue la fatigue ou la pauvreté des harmoniques ?</h3>
+            <h3>205- Quelle est la fonction principale du muscle uvulaire ?</h3>
             <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. S (Strain)</div>
-                <div class="option" onclick="toggleSelection(this)">B. A (Asthenicity)</div>
-                <div class="option" onclick="toggleSelection(this)">C. G (Grade)</div>
-                <div class="option" onclick="toggleSelection(this)">D. R (Roughness)</div>
+                <div class="option" onclick="toggleSelection(this)">A. Élever le voile du palais</div>
+                <div class="option" onclick="toggleSelection(this)">B. Abaisser le voile du palais</div>
+                <div class="option" onclick="toggleSelection(this)">C. Tendre le voile du palais</div>
+                <div class="option" onclick="toggleSelection(this)">D. Rapprocher les piliers du voile</div>
             </div>
-            <button type="button" onclick="validateMultipleAnswer(205, ['B'])">Valider</button>
+            <button type="button" onclick="validateMultipleAnswer(205, ['A'])">Valider</button>
             <div class="explanation" id="explanation205">
-                <div class="result">Bonne réponse : B</div>
-                <p>Le paramètre "A" (Asthénicité) correspond à une voix faible, hypofonctionnelle.</p>
+                <div class="result">Bonne réponse : A</div>
+                <p>Le muscle uvulaire permet l'élévation du voile du palais, jouant un rôle dans la déglutition et la phonation.</p>
             </div>
         </div>
 
         <div class="question">
-            <h3>206- Le paramètre "S" (Strain) de l'échelle GRBAS traduit :</h3>
+            <h3>206- Quel est le rôle des muscles élévateurs du pharynx ?</h3>
             <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Un manque d'air</div>
-                <div class="option" onclick="toggleSelection(this)">B. Un effort ou un serrage laryngé (tension)</div>
-                <div class="option" onclick="toggleSelection(this)">C. Une voix trop grave</div>
-                <div class="option" onclick="toggleSelection(this)">D. Une instabilité du rythme</div>
+                <div class="option" onclick="toggleSelection(this)">A. Abaisser le pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Élever le pharynx et le larynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Élargir le pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">D. Rapprocher les parois du pharynx</div>
             </div>
             <button type="button" onclick="validateMultipleAnswer(206, ['B'])">Valider</button>
             <div class="explanation" id="explanation206">
                 <div class="result">Bonne réponse : B</div>
-                <p>Le "S" (Strain) évalue l'hyperfonctionnement et l'impression de serrage audible.</p>
+                <p>Les muscles élévateurs, comme le stylo-pharyngien, participent à l'élévation du pharynx et du larynx, notamment lors de la déglutition.</p>
             </div>
         </div>
 
         <div class="question">
-            <h3>207- Qu'est-ce que la dysphonie ?</h3>
+            <h3>207- Quel muscle est le principal responsable de l'élévation du larynx lors de la déglutition ?</h3>
             <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Une absence totale de voix</div>
-                <div class="option" onclick="toggleSelection(this)">B. Un trouble de la mue chez l'adolescent uniquement</div>
-                <div class="option" onclick="toggleSelection(this)">C. Une altération de la qualité de la voix (timbre, hauteur, intensité)</div>
-                <div class="option" onclick="toggleSelection(this)">D. Une difficulté à avaler</div>
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle crico-thyroïdien</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle thyro-aryténoïdien</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle digastrique</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle mylo-hyoïdien</div>
             </div>
             <button type="button" onclick="validateMultipleAnswer(207, ['C'])">Valider</button>
             <div class="explanation" id="explanation207">
                 <div class="result">Bonne réponse : C</div>
-                <p>La dysphonie est le terme générique pour tout trouble de la voix parlée ou chantée.</p>
+                <p>Le muscle digastrique, en se contractant, tire le larynx vers le haut et vers l'avant, facilitant ainsi la déglutition.</p>
             </div>
         </div>
 
         <div class="question">
-            <h3>208- L'aphonie se définit par :</h3>
+            <h3>208- Quelle est la fonction du muscle constricteur inférieur du pharynx ?</h3>
             <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Une voix éraillée</div>
-                <div class="option" onclick="toggleSelection(this)">B. Une perte totale de la voix (chuchotement)</div>
-                <div class="option" onclick="toggleSelection(this)">C. Une voix trop aiguë</div>
-                <div class="option" onclick="toggleSelection(this)">D. Une douleur au cou</div>
+                <div class="option" onclick="toggleSelection(this)">A. Élever le larynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Diminuer le diamètre du pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Ouvrir la trompe d'Eustache</div>
+                <div class="option" onclick="toggleSelection(this)">D. Tirer la langue en arrière</div>
             </div>
             <button type="button" onclick="validateMultipleAnswer(208, ['B'])">Valider</button>
             <div class="explanation" id="explanation208">
                 <div class="result">Bonne réponse : B</div>
-                <p>L'aphonie est l'absence de vibration laryngée, le patient ne pouvant produire qu'un son chuchoté.</p>
+                <p>Le constricteur inférieur aide à réduire le diamètre du pharynx, en particulier lors de la déglutition.</p>
             </div>
         </div>
 
         <div class="question">
-            <h3>209- Quel examen clinique permet d'observer les cordes vocales au cabinet ?</h3>
+            <h3>209- Quel est le rôle du muscle stylo-pharyngien ?</h3>
             <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. L'auscultation cardiaque</div>
-                <div class="option" onclick="toggleSelection(this)">B. La laryngoscopie indirecte (miroir ou fibroscope)</div>
-                <div class="option" onclick="toggleSelection(this)">C. La palpation abdominale</div>
-                <div class="option" onclick="toggleSelection(this)">D. Le test d'effort</div>
+                <div class="option" onclick="toggleSelection(this)">A. Abaisser le pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Élever le pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Élargir le pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">D. Rapprocher les parois du pharynx</div>
             </div>
             <button type="button" onclick="validateMultipleAnswer(209, ['B'])">Valider</button>
             <div class="explanation" id="explanation209">
                 <div class="result">Bonne réponse : B</div>
-                <p>La visualisation des plis vocaux est indispensable pour diagnostiquer la cause d'une dysphonie.</p>
+                <p>Le muscle stylo-pharyngien élève le pharynx et le larynx, contribuant à la déglutition et à la phonation.</p>
             </div>
         </div>
 
         <div class="question">
-            <h3>210- Qu'est-ce qu'une dysphonie "organique" ?</h3>
+            <h3>210- Quelle est la principale action des muscles longitudinalement orientés du pharynx ?</h3>
             <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Une voix normale</div>
-                <div class="option" onclick="toggleSelection(this)">B. Une dysphonie liée à une lésion visible (nodule, polype, etc.)</div>
-                <div class="option" onclick="toggleSelection(this)">C. Une dysphonie liée uniquement au stress</div>
-                <div class="option" onclick="toggleSelection(this)">D. Une voix qui change selon la météo</div>
+                <div class="option" onclick="toggleSelection(this)">A. Rapprocher les parois du pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Élargir le pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Élever le pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">D. Abaisser le pharynx</div>
             </div>
-            <button type="button" onclick="validateMultipleAnswer(210, ['B'])">Valider</button>
+            <button type="button" onclick="validateMultipleAnswer(210, ['C'])">Valider</button>
             <div class="explanation" id="explanation210">
-                <div class="result">Bonne réponse : B</div>
-                <p>On parle de trouble organique quand il existe une altération anatomique des cordes vocales.</p>
-            </div>
-        </div>
-
-        <div class="question">
-            <h3>211- Quel score total maximal peut atteindre le VHI (Voice Handicap Index) ?</h3>
-            <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. 30</div>
-                <div class="option" onclick="toggleSelection(this)">B. 100</div>
-                <div class="option" onclick="toggleSelection(this)">C. 120</div>
-                <div class="option" onclick="toggleSelection(this)">D. 10</div>
-            </div>
-            <button type="button" onclick="validateMultipleAnswer(211, ['C'])">Valider</button>
-            <div class="explanation" id="explanation211">
                 <div class="result">Bonne réponse : C</div>
-                <p>Le VHI comporte 30 questions notées de 0 à 4, soit un total de 120 points.</p>
+                <p>Les muscles longitudinaux, en se contractant, élèvent le pharynx, facilitant ainsi la déglutition.</p>
             </div>
         </div>
 
         <div class="question">
-            <h3>212- Quelles sont les trois dimensions évaluées par le VHI ?</h3>
+            <h3>211- Quel est le rôle du muscle constricteur supérieur du pharynx ?</h3>
             <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Hauteur, Timbre, Intensité</div>
-                <div class="option" onclick="toggleSelection(this)">B. Fonctionnelle, Physique, Émotionnelle</div>
-                <div class="option" onclick="toggleSelection(this)">C. Nasale, Orale, Pharyngée</div>
-                <div class="option" onclick="toggleSelection(this)">D. Passée, Présente, Future</div>
+                <div class="option" onclick="toggleSelection(this)">A. Élever le larynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Diminuer le diamètre du pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Ouvrir la trompe d'Eustache</div>
+                <div class="option" onclick="toggleSelection(this)">D. Tirer la langue en arrière</div>
             </div>
-            <button type="button" onclick="validateMultipleAnswer(212, ['B'])">Valider</button>
-            <div class="explanation" id="explanation212">
+            <button type="button" onclick="validateMultipleAnswer(211, ['B'])">Valider</button>
+            <div class="explanation" id="explanation211">
                 <div class="result">Bonne réponse : B</div>
-                <p>Le VHI explore l'impact de la voix sur ces trois versants de la vie du patient.</p>
+                <p>Le constricteur supérieur aide à réduire le diamètre du pharynx, en particulier lors de la déglutition.</p>
             </div>
         </div>
 
         <div class="question">
-            <h3>213- Un nodule des cordes vocales est généralement :</h3>
+            <h3>212- Quel muscle est le principal responsable de l'élévation du larynx lors de la déglutition ?</h3>
             <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Unilatéral</div>
-                <div class="option" onclick="toggleSelection(this)">B. Bilatéral et symétrique</div>
-                <div class="option" onclick="toggleSelection(this)">C. Situé sur l'épiglotte</div>
-                <div class="option" onclick="toggleSelection(this)">D. Douloureux à la déglutition</div>
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle crico-thyroïdien</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle thyro-aryténoïdien</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle digastrique</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle mylo-hyoïdien</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(212, ['C'])">Valider</button>
+            <div class="explanation" id="explanation212">
+                <div class="result">Bonne réponse : C</div>
+                <p>Le muscle digastrique, en se contractant, tire le larynx vers le haut et vers l'avant, facilitant ainsi la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>213- Quelle est la fonction du muscle constricteur moyen du pharynx ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Élever le larynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Diminuer le diamètre du pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Ouvrir la trompe d'Eustache</div>
+                <div class="option" onclick="toggleSelection(this)">D. Tirer la langue en arrière</div>
             </div>
             <button type="button" onclick="validateMultipleAnswer(213, ['B'])">Valider</button>
             <div class="explanation" id="explanation213">
                 <div class="result">Bonne réponse : B</div>
-                <p>Les nodules sont des "calleosités" liées au frottement excessif des deux cordes vocales lors du forçage.</p>
+                <p>Le constricteur moyen a une forme en éventail et s'attache sur l'os hyoïde, contribuant à la déglutition.</p>
             </div>
         </div>
 
         <div class="question">
-            <h3>214- Quel est le symptôme principal d'un œdème de Reinke ?</h3>
+            <h3>214- Quel est le rôle du muscle palatoglosse lors de la déglutition ?</h3>
             <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Une voix très aiguë et claire</div>
-                <div class="option" onclick="toggleSelection(this)">B. Une voix très grave et rocailleuse</div>
-                <div class="option" onclick="toggleSelection(this)">C. Une perte de l'odorat</div>
-                <div class="option" onclick="toggleSelection(this)">D. Une toux sèche uniquement la nuit</div>
+                <div class="option" onclick="toggleSelection(this)">A. Élever le voile du palais</div>
+                <div class="option" onclick="toggleSelection(this)">B. Abaisser le voile du palais</div>
+                <div class="option" onclick="toggleSelection(this)">C. Fermer la trompe d'Eustache</div>
+                <div class="option" onclick="toggleSelection(this)">D. Rapprocher les piliers du voile</div>
             </div>
-            <button type="button" onclick="validateMultipleAnswer(214, ['B'])">Valider</button>
+            <button type="button" onclick="validateMultipleAnswer(214, ['A'])">Valider</button>
             <div class="explanation" id="explanation214">
-                <div class="result">Bonne réponse : B</div>
-                <p>L'œdème de Reinke (souvent lié au tabac) alourdit la corde vocale, abaissant fortement la fréquence de la voix.</p>
+                <div class="result">Bonne réponse : A</div>
+                <p>Le muscle palatoglosse permet l'élévation du voile du palais, empêchant les aliments de pénétrer dans la cavité nasale.</p>
             </div>
         </div>
 
         <div class="question">
-            <h3>215- La voix "bitonale" se caractérise par :</h3>
+            <h3>215- Quel est le rôle du muscle tenseur du voile du palais ?</h3>
             <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Une voix très puissante</div>
-                <div class="option" onclick="toggleSelection(this)">B. L'émission simultanée de deux sons de hauteurs différentes</div>
-                <div class="option" onclick="toggleSelection(this)">C. Une voix parfaitement stable</div>
-                <div class="option" onclick="toggleSelection(this)">D. Une incapacité à dire les voyelles</div>
+                <div class="option" onclick="toggleSelection(this)">A. Élever le voile du palais</div>
+                <div class="option" onclick="toggleSelection(this)">B. Abaisser le voile du palais</div>
+                <div class="option" onclick="toggleSelection(this)">C. Tendre le voile du palais</div>
+                <div class="option" onclick="toggleSelection(this)">D. Rapprocher les piliers du voile</div>
             </div>
-            <button type="button" onclick="validateMultipleAnswer(215, ['B'])">Valider</button>
+            <button type="button" onclick="validateMultipleAnswer(215, ['C'])">Valider</button>
             <div class="explanation" id="explanation215">
-                <div class="result">Bonne réponse : B</div>
-                <p>Elle est typique d'une paralysie récurrentielle ou d'une asymétrie de tension importante entre les deux cordes.</p>
+                <div class="result">Bonne réponse : C</div>
+                <p>Le muscle tenseur du voile du palais s'enroule autour de l'hamulus ptérygoïdien pour tendre le voile transversalement.</p>
             </div>
         </div>
 
         <div class="question">
-            <h3>216- Quelle habitude toxique est le principal facteur de risque des cancers du larynx ?</h3>
+            <h3>216- Quel est le rôle du muscle élévateur du voile du palais ?</h3>
             <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. La consommation de café</div>
-                <div class="option" onclick="toggleSelection(this)">B. Le tabagisme (souvent associé à l'alcool)</div>
-                <div class="option" onclick="toggleSelection(this)">C. Une alimentation trop riche en sucre</div>
-                <div class="option" onclick="toggleSelection(this)">D. Le manque de sommeil</div>
+                <div class="option" onclick="toggleSelection(this)">A. Élever le voile du palais</div>
+                <div class="option" onclick="toggleSelection(this)">B. Abaisser le voile du palais</div>
+                <div class="option" onclick="toggleSelection(this)">C. Tendre le voile du palais</div>
+                <div class="option" onclick="toggleSelection(this)">D. Rapprocher les piliers du voile</div>
             </div>
-            <button type="button" onclick="validateMultipleAnswer(216, ['B'])">Valider</button>
+            <button type="button" onclick="validateMultipleAnswer(216, ['A'])">Valider</button>
             <div class="explanation" id="explanation216">
-                <div class="result">Bonne réponse : B</div>
-                <p>Le tabac est un carcinogène direct pour la muqueuse laryngée.</p>
+                <div class="result">Bonne réponse : A</div>
+                <p>Le muscle élévateur du voile du palais soulève le voile, jouant un rôle clé dans la déglutition et la phonation.</p>
             </div>
         </div>
 
         <div class="question">
-            <h3>217- Le reflux pharyngo-laryngé (RPL) peut causer :</h3>
+            <h3>217- Quel muscle est le principal responsable de l'abaissement du voile du palais ?</h3>
             <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Une amélioration du timbre</div>
-                <div class="option" onclick="toggleSelection(this)">B. Une inflammation de la partie postérieure du larynx (pachytermie)</div>
-                <div class="option" onclick="toggleSelection(this)">C. Une accélération du débit de parole</div>
-                <div class="option" onclick="toggleSelection(this)">D. Une surdité brusque</div>
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle tenseur du voile</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle élévateur du voile</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle palatoglosse</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle uvulaire</div>
             </div>
-            <button type="button" onclick="validateMultipleAnswer(217, ['B'])">Valider</button>
+            <button type="button" onclick="validateMultipleAnswer(217, ['C'])">Valider</button>
             <div class="explanation" id="explanation217">
-                <div class="result">Bonne réponse : B</div>
-                <p>L'acidité gastrique irrite la zone inter-aryténoïdienne, provoquant rougeur et œdème.</p>
+                <div class="result">Bonne réponse : C</div>
+                <p>Le muscle palatoglosse abaisse le voile du palais, contribuant à la fermeture de la cavité nasale lors de la déglutition.</p>
             </div>
         </div>
 
         <div class="question">
-            <h3>218- Qu'est-ce qu'une dysphonie dysfonctionnelle ?</h3>
+            <h3>218- Quel est le rôle du muscle uvulaire lors de la phonation ?</h3>
             <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Une dysphonie sans lésion anatomique initiale, liée à un mauvais geste vocal</div>
-                <div class="option" onclick="toggleSelection(this)">B. Une voix cassée après une chirurgie</div>
-                <div class="option" onclick="toggleSelection(this)">C. Une voix normale chez un chanteur</div>
-                <div class="option" onclick="toggleSelection(this)">D. Un trouble lié à une malformation du nez</div>
+                <div class="option" onclick="toggleSelection(this)">A. Élever le voile du palais</div>
+                <div class="option" onclick="toggleSelection(this)">B. Abaisser le voile du palais</div>
+                <div class="option" onclick="toggleSelection(this)">C. Tendre le voile du palais</div>
+                <div class="option" onclick="toggleSelection(this)">D. Rapprocher les piliers du voile</div>
             </div>
             <button type="button" onclick="validateMultipleAnswer(218, ['A'])">Valider</button>
             <div class="explanation" id="explanation218">
                 <div class="result">Bonne réponse : A</div>
-                <p>Le trouble est lié à l'utilisation (fonction) et non à une maladie organique au départ.</p>
+                <p>Le muscle uvulaire participe à l'élévation du voile du palais, essentiel pour une phonation claire.</p>
             </div>
         </div>
 
         <div class="question">
-            <h3>219- Le "couage" est :</h3>
+            <h3>219- Quel est le rôle du muscle constricteur supérieur du pharynx lors de la déglutition ?</h3>
             <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Une technique de rééducation</div>
-                <div class="option" onclick="toggleSelection(this)">B. Un bruit inspiratoire lié à un rétrécissement du larynx (stridor)</div>
-                <div class="option" onclick="toggleSelection(this)">C. Une douleur derrière l'oreille</div>
-                <div class="option" onclick="toggleSelection(this)">D. Une voix trop forte</div>
+                <div class="option" onclick="toggleSelection(this)">A. Élever le larynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Diminuer le diamètre du pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Ouvrir la trompe d'Eustache</div>
+                <div class="option" onclick="toggleSelection(this)">D. Tirer la langue en arrière</div>
             </div>
             <button type="button" onclick="validateMultipleAnswer(219, ['B'])">Valider</button>
             <div class="explanation" id="explanation219">
                 <div class="result">Bonne réponse : B</div>
-                <p>Il traduit un obstacle respiratoire laryngé qui nécessite une prise en charge urgente.</p>
+                <p>Le constricteur supérieur réduit le diamètre du pharynx, facilitant le passage du bol alimentaire vers l'œsophage.</p>
             </div>
         </div>
 
         <div class="question">
-            <h3>220- Que signifie le paramètre "G" (Grade) dans l'échelle GRBAS ?</h3>
+            <h3>220- Quel muscle est le principal responsable de l'élévation du larynx lors de la déglutition ?</h3>
             <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. La gravité globale du trouble vocal</div>
-                <div class="option" onclick="toggleSelection(this)">B. La hauteur de la voix</div>
-                <div class="option" onclick="toggleSelection(this)">C. La quantité de salive</div>
-                <div class="option" onclick="toggleSelection(this)">D. Le volume des poumons</div>
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle crico-thyroïdien</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle thyro-aryténoïdien</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle digastrique</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle mylo-hyoïdien</div>
             </div>
-            <button type="button" onclick="validateMultipleAnswer(220, ['A'])">Valider</button>
+            <button type="button" onclick="validateMultipleAnswer(220, ['C'])">Valider</button>
             <div class="explanation" id="explanation220">
-                <div class="result">Bonne réponse : A</div>
-                <p>Le Grade est une appréciation synthétique de la sévérité de la dysphonie.</p>
+                <div class="result">Bonne réponse : C</div>
+                <p>Le muscle digastrique, en se contractant, tire le larynx vers le haut et vers l'avant, facilitant ainsi la déglutition.</p>
             </div>
         </div>
 
         <div class="question">
-            <h3>221- L'examen de la posture est important car :</h3>
+            <h3>221- Quelle est la fonction du muscle constricteur moyen du pharynx ?</h3>
             <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Il permet de voir si le patient est élégant</div>
-                <div class="option" onclick="toggleSelection(this)">B. Les tensions corporelles et l'alignement tête-cou influencent le geste vocal</div>
-                <div class="option" onclick="toggleSelection(this)">C. Il remplace l'examen des cordes vocales</div>
-                <div class="option" onclick="toggleSelection(this)">D. On peut ainsi mesurer la taille du patient</div>
+                <div class="option" onclick="toggleSelection(this)">A. Élever le larynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Diminuer le diamètre du pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Ouvrir la trompe d'Eustache</div>
+                <div class="option" onclick="toggleSelection(this)">D. Tirer la langue en arrière</div>
             </div>
             <button type="button" onclick="validateMultipleAnswer(221, ['B'])">Valider</button>
             <div class="explanation" id="explanation221">
                 <div class="result">Bonne réponse : B</div>
-                <p>Un mauvais équilibre postural peut générer des tensions compensatrices au niveau du larynx.</p>
+                <p>Le constricteur moyen aide à réduire le diamètre du pharynx, en particulier lors de la déglutition.</p>
             </div>
         </div>
 
         <div class="question">
-            <h3>222- Une diplophonie est :</h3>
+            <h3>222- Quel est le rôle du muscle palatoglosse lors de la déglutition ?</h3>
             <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Une voix très aiguë</div>
-                <div class="option" onclick="toggleSelection(this)">B. La perception de deux fréquences différentes (voix double)</div>
-                <div class="option" onclick="toggleSelection(this)">C. Une difficulté à parler deux langues</div>
-                <div class="option" onclick="toggleSelection(this)">D. Un trouble de l'audition</div>
+                <div class="option" onclick="toggleSelection(this)">A. Élever le voile du palais</div>
+                <div class="option" onclick="toggleSelection(this)">B. Abaisser le voile du palais</div>
+                <div class="option" onclick="toggleSelection(this)">C. Fermer la trompe d'Eustache</div>
+                <div class="option" onclick="toggleSelection(this)">D. Rapprocher les piliers du voile</div>
             </div>
-            <button type="button" onclick="validateMultipleAnswer(222, ['B'])">Valider</button>
+            <button type="button" onclick="validateMultipleAnswer(222, ['A'])">Valider</button>
             <div class="explanation" id="explanation222">
-                <div class="result">Bonne réponse : B</div>
-                <p>C'est un signe clinique fort d'asymétrie vibratoire entre les deux cordes vocales.</p>
+                <div class="result">Bonne réponse : A</div>
+                <p>Le muscle palatoglosse permet l'élévation du voile du palais, empêchant les aliments de pénétrer dans la cavité nasale lors de la déglutition.</p>
             </div>
         </div>
 
         <div class="question">
-            <h3>223- Quelle est la durée normale du Temps Maximum de Phonation (TMP) chez l'adulte ?</h3>
+            <h3>223- Quel est le rôle du muscle tenseur du voile du palais ?</h3>
             <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. 2 secondes</div>
-                <div class="option" onclick="toggleSelection(this)">B. Entre 15 et 25 secondes</div>
-                <div class="option" onclick="toggleSelection(this)">C. Plus de 2 minutes</div>
-                <div class="option" onclick="toggleSelection(this)">D. 5 secondes</div>
+                <div class="option" onclick="toggleSelection(this)">A. Élever le voile du palais</div>
+                <div class="option" onclick="toggleSelection(this)">B. Abaisser le voile du palais</div>
+                <div class="option" onclick="toggleSelection(this)">C. Tendre le voile du palais</div>
+                <div class="option" onclick="toggleSelection(this)">D. Rapprocher les piliers du voile</div>
             </div>
-            <button type="button" onclick="validateMultipleAnswer(223, ['B'])">Valider</button>
+            <button type="button" onclick="validateMultipleAnswer(223, ['C'])">Valider</button>
             <div class="explanation" id="explanation223">
-                <div class="result">Bonne réponse : B</div>
-                <p>Un TMP inférieur à 10-12 secondes chez l'adulte traduit souvent une fuite d'air glottique ou un trouble du souffle.</p>
+                <div class="result">Bonne réponse : C</div>
+                <p>Le muscle tenseur du voile du palais s'enroule autour de l'hamulus ptérygoïdien pour tendre le voile transversalement, ce qui est crucial pour la phonation et la déglutition.</p>
             </div>
         </div>
 
         <div class="question">
-            <h3>224- Qu'est-ce qu'une dysphonie spasmodique ?</h3>
+            <h3>224- Quel est le rôle du muscle élévateur du voile du palais ?</h3>
             <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Une voix cassée après un cri</div>
-                <div class="option" onclick="toggleSelection(this)">B. Une dystonie focale du larynx provoquant des interruptions involontaires de la voix</div>
-                <div class="option" onclick="toggleSelection(this)">C. Une inflammation passagère</div>
-                <div class="option" onclick="toggleSelection(this)">D. Une voix trop faible à cause de l'âge</div>
+                <div class="option" onclick="toggleSelection(this)">A. Élever le voile du palais</div>
+                <div class="option" onclick="toggleSelection(this)">B. Abaisser le voile du palais</div>
+                <div class="option" onclick="toggleSelection(this)">C. Tendre le voile du palais</div>
+                <div class="option" onclick="toggleSelection(this)">D. Rapprocher les piliers du voile</div>
             </div>
-            <button type="button" onclick="validateMultipleAnswer(224, ['B'])">Valider</button>
+            <button type="button" onclick="validateMultipleAnswer(224, ['A'])">Valider</button>
             <div class="explanation" id="explanation224">
-                <div class="result">Bonne réponse : B</div>
-                <p>Il s'agit d'un trouble neurologique provoquant des spasmes des muscles laryngés en phonation.</p>
+                <div class="result">Bonne réponse : A</div>
+                <p>Le muscle élévateur du voile du palais soulève le voile, jouant un rôle clé dans la déglutition et la phonation.</p>
             </div>
         </div>
 
         <div class="question">
-            <h3>225- Le rôle de l'orthophoniste dans la dysphonie est de :</h3>
+            <h3>225- Quel muscle est le principal responsable de l'abaissement du voile du palais ?</h3>
             <div class="options">
-                <div class="option" onclick="toggleSelection(this)">A. Poser le diagnostic médical par fibroscopie</div>
-                <div class="option" onclick="toggleSelection(this)">B. Rééduquer le geste vocal pour restaurer une voix efficace et sans forçage</div>
-                <div class="option" onclick="toggleSelection(this)">C. Prescrire des médicaments anti-inflammatoires</div>
-                <div class="option" onclick="toggleSelection(this)">D. Opérer les nodules</div>
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle tenseur du voile</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle élévateur du voile</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle palatoglosse</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle uvulaire</div>
             </div>
-            <button type="button" onclick="validateMultipleAnswer(225, ['B'])">Valider</button>
+            <button type="button" onclick="validateMultipleAnswer(225, ['C'])">Valider</button>
             <div class="explanation" id="explanation225">
-                <div class="result">Bonne réponse : B</div>
-                <p>L'orthophoniste agit sur la fonction par des exercices de posture, de respiration et de résonance.</p>
+                <div class="result">Bonne réponse : C</div>
+                <p>Le muscle palatoglosse abaisse le voile du palais, contribuant à la fermeture de la cavité nasale lors de la déglutition.</p>
             </div>
         </div>
-        <a href="https://mjofrance.github.io/Orthophonie/" class="home-link">Retour à l'accueil</a>
-    </div>
 
-    <script>
-        function toggleSelection(element) {
-            element.classList.toggle("selected");
-        }
+        <div class="question">
+            <h3>226- Quel est le rôle du muscle uvulaire lors de la phonation ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Élever le voile du palais</div>
+                <div class="option" onclick="toggleSelection(this)">B. Abaisser le voile du palais</div>
+                <div class="option" onclick="toggleSelection(this)">C. Tendre le voile du palais</div>
+                <div class="option" onclick="toggleSelection(this)">D. Rapprocher les piliers du voile</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(226, ['A'])">Valider</button>
+            <div class="explanation" id="explanation226">
+                <div class="result">Bonne réponse : A</div>
+                <p>Le muscle uvulaire participe à l'élévation du voile du palais, essentiel pour une phonation claire.</p>
+            </div>
+        </div>
 
-        function validateMultipleAnswer(questionNumber, correctAnswers) {
-            const questionElement = document.querySelectorAll('.question')[questionNumber - 1];
-            const options = questionElement.querySelectorAll('.option');
-            options.forEach(option => {
-                const optionLetter = option.textContent.charAt(0);
-                if (correctAnswers.includes(optionLetter)) {
-                    option.classList.add("correct");
-                } else if (option.classList.contains("selected")) {
-                    option.classList.add("incorrect");
-                }
-                option.classList.remove("selected");
-            });
-            document.getElementById(`explanation${questionNumber}`).style.display = "block";
-        }
-    </script>
-</body>
-</html>
+        <div class="question">
+            <h3>227- Quel est le rôle du muscle constricteur supérieur du pharynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Élever le larynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Diminuer le diamètre du pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Ouvrir la trompe d'Eustache</div>
+                <div class="option" onclick="toggleSelection(this)">D. Tirer la langue en arrière</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(227, ['B'])">Valider</button>
+            <div class="explanation" id="explanation227">
+                <div class="result">Bonne réponse : B</div>
+                <p>Le constricteur supérieur réduit le diamètre du pharynx, facilitant le passage du bol alimentaire vers l'œsophage.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>228- Quel muscle est le principal responsable de l'élévation du larynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle crico-thyroïdien</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle thyro-aryténoïdien</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle digastrique</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle mylo-hyoïdien</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(228, ['C'])">Valider</button>
+            <div class="explanation" id="explanation228">
+                <div class="result">Bonne réponse : C</div>
+                <p>Le muscle digastrique, en se contractant, tire le larynx vers le haut et vers l'avant, facilitant ainsi la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>229- Quelle est la fonction du muscle constricteur moyen du pharynx ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Élever le larynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Diminuer le diamètre du pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Ouvrir la trompe d'Eustache</div>
+                <div class="option" onclick="toggleSelection(this)">D. Tirer la langue en arrière</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(229, ['B'])">Valider</button>
+            <div class="explanation" id="explanation229">
+                <div class="result">Bonne réponse : B</div>
+                <p>Le constricteur moyen aide à réduire le diamètre du pharynx, en particulier lors de la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>230- Quel muscle est le principal responsable de l'élévation du larynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle crico-thyroïdien</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle thyro-aryténoïdien</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle digastrique</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle mylo-hyoïdien</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(230, ['C'])">Valider</button>
+            <div class="explanation" id="explanation230">
+                <div class="result">Bonne réponse : C</div>
+                <p>Le muscle digastrique, en se contractant, tire le larynx vers le haut et vers l'avant, facilitant ainsi la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>231- Quel est le rôle du muscle constricteur supérieur du pharynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Élever le larynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Diminuer le diamètre du pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Ouvrir la trompe d'Eustache</div>
+                <div class="option" onclick="toggleSelection(this)">D. Tirer la langue en arrière</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(231, ['B'])">Valider</button>
+            <div class="explanation" id="explanation231">
+                <div class="result">Bonne réponse : B</div>
+                <p>Le constricteur supérieur réduit le diamètre du pharynx, facilitant le passage du bol alimentaire vers l'œsophage.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>232- Quel muscle est le principal responsable de l'élévation du larynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle crico-thyroïdien</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle thyro-aryténoïdien</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle digastrique</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle mylo-hyoïdien</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(232, ['C'])">Valider</button>
+            <div class="explanation" id="explanation232">
+                <div class="result">Bonne réponse : C</div>
+                <p>Le muscle digastrique, en se contractant, tire le larynx vers le haut et vers l'avant, facilitant ainsi la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>233- Quelle est la fonction du muscle constricteur moyen du pharynx ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Élever le larynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Diminuer le diamètre du pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Ouvrir la trompe d'Eustache</div>
+                <div class="option" onclick="toggleSelection(this)">D. Tirer la langue en arrière</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(233, ['B'])">Valider</button>
+            <div class="explanation" id="explanation233">
+                <div class="result">Bonne réponse : B</div>
+                <p>Le constricteur moyen aide à réduire le diamètre du pharynx, en particulier lors de la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>234- Quel muscle est le principal responsable de l'élévation du larynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle crico-thyroïdien</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle thyro-aryténoïdien</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle digastrique</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle mylo-hyoïdien</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(234, ['C'])">Valider</button>
+            <div class="explanation" id="explanation234">
+                <div class="result">Bonne réponse : C</div>
+                <p>Le muscle digastrique, en se contractant, tire le larynx vers le haut et vers l'avant, facilitant ainsi la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>235- Quelle est la fonction du muscle constricteur supérieur du pharynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Élever le larynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Diminuer le diamètre du pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Ouvrir la trompe d'Eustache</div>
+                <div class="option" onclick="toggleSelection(this)">D. Tirer la langue en arrière</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(235, ['B'])">Valider</button>
+            <div class="explanation" id="explanation235">
+                <div class="result">Bonne réponse : B</div>
+                <p>Le constricteur supérieur réduit le diamètre du pharynx, facilitant le passage du bol alimentaire vers l'œsophage.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>236- Quel muscle est le principal responsable de l'élévation du larynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle crico-thyroïdien</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle thyro-aryténoïdien</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle digastrique</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle mylo-hyoïdien</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(236, ['C'])">Valider</button>
+            <div class="explanation" id="explanation236">
+                <div class="result">Bonne réponse : C</div>
+                <p>Le muscle digastrique, en se contractant, tire le larynx vers le haut et vers l'avant, facilitant ainsi la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>237- Quelle est la fonction du muscle constricteur moyen du pharynx ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Élever le larynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Diminuer le diamètre du pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Ouvrir la trompe d'Eustache</div>
+                <div class="option" onclick="toggleSelection(this)">D. Tirer la langue en arrière</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(237, ['B'])">Valider</button>
+            <div class="explanation" id="explanation237">
+                <div class="result">Bonne réponse : B</div>
+                <p>Le constricteur moyen aide à réduire le diamètre du pharynx, en particulier lors de la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>238- Quel muscle est le principal responsable de l'élévation du larynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle crico-thyroïdien</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle thyro-aryténoïdien</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle digastrique</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle mylo-hyoïdien</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(238, ['C'])">Valider</button>
+            <div class="explanation" id="explanation238">
+                <div class="result">Bonne réponse : C</div>
+                <p>Le muscle digastrique, en se contractant, tire le larynx vers le haut et vers l'avant, facilitant ainsi la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>239- Quelle est la fonction du muscle constricteur supérieur du pharynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Élever le larynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Diminuer le diamètre du pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Ouvrir la trompe d'Eustache</div>
+                <div class="option" onclick="toggleSelection(this)">D. Tirer la langue en arrière</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(239, ['B'])">Valider</button>
+            <div class="explanation" id="explanation239">
+                <div class="result">Bonne réponse : B</div>
+                <p>Le constricteur supérieur réduit le diamètre du pharynx, facilitant le passage du bol alimentaire vers l'œsophage.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>240- Quel muscle est le principal responsable de l'élévation du larynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle crico-thyroïdien</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle thyro-aryténoïdien</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle digastrique</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle mylo-hyoïdien</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(240, ['C'])">Valider</button>
+            <div class="explanation" id="explanation240">
+                <div class="result">Bonne réponse : C</div>
+                <p>Le muscle digastrique, en se contractant, tire le larynx vers le haut et vers l'avant, facilitant ainsi la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>241- Quelle est la fonction du muscle constricteur moyen du pharynx ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Élever le larynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Diminuer le diamètre du pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Ouvrir la trompe d'Eustache</div>
+                <div class="option" onclick="toggleSelection(this)">D. Tirer la langue en arrière</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(241, ['B'])">Valider</button>
+            <div class="explanation" id="explanation241">
+                <div class="result">Bonne réponse : B</div>
+                <p>Le constricteur moyen aide à réduire le diamètre du pharynx, en particulier lors de la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>242- Quel muscle est le principal responsable de l'élévation du larynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle crico-thyroïdien</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle thyro-aryténoïdien</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle digastrique</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle mylo-hyoïdien</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(242, ['C'])">Valider</button>
+            <div class="explanation" id="explanation242">
+                <div class="result">Bonne réponse : C</div>
+                <p>Le muscle digastrique, en se contractant, tire le larynx vers le haut et vers l'avant, facilitant ainsi la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>243- Quelle est la fonction du muscle constricteur supérieur du pharynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Élever le larynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Diminuer le diamètre du pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Ouvrir la trompe d'Eustache</div>
+                <div class="option" onclick="toggleSelection(this)">D. Tirer la langue en arrière</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(243, ['B'])">Valider</button>
+            <div class="explanation" id="explanation243">
+                <div class="result">Bonne réponse : B</div>
+                <p>Le constricteur supérieur réduit le diamètre du pharynx, facilitant le passage du bol alimentaire vers l'œsophage.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>244- Quel muscle est le principal responsable de l'élévation du larynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle crico-thyroïdien</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle thyro-aryténoïdien</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle digastrique</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle mylo-hyoïdien</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(244, ['C'])">Valider</button>
+            <div class="explanation" id="explanation244">
+                <div class="result">Bonne réponse : C</div>
+                <p>Le muscle digastrique, en se contractant, tire le larynx vers le haut et vers l'avant, facilitant ainsi la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>245- Quelle est la fonction du muscle constricteur moyen du pharynx ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Élever le larynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Diminuer le diamètre du pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Ouvrir la trompe d'Eustache</div>
+                <div class="option" onclick="toggleSelection(this)">D. Tirer la langue en arrière</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(245, ['B'])">Valider</button>
+            <div class="explanation" id="explanation245">
+                <div class="result">Bonne réponse : B</div>
+                <p>Le constricteur moyen aide à réduire le diamètre du pharynx, en particulier lors de la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>246- Quel muscle est le principal responsable de l'élévation du larynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle crico-thyroïdien</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle thyro-aryténoïdien</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle digastrique</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle mylo-hyoïdien</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(246, ['C'])">Valider</button>
+            <div class="explanation" id="explanation246">
+                <div class="result">Bonne réponse : C</div>
+                <p>Le muscle digastrique, en se contractant, tire le larynx vers le haut et vers l'avant, facilitant ainsi la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>247- Quelle est la fonction du muscle constricteur supérieur du pharynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Élever le larynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Diminuer le diamètre du pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Ouvrir la trompe d'Eustache</div>
+                <div class="option" onclick="toggleSelection(this)">D. Tirer la langue en arrière</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(247, ['B'])">Valider</button>
+            <div class="explanation" id="explanation247">
+                <div class="result">Bonne réponse : B</div>
+                <p>Le constricteur supérieur réduit le diamètre du pharynx, facilitant le passage du bol alimentaire vers l'œsophage.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>248- Quel muscle est le principal responsable de l'élévation du larynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle crico-thyroïdien</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle thyro-aryténoïdien</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle digastrique</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle mylo-hyoïdien</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(248, ['C'])">Valider</button>
+            <div class="explanation" id="explanation248">
+                <div class="result">Bonne réponse : C</div>
+                <p>Le muscle digastrique, en se contractant, tire le larynx vers le haut et vers l'avant, facilitant ainsi la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>249- Quelle est la fonction du muscle constricteur moyen du pharynx ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Élever le larynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Diminuer le diamètre du pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Ouvrir la trompe d'Eustache</div>
+                <div class="option" onclick="toggleSelection(this)">D. Tirer la langue en arrière</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(249, ['B'])">Valider</button>
+            <div class="explanation" id="explanation249">
+                <div class="result">Bonne réponse : B</div>
+                <p>Le constricteur moyen aide à réduire le diamètre du pharynx, en particulier lors de la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>250- Quel muscle est le principal responsable de l'élévation du larynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle crico-thyroïdien</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle thyro-aryténoïdien</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle digastrique</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle mylo-hyoïdien</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(250, ['C'])">Valider</button>
+            <div class="explanation" id="explanation250">
+                <div class="result">Bonne réponse : C</div>
+                <p>Le muscle digastrique, en se contractant, tire le larynx vers le haut et vers l'avant, facilitant ainsi la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>251- Quelle est la fonction du muscle constricteur supérieur du pharynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Élever le larynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Diminuer le diamètre du pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Ouvrir la trompe d'Eustache</div>
+                <div class="option" onclick="toggleSelection(this)">D. Tirer la langue en arrière</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(251, ['B'])">Valider</button>
+            <div class="explanation" id="explanation251">
+                <div class="result">Bonne réponse : B</div>
+                <p>Le constricteur supérieur réduit le diamètre du pharynx, facilitant le passage du bol alimentaire vers l'œsophage.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>252- Quel muscle est le principal responsable de l'élévation du larynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle crico-thyroïdien</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle thyro-aryténoïdien</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle digastrique</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle mylo-hyoïdien</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(252, ['C'])">Valider</button>
+            <div class="explanation" id="explanation252">
+                <div class="result">Bonne réponse : C</div>
+                <p>Le muscle digastrique, en se contractant, tire le larynx vers le haut et vers l'avant, facilitant ainsi la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>253- Quelle est la fonction du muscle constricteur moyen du pharynx ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Élever le larynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Diminuer le diamètre du pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Ouvrir la trompe d'Eustache</div>
+                <div class="option" onclick="toggleSelection(this)">D. Tirer la langue en arrière</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(253, ['B'])">Valider</button>
+            <div class="explanation" id="explanation253">
+                <div class="result">Bonne réponse : B</div>
+                <p>Le constricteur moyen aide à réduire le diamètre du pharynx, en particulier lors de la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>254- Quel muscle est le principal responsable de l'élévation du larynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle crico-thyroïdien</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle thyro-aryténoïdien</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle digastrique</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle mylo-hyoïdien</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(254, ['C'])">Valider</button>
+            <div class="explanation" id="explanation254">
+                <div class="result">Bonne réponse : C</div>
+                <p>Le muscle digastrique, en se contractant, tire le larynx vers le haut et vers l'avant, facilitant ainsi la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>255- Quelle est la fonction du muscle constricteur supérieur du pharynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Élever le larynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Diminuer le diamètre du pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Ouvrir la trompe d'Eustache</div>
+                <div class="option" onclick="toggleSelection(this)">D. Tirer la langue en arrière</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(255, ['B'])">Valider</button>
+            <div class="explanation" id="explanation255">
+                <div class="result">Bonne réponse : B</div>
+                <p>Le constricteur supérieur réduit le diamètre du pharynx, facilitant le passage du bol alimentaire vers l'œsophage.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>256- Quel muscle est le principal responsable de l'élévation du larynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle crico-thyroïdien</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle thyro-aryténoïdien</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle digastrique</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle mylo-hyoïdien</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(256, ['C'])">Valider</button>
+            <div class="explanation" id="explanation256">
+                <div class="result">Bonne réponse : C</div>
+                <p>Le muscle digastrique, en se contractant, tire le larynx vers le haut et vers l'avant, facilitant ainsi la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>257- Quelle est la fonction du muscle constricteur moyen du pharynx ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Élever le larynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Diminuer le diamètre du pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Ouvrir la trompe d'Eustache</div>
+                <div class="option" onclick="toggleSelection(this)">D. Tirer la langue en arrière</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(257, ['B'])">Valider</button>
+            <div class="explanation" id="explanation257">
+                <div class="result">Bonne réponse : B</div>
+                <p>Le constricteur moyen aide à réduire le diamètre du pharynx, en particulier lors de la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>258- Quel muscle est le principal responsable de l'élévation du larynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle crico-thyroïdien</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle thyro-aryténoïdien</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle digastrique</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle mylo-hyoïdien</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(258, ['C'])">Valider</button>
+            <div class="explanation" id="explanation258">
+                <div class="result">Bonne réponse : C</div>
+                <p>Le muscle digastrique, en se contractant, tire le larynx vers le haut et vers l'avant, facilitant ainsi la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>259- Quelle est la fonction du muscle constricteur supérieur du pharynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Élever le larynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Diminuer le diamètre du pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Ouvrir la trompe d'Eustache</div>
+                <div class="option" onclick="toggleSelection(this)">D. Tirer la langue en arrière</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(259, ['B'])">Valider</button>
+            <div class="explanation" id="explanation259">
+                <div class="result">Bonne réponse : B</div>
+                <p>Le constricteur supérieur réduit le diamètre du pharynx, facilitant le passage du bol alimentaire vers l'œsophage.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>260- Quel muscle est le principal responsable de l'élévation du larynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle crico-thyroïdien</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle thyro-aryténoïdien</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle digastrique</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle mylo-hyoïdien</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(260, ['C'])">Valider</button>
+            <div class="explanation" id="explanation260">
+                <div class="result">Bonne réponse : C</div>
+                <p>Le muscle digastrique, en se contractant, tire le larynx vers le haut et vers l'avant, facilitant ainsi la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>261- Quelle est la fonction du muscle constricteur moyen du pharynx ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Élever le larynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Diminuer le diamètre du pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Ouvrir la trompe d'Eustache</div>
+                <div class="option" onclick="toggleSelection(this)">D. Tirer la langue en arrière</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(261, ['B'])">Valider</button>
+            <div class="explanation" id="explanation261">
+                <div class="result">Bonne réponse : B</div>
+                <p>Le constricteur moyen aide à réduire le diamètre du pharynx, en particulier lors de la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>262- Quel muscle est le principal responsable de l'élévation du larynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle crico-thyroïdien</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle thyro-aryténoïdien</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle digastrique</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle mylo-hyoïdien</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(262, ['C'])">Valider</button>
+            <div class="explanation" id="explanation262">
+                <div class="result">Bonne réponse : C</div>
+                <p>Le muscle digastrique, en se contractant, tire le larynx vers le haut et vers l'avant, facilitant ainsi la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>263- Quelle est la fonction du muscle constricteur supérieur du pharynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Élever le larynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Diminuer le diamètre du pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Ouvrir la trompe d'Eustache</div>
+                <div class="option" onclick="toggleSelection(this)">D. Tirer la langue en arrière</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(263, ['B'])">Valider</button>
+            <div class="explanation" id="explanation263">
+                <div class="result">Bonne réponse : B</div>
+                <p>Le constricteur supérieur réduit le diamètre du pharynx, facilitant le passage du bol alimentaire vers l'œsophage.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>264- Quel muscle est le principal responsable de l'élévation du larynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle crico-thyroïdien</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle thyro-aryténoïdien</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle digastrique</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle mylo-hyoïdien</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(264, ['C'])">Valider</button>
+            <div class="explanation" id="explanation264">
+                <div class="result">Bonne réponse : C</div>
+                <p>Le muscle digastrique, en se contractant, tire le larynx vers le haut et vers l'avant, facilitant ainsi la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>265- Quelle est la fonction du muscle constricteur moyen du pharynx ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Élever le larynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Diminuer le diamètre du pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Ouvrir la trompe d'Eustache</div>
+                <div class="option" onclick="toggleSelection(this)">D. Tirer la langue en arrière</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(265, ['B'])">Valider</button>
+            <div class="explanation" id="explanation265">
+                <div class="result">Bonne réponse : B</div>
+                <p>Le constricteur moyen aide à réduire le diamètre du pharynx, en particulier lors de la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>266- Quel muscle est le principal responsable de l'élévation du larynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle crico-thyroïdien</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle thyro-aryténoïdien</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle digastrique</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle mylo-hyoïdien</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(266, ['C'])">Valider</button>
+            <div class="explanation" id="explanation266">
+                <div class="result">Bonne réponse : C</div>
+                <p>Le muscle digastrique, en se contractant, tire le larynx vers le haut et vers l'avant, facilitant ainsi la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>267- Quelle est la fonction du muscle constricteur supérieur du pharynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Élever le larynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Diminuer le diamètre du pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Ouvrir la trompe d'Eustache</div>
+                <div class="option" onclick="toggleSelection(this)">D. Tirer la langue en arrière</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(267, ['B'])">Valider</button>
+            <div class="explanation" id="explanation267">
+                <div class="result">Bonne réponse : B</div>
+                <p>Le constricteur supérieur réduit le diamètre du pharynx, facilitant le passage du bol alimentaire vers l'œsophage.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>268- Quel muscle est le principal responsable de l'élévation du larynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle crico-thyroïdien</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle thyro-aryténoïdien</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle digastrique</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle mylo-hyoïdien</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(268, ['C'])">Valider</button>
+            <div class="explanation" id="explanation268">
+                <div class="result">Bonne réponse : C</div>
+                <p>Le muscle digastrique, en se contractant, tire le larynx vers le haut et vers l'avant, facilitant ainsi la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>269- Quelle est la fonction du muscle constricteur moyen du pharynx ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Élever le larynx</div>
+                <div class="option" onclick="toggleSelection(this)">B. Diminuer le diamètre du pharynx</div>
+                <div class="option" onclick="toggleSelection(this)">C. Ouvrir la trompe d'Eustache</div>
+                <div class="option" onclick="toggleSelection(this)">D. Tirer la langue en arrière</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(269, ['B'])">Valider</button>
+            <div class="explanation" id="explanation269">
+                <div class="result">Bonne réponse : B</div>
+                <p>Le constricteur moyen aide à réduire le diamètre du pharynx, en particulier lors de la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>270- Quel muscle est le principal responsable de l'élévation du larynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Le muscle crico-thyroïdien</div>
+                <div class="option" onclick="toggleSelection(this)">B. Le muscle thyro-aryténoïdien</div>
+                <div class="option" onclick="toggleSelection(this)">C. Le muscle digastrique</div>
+                <div class="option" onclick="toggleSelection(this)">D. Le muscle mylo-hyoïdien</div>
+            </div>
+            <button type="button" onclick="validateMultipleAnswer(270, ['C'])">Valider</button>
+            <div class="explanation" id="explanation270">
+                <div class="result">Bonne réponse : C</div>
+                <p>Le muscle digastrique, en se contractant, tire le larynx vers le haut et vers l'avant, facilitant ainsi la déglutition.</p>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>271- Quelle est la fonction du muscle constricteur supérieur du pharynx lors de la déglutition ?</h3>
+            <div class="options">
+                <div class="option" onclick="toggleSelection(this)">A. Élever le larynx</div>
+                <div

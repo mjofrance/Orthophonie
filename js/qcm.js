@@ -1,0 +1,298 @@
+document.addEventListener('DOMContentLoaded', () => {
+    const container = document.querySelector('.container');
+
+    // Un lien d'évitement pour les utilisateurs au clavier.
+    const skip = document.createElement('a');
+    skip.className = 'skip-link';
+    skip.href = '#main-content';
+    skip.textContent = 'Aller au contenu';
+    document.body.prepend(skip);
+
+    if (container) {
+        container.id = 'main-content';
+        container.setAttribute('role', 'main');
+
+        const homeLinks = document.querySelectorAll('.home-link');
+        homeLinks.forEach(link => {
+            link.href = '../../index.html';
+            link.setAttribute('aria-label', "Retour à l'accueil");
+        });
+
+        container.querySelectorAll('[onclick]').forEach(element => {
+            const onclick = element.getAttribute('onclick') || '';
+
+            const validateMatch = onclick.match(/validateMultipleAnswer\s*\((.*)\)$/);
+            if (validateMatch) {
+                const argumentsText = validateMatch[1];
+                const arrayMatch = argumentsText.match(/\[([^\]]*)\]/);
+                const answers = arrayMatch
+                    ? arrayMatch[1].split(',').map(answer => answer.replace(/[\'\"\s]/g, '')).filter(Boolean)
+                    : [];
+                element.dataset.correctAnswers = JSON.stringify(answers);
+
+                const explanationMatch = argumentsText.match(/[\'\"]([^\'\"]*explanation[^\'\"]*)[\'\"]/i);
+                if (explanationMatch) element.dataset.explanationId = explanationMatch[1];
+            }
+
+            const directExplanationMatch = onclick.match(/getElementById\([\'\"]([^\'\"]+)[\'\"]\)/);
+            if (directExplanationMatch) element.dataset.explanationId = directExplanationMatch[1];
+
+            const checkMatch = onclick.match(/checkAnswer\([^,]+,[\s]*[\'\"]([^\'\"]+)[\'\"]/);
+            if (checkMatch) element.dataset.checkAnswer = checkMatch[1].toLowerCase();
+
+            const checkExplanationMatch = onclick.match(/checkAnswer\([^,]+,[^,]+,[\s]*[\'\"]([^\'\"]+)[\'\"]\)/);
+            if (checkExplanationMatch) element.dataset.explanationId = checkExplanationMatch[1];
+
+            element.removeAttribute('onclick');
+        });
+
+        const toolbar = document.createElement('div');
+        toolbar.className = 'quiz-toolbar';
+        toolbar.innerHTML = `
+            <div class="quiz-progress" aria-live="polite">
+                <strong>Progression</strong>
+                <span class="progress-count">0 / 0</span>
+            </div>
+            <div class="progress-track" aria-hidden="true"><div class="progress-bar"></div></div>
+            <div class="quiz-score">Score : <strong>0</strong></div>
+            <button type="button" class="reset-quiz">Recommencer</button>
+        `;
+        container.prepend(toolbar);
+
+        const questionElements = [...container.querySelectorAll('.question')];
+        questionElements.forEach((question, index) => {
+            question.dataset.questionIndex = String(index + 1);
+            question.setAttribute('aria-labelledby', `question-title-${index + 1}`);
+
+            const title = question.querySelector('h3');
+            if (title) title.id = `question-title-${index + 1}`;
+
+            const textareas = [...question.querySelectorAll('textarea')];
+            textareas.forEach((textarea, textareaIndex) => {
+                if (!textarea.id) textarea.id = `answer-${index + 1}-${textareaIndex + 1}`;
+                const label = document.createElement('label');
+                label.htmlFor = textarea.id;
+                label.textContent = 'Votre réponse';
+                textarea.before(label);
+            });
+
+            const explanation = question.querySelector('.explanation');
+            if (explanation) {
+                explanation.setAttribute('aria-live', 'polite');
+                explanation.setAttribute('role', 'status');
+            }
+        });
+
+        // Transforme les options historiques en véritables boutons accessibles.
+        container.querySelectorAll('.option').forEach((option, index) => {
+            if (option.tagName !== 'BUTTON') {
+                const button = document.createElement('button');
+                button.type = 'button';
+                button.className = option.className;
+                button.innerHTML = option.innerHTML;
+                button.dataset.originalText = (option.textContent || '').trim();
+                button.setAttribute('aria-pressed', 'false');
+                for (const attr of [...option.attributes]) {
+                    if (attr.name.startsWith('data-')) button.setAttribute(attr.name, attr.value);
+                }
+                option.replaceWith(button);
+            } else {
+                option.dataset.originalText = (option.textContent || '').trim();
+                option.setAttribute('aria-pressed', 'false');
+            }
+        });
+
+        let answered = 0;
+        let score = 0;
+
+        const updateProgress = () => {
+            const total = questionElements.length;
+            const percent = total ? Math.round((answered / total) * 100) : 0;
+            toolbar.querySelector('.progress-count').textContent = `${answered} / ${total}`;
+            toolbar.querySelector('.progress-bar').style.width = `${percent}%`;
+            toolbar.querySelector('.quiz-score strong').textContent = String(score);
+        };
+
+        const markAnswered = question => {
+            if (!question.classList.contains('answered')) {
+                question.classList.add('answered');
+                answered += 1;
+            }
+            updateProgress();
+        };
+
+        container.addEventListener('click', event => {
+            const option = event.target.closest('.option');
+            if (option) {
+                option.setAttribute('aria-pressed', option.classList.toggle('selected') ? 'true' : 'false');
+                if (option.dataset.checkAnswer) {
+                    window.checkAnswer(option, option.dataset.checkAnswer, option.dataset.explanationId);
+                }
+                return;
+            }
+
+            const validateButton = event.target.closest('button');
+            if (!validateButton) return;
+
+            if (validateButton.classList.contains('reset-quiz')) return;
+
+            const question = validateButton.closest('.question');
+            if (!question) return;
+
+            if (validateButton.dataset.correctAnswers) {
+                const answers = JSON.parse(validateButton.dataset.correctAnswers);
+                const explanationId = validateButton.dataset.explanationId;
+                window.validateMultipleAnswer(validateButton, explanationId, answers);
+                return;
+            }
+
+            if (validateButton.dataset.explanationId) {
+                window.showExplanation(validateButton.dataset.explanationId, validateButton);
+                return;
+            }
+
+            // Questionnaire à saisie libre / QROC.
+            const textarea = question.querySelector('textarea');
+            if (textarea) {
+                const explanation = question.querySelector('.explanation');
+                if (explanation) {
+                    explanation.style.display = 'block';
+                    markAnswered(question);
+                }
+            }
+        });
+
+        toolbar.querySelector('.reset-quiz').addEventListener('click', () => {
+            answered = 0;
+            score = 0;
+            questionElements.forEach(question => {
+                question.classList.remove('answered');
+                question.querySelectorAll('.option').forEach(option => {
+                    option.classList.remove('selected', 'correct', 'incorrect');
+                    option.setAttribute('aria-pressed', 'false');
+                    if ('disabled' in option) option.disabled = false;
+                });
+                const explanation = question.querySelector('.explanation');
+                if (explanation) explanation.style.display = 'none';
+            });
+            updateProgress();
+        });
+
+        updateProgress();
+
+        // Fonctions compatibles avec les anciens attributs onclick des cinq pilotes.
+        window.toggleSelection = element => {
+            if (!element || !element.classList) return;
+            const selected = element.classList.toggle('selected');
+            element.setAttribute('aria-pressed', selected ? 'true' : 'false');
+        };
+
+        window.validateMultipleAnswer = (questionNumberOrButton, secondArg, thirdArg) => {
+            let button;
+            let correctAnswers;
+            let explanationId;
+
+            if (typeof questionNumberOrButton === 'object') {
+                button = questionNumberOrButton;
+                explanationId = typeof secondArg === 'string' ? secondArg : null;
+                correctAnswers = Array.isArray(thirdArg) ? thirdArg : (Array.isArray(secondArg) ? secondArg : []);
+            } else {
+                correctAnswers = Array.isArray(secondArg) ? secondArg : [];
+                button = document.querySelector(`.question button[onclick*="validateMultipleAnswer(${questionNumberOrButton}"]`);
+            }
+
+            const question = button?.closest('.question') || document.querySelectorAll('.question')[Number(questionNumberOrButton) - 1];
+            if (!question) return;
+
+            const normalized = correctAnswers.map(answer => String(answer).trim().toUpperCase());
+            let correctSelections = 0;
+            let selectedCount = 0;
+
+            question.querySelectorAll('.option').forEach(option => {
+                const text = (option.dataset.originalText || option.textContent).trim();
+                const letter = text.charAt(0).toUpperCase();
+                const selected = option.classList.contains('selected');
+                if (selected) selectedCount += 1;
+                if (normalized.includes(letter)) {
+                    option.classList.add('correct');
+                    if (selected) correctSelections += 1;
+                } else if (selected) {
+                    option.classList.add('incorrect');
+                }
+                option.classList.remove('selected');
+                option.setAttribute('aria-pressed', 'false');
+            });
+
+            const isCorrect = correctSelections === normalized.length && selectedCount === normalized.length;
+            if (isCorrect) {
+                if (!question.classList.contains('answered')) score += 1;
+                question.dataset.result = 'correct';
+            } else {
+                question.dataset.result = 'incorrect';
+            }
+
+            const explanation = explanationId
+                ? document.getElementById(explanationId)
+                : question.querySelector('.explanation');
+            if (explanation) explanation.style.display = 'block';
+            markAnswered(question);
+        };
+
+        window.checkAnswer = (element, correctAnswer, explanationId) => {
+            const question = element.closest('.question');
+            const options = element.parentElement.querySelectorAll('.option');
+            const wanted = String(correctAnswer).trim().toLowerCase();
+            let chosenText = (element.dataset.originalText || element.textContent).trim().toLowerCase();
+
+            options.forEach(option => {
+                option.classList.remove('correct', 'incorrect');
+                const text = (option.dataset.originalText || option.textContent).trim().toLowerCase();
+                if (text === wanted) {
+                    option.classList.add('correct');
+                } else if (option === element) {
+                    option.classList.add('incorrect');
+                }
+                option.setAttribute('aria-pressed', option === element ? 'true' : 'false');
+            });
+
+            if (chosenText === wanted) {
+                if (!question.classList.contains('answered')) score += 1;
+                question.dataset.result = 'correct';
+            } else {
+                question.dataset.result = 'incorrect';
+            }
+
+            const explanation = explanationId
+                ? document.getElementById(explanationId)
+                : question?.querySelector('.explanation');
+            if (explanation) explanation.style.display = 'block';
+            if (question) markAnswered(question);
+        };
+
+        window.showExplanation = (explanationId, button) => {
+            const explanation = document.getElementById(explanationId);
+            if (explanation) {
+                explanation.style.display = 'block';
+                const question = button?.closest('.question') || explanation.closest('.question');
+                if (question) markAnswered(question);
+            }
+        };
+    }
+
+    // Recherche rapide sur la page d'accueil.
+    const searchInput = document.querySelector('#qcm-search');
+    if (searchInput) {
+        const searchable = [...document.querySelectorAll('.category li')];
+        searchInput.addEventListener('input', () => {
+            const query = searchInput.value.trim().toLocaleLowerCase('fr');
+            searchable.forEach(item => {
+                item.hidden = query.length > 0 && !item.textContent.toLocaleLowerCase('fr').includes(query);
+            });
+
+            document.querySelectorAll('.category').forEach(category => {
+                const visibleItems = [...category.querySelectorAll('li')].filter(item => !item.hidden);
+                category.hidden = visibleItems.length === 0;
+            });
+        });
+    }
+});

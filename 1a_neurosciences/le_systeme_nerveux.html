@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>QCM : Le Système Nerveux - Vrai ou Faux</title>
     <link rel="stylesheet" href="../css/styles.css">
+    <script src="../js/qcm.js" defer></script>
 </head>
 <body>
     <div class="container">
@@ -533,25 +534,5 @@
         <a href="https://mjofrance.github.io/Orthophonie/" class="home-link">Retour à l'accueil</a>
     </div>
 
-    <script>
-        function checkAnswer(element, correctAnswer) {
-            const options = element.parentElement.querySelectorAll('.option');
-            options.forEach(option => {
-                option.classList.remove('correct', 'incorrect');
-                if ((correctAnswer === 'vrai' && option.textContent === 'Vrai') ||
-                    (correctAnswer === 'faux' && option.textContent === 'Faux')) {
-                    option.classList.add('correct');
-                } else if (option === element) {
-                    option.classList.add('incorrect');
-                }
-            });
-            // Extraction du numéro de la question pour afficher l'explication correspondante
-            const questionNumber = element.parentElement.parentElement.querySelector('h3').textContent.split('.')[0];
-            const explanationDiv = document.getElementById(`explanation${questionNumber.trim()}`);
-            if (explanationDiv) {
-                explanationDiv.style.display = "block";
-            }
-        }
-    </script>
 </body>
 </html>

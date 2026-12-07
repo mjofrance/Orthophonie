@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>QCM : TD 3 - Somesthésie - Nociception - Mémoire</title>
     <link rel="stylesheet" href="../css/styles.css">
+    <script src="../js/qcm.js" defer></script>
 </head>
 <body>
     <div class="container">
@@ -585,25 +586,5 @@
         <a href="https://mjofrance.github.io/Orthophonie/" class="home-link">Retour à l'accueil</a>
     </div>
 
-    <script>
-        function toggleSelection(element) {
-            element.classList.toggle("selected");
-        }
-
-        function validateMultipleAnswer(questionNumber, correctAnswers) {
-            const questionElement = document.getElementById(`explanation${questionNumber}`).parentElement;
-            const options = questionElement.querySelectorAll('.option');
-            options.forEach(option => {
-                const optionLetter = option.textContent.charAt(0);
-                if (correctAnswers.includes(optionLetter)) {
-                    option.classList.add("correct");
-                } else if (option.classList.contains("selected")) {
-                    option.classList.add("incorrect");
-                }
-                option.classList.remove("selected");
-            });
-            document.getElementById(`explanation${questionNumber}`).style.display = "block";
-        }
-    </script>
 </body>
 </html>

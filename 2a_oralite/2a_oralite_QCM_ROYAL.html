@@ -6,6 +6,7 @@
     <title>QCM : Oralité et Déglutition</title>
     <!-- Lien vers le fichier CSS externe conforme à l'arborescence -->
     <link rel="stylesheet" href="../css/styles.css">
+    <script src="../js/qcm.js" defer></script>
 </head>
 <body>
     <div class="container">
@@ -744,49 +745,5 @@
     </div>
 
     <!-- Scripts de validation interactifs conformes au modèle -->
-    <script>
-        function toggleSelection(element) {
-            element.classList.toggle("selected");
-        }
-
-        function validateMultipleAnswer(btnElement, explanationId, correctAnswers) {
-            const questionElement = btnElement.parentElement;
-            const options = questionElement.querySelectorAll('.option');
-            
-            options.forEach(option => {
-                const optionLetter = option.textContent.trim().charAt(0);
-                if (correctAnswers.includes(optionLetter)) {
-                    option.classList.add("correct");
-                } else if (option.classList.contains("selected")) {
-                    option.classList.add("incorrect");
-                }
-                option.classList.remove("selected");
-            });
-
-            const expElement = document.getElementById(explanationId);
-            if (expElement) {
-                expElement.style.display = "block";
-            }
-        }
-
-        function checkAnswer(element, correctAnswer, explanationId) {
-            const options = element.parentElement.querySelectorAll('.option');
-            options.forEach(option => {
-                option.classList.remove('correct', 'incorrect');
-                const text = option.textContent.trim().toLowerCase();
-                if ((correctAnswer === 'vrai' && text === 'vrai') ||
-                    (correctAnswer === 'faux' && text === 'faux')) {
-                    option.classList.add('correct');
-                } else if (option === element) {
-                    option.classList.add('incorrect');
-                }
-            });
-
-            const expElement = document.getElementById(explanationId);
-            if (expElement) {
-                expElement.style.display = "block";
-            }
-        }
-    </script>
 </body>
 </html>
