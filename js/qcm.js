@@ -8,13 +8,25 @@ document.addEventListener('DOMContentLoaded', () => {
     skip.textContent = 'Aller au contenu';
     document.body.prepend(skip);
 
+    document.querySelectorAll('script:not([src])').forEach(script => script.remove());
+
     if (container) {
         container.id = 'main-content';
         container.setAttribute('role', 'main');
 
+        document.querySelectorAll('img').forEach((image, index) => {
+            if (!image.hasAttribute('alt')) {
+                image.alt = `Illustration du questionnaire ${index + 1}`;
+            }
+            if (!image.hasAttribute('loading')) image.loading = 'lazy';
+            if (!image.hasAttribute('decoding')) image.decoding = 'async';
+        });
+
         const homeLinks = document.querySelectorAll('.home-link');
         homeLinks.forEach(link => {
-            link.href = 'https://mjofrance.github.io/Orthophonie/';
+            link.href = window.location.protocol === 'file:'
+                ? '../../index.html'
+                : 'https://mjofrance.github.io/Orthophonie/';
             link.setAttribute('aria-label', "Retour à l'accueil");
         });
 
@@ -37,11 +49,14 @@ document.addEventListener('DOMContentLoaded', () => {
             const directExplanationMatch = onclick.match(/getElementById\([\'\"]([^\'\"]+)[\'\"]\)/);
             if (directExplanationMatch) element.dataset.explanationId = directExplanationMatch[1];
 
-            const checkMatch = onclick.match(/checkAnswer\([^,]+,[\s]*[\'\"]([^\'\"]+)[\'\"]/);
+            const checkMatch = onclick.match(/(?:checkAnswer|checkTrueFalse)\([^,]+,[\s]*[\'\"]([^\'\"]+)[\'\"]/);
             if (checkMatch) element.dataset.checkAnswer = checkMatch[1].toLowerCase();
 
-            const checkExplanationMatch = onclick.match(/checkAnswer\([^,]+,[^,]+,[\s]*[\'\"]([^\'\"]+)[\'\"]\)/);
+            const checkExplanationMatch = onclick.match(/(?:checkAnswer|checkTrueFalse)\([^,]+,[^,]+,[\s]*[\'\"]([^\'\"]+)[\'\"]\)/);
             if (checkExplanationMatch) element.dataset.explanationId = checkExplanationMatch[1];
+
+            const checkNumberMatch = onclick.match(/checkTrueFalse\([^,]+,[^,]+,[\s]*(\d+)\)/);
+            if (checkNumberMatch) element.dataset.explanationId = `explanation${checkNumberMatch[1]}`;
 
             element.removeAttribute('onclick');
         });
@@ -167,6 +182,8 @@ document.addEventListener('DOMContentLoaded', () => {
             score = 0;
             questionElements.forEach(question => {
                 question.classList.remove('answered');
+                question.removeAttribute('data-result');
+                question.querySelectorAll('textarea').forEach(textarea => { textarea.value = ''; });
                 question.querySelectorAll('.option').forEach(option => {
                     option.classList.remove('selected', 'correct', 'incorrect');
                     option.setAttribute('aria-pressed', 'false');
@@ -242,12 +259,21 @@ document.addEventListener('DOMContentLoaded', () => {
             const question = element.closest('.question');
             const options = element.parentElement.querySelectorAll('.option');
             const wanted = String(correctAnswer).trim().toLowerCase();
-            let chosenText = (element.dataset.originalText || element.textContent).trim().toLowerCase();
+            const chosenText = (element.dataset.originalText || element.textContent).trim();
+            const chosenLetter = chosenText.charAt(0).toUpperCase();
+            const wantedLetter = wanted.length === 1 ? wanted.toUpperCase() : '';
+            const isLetterAnswer = wantedLetter !== '' && /^[A-Z]$/.test(wantedLetter);
 
             options.forEach(option => {
                 option.classList.remove('correct', 'incorrect');
-                const text = (option.dataset.originalText || option.textContent).trim().toLowerCase();
-                if (text === wanted) {
+                const text = (option.dataset.originalText || option.textContent).trim();
+                const letter = text.charAt(0).toUpperCase();
+                const textLower = text.toLowerCase();
+                const isCorrectOption = isLetterAnswer
+                    ? letter === wantedLetter
+                    : textLower === wanted;
+
+                if (isCorrectOption) {
                     option.classList.add('correct');
                 } else if (option === element) {
                     option.classList.add('incorrect');
@@ -255,27 +281,30 @@ document.addEventListener('DOMContentLoaded', () => {
                 option.setAttribute('aria-pressed', option === element ? 'true' : 'false');
             });
 
-            if (chosenText === wanted) {
+            const chosenIsCorrect = isLetterAnswer
+                ? chosenLetter === wantedLetter
+                : chosenText.toLowerCase() === wanted;
+
+            if (chosenIsCorrect) {
                 if (!question.classList.contains('answered')) score += 1;
                 question.dataset.result = 'correct';
             } else {
                 question.dataset.result = 'incorrect';
             }
 
-            const explanation = explanationId
-                ? document.getElementById(explanationId)
-                : question?.querySelector('.explanation');
+            let resolvedExplanation = null;
+            if (typeof explanationId === 'number') {
+                resolvedExplanation = document.getElementById(`explanation${explanationId}`);
+            } else if (typeof explanationId === 'string') {
+                resolvedExplanation = document.getElementById(explanationId);
+            }
+            const explanation = resolvedExplanation || question?.querySelector('.explanation');
             if (explanation) explanation.style.display = 'block';
             if (question) markAnswered(question);
         };
 
-        window.showExplanation = (explanationId, button) => {
-            const explanation = document.getElementById(explanationId);
-            if (explanation) {
-                explanation.style.display = 'block';
-                const question = button?.closest('.question') || explanation.closest('.question');
-                if (question) markAnswered(question);
-            }
+        window.checkTrueFalse = (element, correctAnswer, questionNumber) => {
+            window.checkAnswer(element, correctAnswer, questionNumber ? `explanation${questionNumber}` : null);
         };
     }
 
