@@ -171,21 +171,6 @@
       ]
     },
     {
-      "name": "Neurologie",
-      "items": [
-        {
-          "title": "AVC Cartes",
-          "href": "./data/neurologie/AVC-Cartes.json",
-          "type": "flashcards"
-        },
-        {
-          "title": "AVC Quiz",
-          "href": "./data/neurologie/AVC-Quiz.json",
-          "type": "quiz"
-        }
-      ]
-    },
-    {
       "name": "Neuroscience 2",
       "items": [
         {
@@ -517,6 +502,21 @@
           "title": "Questions Générales : Sciences du Langage",
           "href": "1a_sciences_langage/sciences_langage_QCM_general.html",
           "type": "html"
+        }
+      ]
+    },
+    {
+      "name": "Test Neurologie",
+      "items": [
+        {
+          "title": "AVC Cartes",
+          "href": "./data/test_neurologie/AVC-Cartes.json",
+          "type": "flashcards"
+        },
+        {
+          "title": "AVC Quiz",
+          "href": "./data/test_neurologie/AVC-Quiz.json",
+          "type": "quiz"
         }
       ]
     }
