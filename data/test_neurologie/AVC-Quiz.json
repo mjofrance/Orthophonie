@@ -1,0 +1,138 @@
+{
+  "title": "AVC Quiz",
+  "type": "quiz",
+  "questions": [
+    {
+      "question": "Quelle est la répartition épidémiologique habituelle entre les accidents vasculaires cérébraux (AVC) d'origine ischémique et ceux d'origine hémorragique ?",
+      "options": [
+        "15 % d'AVC ischémiques et 85 % d'AVC hémorragiques",
+        "50 % d'AVC ischémiques et 50 % d'AVC hémorragiques",
+        "85 % d'AVC ischémiques et 15 % d'AVC hémorragiques",
+        "70 % d'AVC ischémiques et 30 % d'AVC hémorragiques"
+      ],
+      "hint": "Réfléchissez au mécanisme le plus fréquent (caillot/thrombose) par rapport aux saignements intracérébraux.",
+      "correct_answer": "85 % d'AVC ischémiques et 15 % d'AVC hémorragiques"
+    },
+    {
+      "question": "Un patient admis pour un AVC présente un déficit moteur nettement prédominant au membre inférieur (déficit crural) associé à un syndrome frontal. Quelle artère cérébrale est la plus probablement touchée ?",
+      "options": [
+        "L'artère cérébrale antérieure",
+        "L'artère cérébrale moyenne (sylvienne) profonde",
+        "L'artère cérébrale moyenne (sylvienne) superficielle",
+        "L'artère vertébrale"
+      ],
+      "hint": "Pensez à l'artère qui irrigue la face interne des hémisphères cérébraux où se projette la commande de la jambe.",
+      "correct_answer": "L'artère cérébrale antérieure"
+    },
+    {
+      "question": "Parmi les facteurs suivants, lesquels sont identifiés comme favorisant la formation d'athérome dans le mécanisme athéro-thrombotique de l'AVC ischémique ?",
+      "options": [
+        "L'hypercholestérolémie",
+        "L'hypertension artérielle (HTA)",
+        "Le tabagisme",
+        "Le diabète"
+      ],
+      "hint": "Considérez les quatre facteurs de risque cardiovasculaires vasculaires majeurs mentionnés dans le cours.",
+      "correct_answer": "L'hypercholestérolémie"
+    },
+    {
+      "question": "Quelle est la cause sous-jacente responsable de 50 % des accidents vasculaires cérébraux de type hémorragique ?",
+      "options": [
+        "Les tumeurs cérébrales malignes",
+        "La rupture d'anévrisme artériel",
+        "L'hypertension artérielle (HTA) chronique",
+        "Un trouble de l'hémostase d'origine congénitale"
+      ],
+      "hint": "Identifiez le facteur vasculaire systémique le plus répandu menant à la fragilisation artérielle continue.",
+      "correct_answer": "L'hypertension artérielle (HTA) chronique"
+    },
+    {
+      "question": "Concernant l'héminégligence à la suite d'un AVC, quelles affirmations sont correctes ?",
+      "options": [
+        "Elle correspond à l'incapacité de réagir ou de s'orienter vers des stimulations présentées dans l'hémiespace controlatéral à la lésion.",
+        "Elle survient chez environ 50 % des patients présentant une lésion cérébrale droite.",
+        "Elle s'explique intégralement par une baisse d'acuité visuelle au niveau de l'œil du côté lésé.",
+        "Elle peut s'exprimer dans les domaines perceptif (sensoriel), moteur et représentationnel."
+      ],
+      "hint": "Réfléchissez à l'hémisphère cérébral principalement concerné et à la nature attentionnelle du déficit.",
+      "correct_answer": "Elle correspond à l'incapacité de réagir ou de s'orienter vers des stimulations présentées dans l'hémiespace controlatéral à la lésion."
+    },
+    {
+      "question": "Au cours de la phase initiale de récupération motrice après un AVC, au niveau de quelles structures anatomiques la commande motrice réapparaît-elle préférentiellement en premier ?",
+      "options": [
+        "Au niveau de la main et des doigts (distal)",
+        "De façon parfaitement symétrique sur les extenseurs et les fléchisseurs",
+        "Exclusivement sur les extenseurs du membre supérieur",
+        "Au niveau du tronc et des racines des membres (proximal)"
+      ],
+      "hint": "Distinguez l'axe central/proximal du corps par rapport aux extrémités distales.",
+      "correct_answer": "Au niveau du tronc et des racines des membres (proximal)"
+    },
+    {
+      "question": "Qu'est-ce qui caractérise un 'syndrome alterne' lors d'une atteinte ischémique du tronc cérébral ?",
+      "options": [
+        "Une atteinte directe des nerfs crâniens du côté de la lésion et une atteinte croisée des voies longues (motrices/sensitives)",
+        "Une atteinte motrice bilatérale stricte des quatre membres sans atteinte de la face",
+        "L'absence totale d'atteinte des nerfs crâniens associée à une aphasie globale",
+        "Une paralysie faciale et un déficit moteur situés du même côté que la lésion cérébrale"
+      ],
+      "hint": "Considérez le sens du mot 'alterne' : une atteinte d'un côté pour la tête (nerfs crâniens) et du côté opposé pour le corps (voies longues).",
+      "correct_answer": "Une atteinte directe des nerfs crâniens du côté de la lésion et une atteinte croisée des voies longues (motrices/sensitives)"
+    },
+    {
+      "question": "Quelle est l'évolution clinique typique de la proportion d'aphasies globales entre la phase initiale post-AVC et la phase chronique (au-delà d'un an) ?",
+      "options": [
+        "Elle reste constante à 32 % au cours du temps.",
+        "Elle augmente pour atteindre 50 % des patients aphasiques après un an.",
+        "Elle passe de 32 % en phase initiale à environ 7 % à plus d'un an.",
+        "Elle chute à 0 % dès le troisième mois chez tous les patients."
+      ],
+      "hint": "Pensez au taux initial de réduction massive du langage qui régresse fortement avec le temps.",
+      "correct_answer": "Elle passe de 32 % en phase initiale à environ 7 % à plus d'un an."
+    },
+    {
+      "question": "Parmi les éléments suivants, lesquels sont considérés comme des facteurs cliniques de mauvais pronostic pour la récupération fonctionnelle et l'autonomie post-AVC ?",
+      "options": [
+        "Un score NIHSS initial supérieur à 16 (et particulièrement > 22)",
+        "La présence d'une héminégligence spatiale",
+        "La persistance d'une incontinence urinaire au-delà de 3 mois",
+        "La présence d'un déficit postural marqué (non-acquisition de l'équilibre assis)"
+      ],
+      "hint": "Sélectionnez les indicateurs qui témoignent d'une atteinte neurologique globale sévère ou d'un frein majeur à la rééducation.",
+      "correct_answer": "Un score NIHSS initial supérieur à 16 (et particulièrement > 22)"
+    },
+    {
+      "question": "Comment se définit l'apraxie gestuelle dans la sémiologie neurologique après un AVC ?",
+      "options": [
+        "Un trouble de la réalisation des gestes qui ne s'explique ni par un déficit moteur ou sensitif, ni par des mouvements anormaux.",
+        "Un trouble de la coordination des mouvements d'origine cérébelleuse.",
+        "Une faiblesse musculaire directe du bras secondaire à la lésion du faisceau pyramidal.",
+        "Un oubli attentionnel du membre supérieur controlatéral à la lésion cérébrale."
+      ],
+      "hint": "Considérez la nature cognitive/conceptuelle du geste au-delà de la simple commande motrice mécanique.",
+      "correct_answer": "Un trouble de la réalisation des gestes qui ne s'explique ni par un déficit moteur ou sensitif, ni par des mouvements anormaux."
+    },
+    {
+      "question": "Concernant la réapparition sélective de la commande motrice aux membres inférieurs et supérieurs lors de la récupération, quelles affirmations sont exactes ?",
+      "options": [
+        "Au membre supérieur, le contrôle moteur réapparaît mieux sur les muscles fléchisseurs que sur les extenseurs.",
+        "L'hyperactivité musculaire (spastique) est absente chez la majorité des patients victimes d'AVC.",
+        "Au membre inférieur, la commande réapparaît d'abord sur les adducteurs de hanche et les extenseurs de genou.",
+        "Au membre inférieur, la dorsiflexion du pied et la flexion du genou réapparaissent en premier lieu."
+      ],
+      "hint": "Considérez les synergies motrices préférentielles en flexion (membre supérieur) et en extension/appui (membre inférieur).",
+      "correct_answer": "Au membre supérieur, le contrôle moteur réapparaît mieux sur les muscles fléchisseurs que sur les extenseurs."
+    },
+    {
+      "question": "Quelle est l'influence de l'âge du patient sur le pronostic de récupération et d'autonomie après un AVC ?",
+      "options": [
+        "Les patients de plus de 85 ans récupèrent plus rapidement que les sujets jeunes grâce à la plasticité tardive.",
+        "Seul l'âge pédiatrique est associé à un mauvais pronostic de récupération fonctionnelle.",
+        "L'âge n'a strictement aucun impact sur le pronostic de récupération motrice.",
+        "L'âge a une tendance générale à une influence négative, qui devient surtout nette au-delà de 85 ans."
+      ],
+      "hint": "Pensez au seuil d'âge particulièrement avancé mentionné dans les indicateurs démographiques du cours.",
+      "correct_answer": "L'âge a une tendance générale à une influence négative, qui devient surtout nette au-delà de 85 ans."
+    }
+  ]
+}

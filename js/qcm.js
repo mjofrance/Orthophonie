@@ -339,20 +339,63 @@ document.addEventListener('DOMContentLoaded', () => {
         };
     }
 
-    // Recherche rapide sur la page d'accueil.
-    const searchInput = document.querySelector('#qcm-search');
-    if (searchInput) {
-        const searchable = [...document.querySelectorAll('.category li')];
-        searchInput.addEventListener('input', () => {
-            const query = searchInput.value.trim().toLocaleLowerCase('fr');
-            searchable.forEach(item => {
-                item.hidden = query.length > 0 && !item.textContent.toLocaleLowerCase('fr').includes(query);
-            });
+    // Chargement automatique du catalogue JSON sur la page d'accueil.
+    const catalogueHost = document.querySelector('#json-catalogue');
+    if (catalogueHost) {
+        const normaliseCategory = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 
-            document.querySelectorAll('.category').forEach(category => {
-                const visibleItems = [...category.querySelectorAll('li')].filter(item => !item.hidden);
-                category.hidden = visibleItems.length === 0;
+        fetch('./data/catalogue.json')
+            .then(response => {
+                if (!response.ok) throw new Error(`Catalogue indisponible (${response.status})`);
+                return response.json();
+            })
+            .then(catalogue => {
+                (catalogue.categories || []).forEach(category => {
+                    const key = normaliseCategory(category.name);
+                    let section = [...document.querySelectorAll('.category')].find(existing => {
+                        const heading = existing.querySelector('h2');
+                        return heading && normaliseCategory(heading.textContent) === key;
+                    });
+
+                    if (!section) {
+                        section = document.createElement('section');
+                        section.className = 'category';
+                        const heading = document.createElement('h2');
+                        heading.textContent = category.name;
+                        const list = document.createElement('ul');
+                        list.className = 'qcm-list';
+                        section.append(heading, list);
+                        catalogueHost.appendChild(section);
+                    }
+
+                    const list = section.querySelector('.qcm-list');
+                    (category.items || []).forEach(item => {
+                        if (!item.href) return;
+                        if ([...list.querySelectorAll('a')].some(link => link.getAttribute('href') === item.href)) return;
+
+                        const li = document.createElement('li');
+                        const link = document.createElement('a');
+                        if (item.type === 'quiz' || item.type === 'flashcards') {
+                            const page = item.type === 'quiz' ? 'quiz.html' : 'cartes.html';
+                            link.href = `./${page}?file=${encodeURIComponent(item.href.replace(/^\.\//, ''))}`;
+                        } else {
+                            link.href = item.href;
+                        }
+                        link.textContent = item.title;
+                        li.appendChild(link);
+
+                        if (item.type === 'quiz' || item.type === 'flashcards') {
+                            const badge = document.createElement('span');
+                            badge.className = 'type-badge';
+                            badge.textContent = item.type === 'quiz' ? '[Quiz]' : '[Cartes]';
+                            li.append(' ', badge);
+                        }
+                        list.appendChild(li);
+                    });
+                });
+            })
+            .catch(error => {
+                console.warn(error);
             });
-        });
     }
 });

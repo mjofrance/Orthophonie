@@ -1,0 +1,34 @@
+name: Mettre à jour le catalogue
+
+on:
+  push:
+
+permissions:
+  contents: write
+
+jobs:
+  catalogue:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Configurer Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Générer data/catalogue.json
+        run: node scripts/build-catalogue.js
+
+      - name: Committer le catalogue
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/catalogue.json
+          if git diff --cached --quiet; then
+            echo "Aucune modification du catalogue"
+          else
+            git commit -m "chore: mise à jour du catalogue"
+            git push
+          fi

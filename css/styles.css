@@ -274,4 +274,23 @@ button.option.incorrect { background: #f8d7da; color: #721c24; border-color: #f5
     font-weight: bold;
 }
 
+/* Catalogue JSON, quiz et cartes */
+.type-badge { color: #365582; font-size: 0.78rem; margin-left: 0.25rem; white-space: nowrap; }
+.generic-page { min-height: 60vh; }
+.generic-page h1 { margin-top: 0.5rem; }
+.back-home { display: inline-block; color: #4a6fa5; text-decoration: none; font-weight: bold; }
+.generic-progress { color: #365582; font-weight: bold; margin: 1rem 0 0.4rem; }
+.secondary-action { background: #6c7f99; }
+.correct-result { color: #155724; }
+.incorrect-result { color: #721c24; }
+.result-card { text-align: center; }
+.final-score { font-size: 2.2rem; color: #4a6fa5; font-weight: bold; }
+.home-button { display: inline-block; margin-right: 0.5rem; padding: 8px 15px; background: #2c3e50; color: white; text-decoration: none; border-radius: 5px; }
+.cards-toolbar { display: flex; justify-content: space-between; align-items: center; }
+.flashcard { width: 100%; min-height: 280px; margin: 1rem 0; border: 2px solid #b9c7da; border-radius: 8px; background: white; color: #2c3e50; font-size: 1.15rem; line-height: 1.5; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+.flashcard:hover { background: #f8fbff; }
+.card-face { display: block; }
+.card-navigation { display: flex; justify-content: space-between; }
+@media (max-width: 600px) { .flashcard { min-height: 220px; } }
+
 [hidden] { display: none !important; }
