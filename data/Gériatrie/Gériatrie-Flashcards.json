@@ -1,0 +1,310 @@
+{
+  "title": "Gériatrie Flashcards",
+  "type": "flashcards",
+  "cards": [
+    {
+      "front": "Quel pourcentage de personnes âgées de plus de 80 ans présente des troubles neurocognitifs majeurs ?",
+      "back": "20 %"
+    },
+    {
+      "front": "Quel pourcentage de personnes de plus de 80 ans vit en institution ?",
+      "back": "4 % (96 % restent à leur domicile)."
+    },
+    {
+      "front": "À partir de quel âge la moitié des personnes vit en EHPAD ?",
+      "back": "100 ans"
+    },
+    {
+      "front": "Quel est le pourcentage de femmes parmi la population des centenaires ?",
+      "back": "86 %"
+    },
+    {
+      "front": "Quel pourcentage de la population âgée de plus de 65 ans présente une dépendance fonctionnelle ?",
+      "back": "5 %"
+    },
+    {
+      "front": "Quel pourcentage des personnes de plus de 65 ans présente des troubles de l'audition ?",
+      "back": "30 %"
+    },
+    {
+      "front": "Pourquoi le terme « démence » est-il déconseillé en pratique médicale moderne ?",
+      "back": "Il s'agit d'un abus de langage stigmatisant ; le terme médical approprié est « troubles neurocognitifs majeurs »."
+    },
+    {
+      "front": "Pourquoi le terme « sénilité » n'est-il pas employé en médecine gériatrique ?",
+      "back": "Parce qu'il ne possède aucune signification médicale validée."
+    },
+    {
+      "front": "Comment se définit le vieillissement sur le plan physiologique ?",
+      "back": "Un processus physiologique lent, progressif et multifactoriel modifiant les structures et fonctions de l'organisme à partir de l'âge mûr."
+    },
+    {
+      "front": "Vers quel âge débute le processus de vieillissement physiologique ?",
+      "back": "Autour de 23 à 25 ans."
+    },
+    {
+      "front": "Le vieillissement physiologique cause-t-il directement des pathologies ?",
+      "back": "Non. Le vieillissement est physiologique et ne donne pas de maladie en soi, mais augmente la susceptibilité d'en développer."
+    },
+    {
+      "front": "À partir de quel âge le seuil de la vieillesse est-il fixé en gériatrie ?",
+      "back": "75 ans"
+    },
+    {
+      "front": "Quelle est la différence fondamentale entre gérontologie et gériatrie ?",
+      "back": "La gérontologie est l'étude pluridisciplinaire du vieillissement (biologique, social, culturel), tandis que la gériatrie est la médecine spécifique des personnes âgées."
+    },
+    {
+      "front": "Quelles sont les trois caractéristiques majeures de la population prise en charge en gériatrie ?",
+      "back": "Âge > 75 ans, présence de polypathologies et perte d'indépendance fonctionnelle."
+    },
+    {
+      "front": "Qu'appelle-t-on la « presbyacousie » ?",
+      "back": "La diminution physiologique progressive de l'audition liée au vieillissement."
+    },
+    {
+      "front": "Comment évolue le goût au cours du vieillissement physiologique ?",
+      "back": "Apparition de dysgueusies avec perte des sensibilités à l'acide et au salé, tout en conservant l'appétence pour le sucré."
+    },
+    {
+      "front": "Pourquoi les personnes âgées ont-elles tendance à préférer les aliments sucrés ?",
+      "back": "Parce que les cellules gustatives détectant l'acide et le salé dégénèrent plus rapidement que celles détectant le sucré."
+    },
+    {
+      "front": "Quelles sont les modifications physiologiques du système nerveux central liées au vieillissement ?",
+      "back": "Augmentation du temps de réaction, réduction modérée des performances mnésiques, baisse de l'attention, sommeil fractionné et diminution de la sensation de soif."
+    },
+    {
+      "front": "Quelle modification du système nerveux périphérique survient avec l'avancée en âge ?",
+      "back": "La diminution de la sensibilité proprioceptive."
+    },
+    {
+      "front": "Comment se définit le concept de « fragilité » en gériatrie ?",
+      "back": "Une diminution des réserves fonctionnelles exposant l'individu à un risque élevé de décompensation lors d'un stress minimal."
+    },
+    {
+      "front": "Quelles sont les 4 principales conséquences néfastes de la fragilité non prise en charge ?",
+      "back": "Décompensation aiguë, perte d'indépendance, institutionnalisation et décès."
+    },
+    {
+      "front": "Quel pourcentage de la population de plus de 65 ans est considéré comme fragile ?",
+      "back": "Environ 15 %"
+    },
+    {
+      "front": "La fragilité gériatrique est-elle un état irréversible ?",
+      "back": "Non, la fragilité est un état précédant la dépendance et est potentiellement réversible."
+    },
+    {
+      "front": "Quels sont les 5 critères de Fried évaluant la fragilité ?",
+      "back": "Perte de poids involontaire, fatigue subjective, diminution de l'activité physique, ralentissement de la vitesse de marche et diminution de la force de préhension."
+    },
+    {
+      "front": "Quelle perte de poids involontaire valide le critère de fragilité de Fried ?",
+      "back": "Une perte de poids involontaire supérieure à 5 % sur une période de 1 an."
+    },
+    {
+      "front": "Selon l'échelle de Fried, quel score caractérise un sujet « préfragile » ?",
+      "back": "La présence de 1 ou 2 critères."
+    },
+    {
+      "front": "À partir de combien de critères de Fried un sujet âgé est-il classé « fragile » ?",
+      "back": "Au moins 3 critères ($\\\\ge 3$)."
+    },
+    {
+      "front": "Quel critère de l'échelle de Fried est le plus fortement prédictif du risque de mortalité ?",
+      "back": "La diminution de la vitesse de marche."
+    },
+    {
+      "front": "Comment évalue-t-on la diminution de la force de préhension dans les critères de Fried ?",
+      "back": "En mesurant la force de poigne de la main dominante."
+    },
+    {
+      "front": "Quels sont les 3 principaux leviers d'intervention pour ralentir le processus de fragilité ?",
+      "back": "L'activité physique, l'optimisation nutritionnelle et le maintien du lien social."
+    },
+    {
+      "front": "Sur l'échelle de Rockwood, quelle est la caractéristique d'une personne « légèrement fragile » ?",
+      "back": "Un ralentissement marqué et la nécessité d'une aide partielle pour les activités instrumentales de la vie quotidienne (IADL)."
+    },
+    {
+      "front": "Quelle est la distinction entre une fragilité modérée et une fragilité sévère selon l'échelle de Rockwood ?",
+      "back": "La fragilité modérée requiert une aide totale pour les IADL et partielle pour les ADL ; la fragilité sévère implique une dépendance totale pour les ADL et IADL."
+    },
+    {
+      "front": "Quel critère définit le stade de « phase terminale » sur l'échelle de Rockwood ?",
+      "back": "Une espérance de vie estimée à moins de 6 mois."
+    },
+    {
+      "front": "Qu'est-ce que la multimorbidité (ou polypathologie) chez le sujet âgé ?",
+      "back": "La coexistence de plusieurs maladies chroniques chez un même individu."
+    },
+    {
+      "front": "Combien de pathologies chroniques présente en moyenne un sujet âgé ?",
+      "back": "Environ 5 pathologies par sujet âgé."
+    },
+    {
+      "front": "À partir de combien de médicaments prescrits parle-t-on de polymédication ?",
+      "back": "À partir de 4 médicaments."
+    },
+    {
+      "front": "Quel est le risque principal associé à la polymédication en gériatrie ?",
+      "back": "Les interactions médicamenteuses et les contre-indications entre traitements ou entre pathologies."
+    },
+    {
+      "front": "Citez 5 pathologies chroniques fréquemment rencontrées en population gériatrique.",
+      "back": "Hypertension artérielle (HTA), arthrose, fibrillation auriculaire (FA), diabète et troubles neurocognitifs."
+    },
+    {
+      "front": "Quelle est la définition exacte de l'autonomie ?",
+      "back": "La capacité à se gouverner soi-même, incluant la liberté de décision et la capacité de jugement."
+    },
+    {
+      "front": "Comment se définit la dépendance (ou perte d'indépendance fonctionnelle) ?",
+      "back": "L'impossibilité totale ou partielle d'effectuer sans aide humaine les actes de la vie quotidienne (physiques, psychiques ou sociaux)."
+    },
+    {
+      "front": "L'âge constitue-t-il en soi une cause médicale de dépendance ?",
+      "back": "Non. L'âge n'est jamais une cause directe de dépendance ; une étiologie pathologique doit systématiquement être recherchée."
+    },
+    {
+      "front": "Quelle est la principale altération responsable d'une perte d'autonomie décisionnelle ?",
+      "back": "Les troubles neurocognitifs (altérant la capacité de jugement)."
+    },
+    {
+      "front": "Quelle est la première cause de perte d'indépendance et d'autonomie en France ?",
+      "back": "Les troubles neurocognitifs."
+    },
+    {
+      "front": "Que mesurent les échelles de la grille ADL (Activities of Daily Living) ?",
+      "back": "L'indépendance pour l'exécution des actes de base de la vie quotidienne."
+    },
+    {
+      "front": "Combien d'items composent la grille d'évaluation des ADL ?",
+      "back": "6 items"
+    },
+    {
+      "front": "Quels sont les 6 items évalués par la grille des ADL ?",
+      "back": "Toilette, habillage, aller aux WC, continence, locomotion et alimentation."
+    },
+    {
+      "front": "Comment sont cotés les items de la grille des ADL ?",
+      "back": "1 point pour aucune aide, 0,5 point pour une aide partielle et 0 point pour une aide totale."
+    },
+    {
+      "front": "Quel score à la grille ADL indique une indépendance fonctionnelle totale ?",
+      "back": "6/6"
+    },
+    {
+      "front": "Que mesurent les IADL (Instrumental Activities of Daily Living) ?",
+      "back": "La capacité à réaliser les activités instrumentales et complexes de la vie quotidienne."
+    },
+    {
+      "front": "Combien d'items composent la grille des IADL ?",
+      "back": "8 items"
+    },
+    {
+      "front": "Citez les 8 items mesurés par l'échelle des IADL.",
+      "back": "Téléphone, courses, transports, cuisine, gestion des traitements, ménage, gestion administrative et entretien du linge."
+    },
+    {
+      "front": "À quoi sert la grille AGGIR en France ?",
+      "back": "Il s'agit d'une grille administrative permettant d'évaluer le degré de dépendance pour déterminer l'attribution de l'APA."
+    },
+    {
+      "front": "Que signifie le sigle APA ?",
+      "back": "Allocation Personnalisée d'Autonomie"
+    },
+    {
+      "front": "Quels groupes GIR ouvrent droit au bénéfice de l'APA ?",
+      "back": "Les groupes GIR 1, GIR 2, GIR 3 et GIR 4."
+    },
+    {
+      "front": "Comment se caractérise un patient classé en GIR 1 ?",
+      "back": "Une perte totale d'autonomie mentale, corporelle, locomotrice et sociale."
+    },
+    {
+      "front": "Quelle est la définition d'un patient en GIR 6 selon la grille AGGIR ?",
+      "back": "Une personne n'ayant aucun problème pour réaliser l'ensemble des actes de la vie courante."
+    },
+    {
+      "front": "La grille AGGIR est-elle utilisée en pratique clinique courante pour le diagnostic médical ?",
+      "back": "Non, c'est un outil administratif (utilisé notamment pour l'APA et en EHPAD)."
+    },
+    {
+      "front": "Qu'est-ce qu'un « syndrome gériatrique » ?",
+      "back": "Un ensemble complexe de symptômes spécifiques de la personne âgée, résultant de la baisse des réserves fonctionnelles et menaçant l'indépendance."
+    },
+    {
+      "front": "Est-il vrai que les besoins caloriques physiologiques des personnes âgées sont diminués par rapport aux sujets jeunes ?",
+      "back": "Non. Les personnes âgées nécessitent des apports caloriques équivalents à ceux des sujets jeunes."
+    },
+    {
+      "front": "Quel paramètre simple est indispensable pour le dépistage précoce de la dénutrition chez le sujet âgé ?",
+      "back": "La surveillance régulière du poids."
+    },
+    {
+      "front": "Qu'est-ce que le syndrome des décompensations en cascade ?",
+      "back": "L'enchaînement de défaillances d'organes successives déclenché par une affection aiguë, en raison de l'épuisement des réserves fonctionnelles."
+    },
+    {
+      "front": "Comment se définit le concept de « dépendance iatrogène » ?",
+      "back": "Une perte d'indépendance induite directement par l'intervention médicale ou l'hospitalisation (ex. sondage urinaire abusif, effets indésirables)."
+    },
+    {
+      "front": "Est-il normal de chuter avec l'âge ?",
+      "back": "Non. Chuter n'est jamais normal, quel que soit l'âge du patient."
+    },
+    {
+      "front": "Quelle est la fréquence des chutes chez les personnes de plus de 65 ans ?",
+      "back": "Un tiers ($1/3$) chute au moins 1 fois par an."
+    },
+    {
+      "front": "Quelle proportion de personnes de plus de 85 ans chute au moins une fois par an ?",
+      "back": "La moitié ($1/2$)"
+    },
+    {
+      "front": "Combien de décès par an sont attribuables aux chutes chez les personnes âgées en France ?",
+      "back": "12 000 décès par an."
+    },
+    {
+      "front": "À partir de combien de chutes par an parle-t-on de « chutes à répétition » ?",
+      "back": "Au moins 2 chutes par an."
+    },
+    {
+      "front": "Citez 4 facteurs de risque intrinsèques de chute chez la personne âgée.",
+      "back": "Âge > 80 ans, polymédication, hypotension orthostatique et diminution de l'acuité visuelle."
+    },
+    {
+      "front": "Qu'est-ce que le syndrome post-chute (ou désadaptation posturale) ?",
+      "back": "Un syndrome anxio-moteur caractérisé par la peur intense de tomber, entraînant une désadaptation posture-marche et une restriction volontaire d'activité."
+    },
+    {
+      "front": "Quel est le cercle vicieux déclenché par la peur de tomber après une chute ?",
+      "back": "Peur de tomber $\\\\rightarrow$ restriction des activités $\\\\rightarrow$ déconditionnement physique $\\\\rightarrow$ augmentation du risque de chute."
+    },
+    {
+      "front": "Pourquoi le repos strict au lit doit-il être proscrit après une chute sans fracture ?",
+      "back": "Car l'alitement accélère le déconditionnement musculaire et aggrave le syndrome de désadaptation posturale."
+    },
+    {
+      "front": "Pourquoi l'utilisation de contentions mécaniques est-elle contre-indiquée pour prévenir la chute ?",
+      "back": "Elle entraîne un déconditionnement physique rapide et augmente le risque global de chute et de décompensation."
+    },
+    {
+      "front": "Quel est l'effet du nombre de médicaments sur le risque de chute chez la personne âgée ?",
+      "back": "Plus le nombre de médicaments est élevé, plus le risque de chute augmente (effet iatrogène)."
+    },
+    {
+      "front": "Quels sont les deux principaux risques pesant sur les aidants naturels d'une personne âgée dépendante ?",
+      "back": "L'épuisement (burn-out de l'aidant) et le risque de maltraitance ou d'infantilisation involontaire."
+    },
+    {
+      "front": "Citez trois aides professionnelles paramédicales mobilisables à domicile pour maintenir l'indépendance.",
+      "back": "Masseur-kinésithérapeute, ergothérapeute (ou équipe spécialisée Alzheimer - ESA) et orthophoniste."
+    },
+    {
+      "front": "Quelles sont les deux principales aides financières destinées à la prise en charge sociale des sujets âgés en perte d'indépendance ?",
+      "back": "L'APA (Allocation Personnalisée d'Autonomie) et l'ALD (Affection de Longue Durée)."
+    }
+  ]
+}

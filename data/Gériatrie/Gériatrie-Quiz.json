@@ -1,0 +1,292 @@
+{
+  "title": "Gériatrie Quiz",
+  "type": "quiz",
+  "questions": [
+    {
+      "question": "Selon les concepts gériatriques fondamentaux, comment se définit la fragilité chez la personne âgée ?",
+      "options": [
+        "Une atteinte irréversible causée exclusivement par l'avancement naturel de l'âge au-delà de 65 ans.",
+        "Une diminution des réserves fonctionnelles constituant un état réversible précédant la dépendance fonctionnelle.",
+        "La présence obligatoire d'au moins 5 pathologies chroniques stabilisées chez un patient autonome.",
+        "Une perte totale et définitive de l'autonomie décisionnelle nécessitant une institutionnalisation immédiate."
+      ],
+      "hint": "Pensez à la capacité de réserve de l'organisme et à la possibilité d'intervenir avant l'installation de la dépendance.",
+      "correct_answer": "Une diminution des réserves fonctionnelles constituant un état réversible précédant la dépendance fonctionnelle."
+    },
+    {
+      "question": "Quels critères font partie des 5 critères physiologiques de Fried servant à évaluer la fragilité ?",
+      "options": [
+        "Un ralentissement de la vitesse de marche.",
+        "Une détérioration sévère des fonctions mnésiques au test MMS.",
+        "Une perte de poids involontaire supérieure à 5 % sur un an.",
+        "Une diminution de la force de préhension au niveau de la main dominante."
+      ],
+      "hint": "Concentrez-vous sur les indicateurs physiques de déclin moteur et métabolique mesurés dans ce phénotype.",
+      "correct_answer": "Un ralentissement de la vitesse de marche."
+    },
+    {
+      "question": "Lors de l'évaluation d'un patient de 78 ans selon l'échelle de Fried, vous observez uniquement une fatigue subjective et un ralentissement de la marche. Dans quelle catégorie se situe-t-il ?",
+      "options": [
+        "Fragile",
+        "Sévèrement dépendant",
+        "Robuste",
+        "Préfragile"
+      ],
+      "hint": "Vérifiez les seuils numériques de l'échelle de Fried pour classifier l'état intermédiaire.",
+      "correct_answer": "Préfragile"
+    },
+    {
+      "question": "Selon l'échelle de Rockwood, à quel niveau correspond un patient nécessitant une aide totale pour les activités instrumentales (IADL) et une aide partielle pour les actes de base (ADL) ?",
+      "options": [
+        "Sévèrement fragile",
+        "Vulnérable",
+        "Légèrement fragile",
+        "Modérément fragile"
+      ],
+      "hint": "Identifiez le stade de transition entre l'aide partielle aux activités quotidiennes complexes et la dépendance physique complète.",
+      "correct_answer": "Modérément fragile"
+    },
+    {
+      "question": "Quelles propositions traduisent la distinction fondamentale entre l'autonomie et l'indépendance ?",
+      "options": [
+        "L'indépendance concerne la capacité fonctionnelle à accomplir les actes de la vie quotidienne sans aide humaine.",
+        "La perte d'autonomie et la perte d'indépendance sont des concepts rigoureusement identiques en pratique médicale.",
+        "Une personne peut être fonctionnellement dépendante tout en conservant son autonomie décisionnelle.",
+        "L'autonomie désigne la capacité à se gouverner soi-même et la liberté de prendre ses propres décisions."
+      ],
+      "hint": "Distinguez la capacité de décision intellectuelle de la capacité d'exécution physique des gestes.",
+      "correct_answer": "L'indépendance concerne la capacité fonctionnelle à accomplir les actes de la vie quotidienne sans aide humaine."
+    },
+    {
+      "question": "Quelle est la première cause de perte d'indépendance et d'autonomie chez les personnes âgées en France ?",
+      "options": [
+        "La presbyacousie isolee",
+        "Le vieillissement physiologique normal",
+        "Les séquelles d'arthrose périphérique",
+        "Les troubles neurocognitifs"
+      ],
+      "hint": "Recherchez les atteintes cérébrales affectant les capacités de planification, de mémoire et de jugement.",
+      "correct_answer": "Les troubles neurocognitifs"
+    },
+    {
+      "question": "Dans le cadre de l'évaluation de l'indépendance physique, combien d'items comporte l'échelle des ADL (Actes de la vie quotidienne) et quel score indique une indépendance complète ?",
+      "options": [
+        "5 items, pour un score maximal de 10/10",
+        "6 items, pour un score maximal de 6/6",
+        "8 items, pour un score maximal de 8/8",
+        "10 items, pour un score maximal de 100"
+      ],
+      "hint": "Ne confondez pas le nombre d'actes physiques élémentaires avec les activités quotidiennes élaborées.",
+      "correct_answer": "6 items, pour un score maximal de 6/6"
+    },
+    {
+      "question": "Parmi les activités suivantes, lesquelles font partie des 6 items évalués par la grille des ADL ?",
+      "options": [
+        "La continence",
+        "La gestion des traitements médicamenteux",
+        "L'alimentation",
+        "L'habillage"
+      ],
+      "hint": "Ciblez les besoins corporels de base indispensables à la survie au quotidien.",
+      "correct_answer": "La continence"
+    },
+    {
+      "question": "Quels items font partie de l'évaluation des IADL (Activités instrumentales de la vie quotidienne) ?",
+      "options": [
+        "Le transfert physique entre le lit et la chaise",
+        "L'utilisation des moyens de transport",
+        "L'utilisation du téléphone",
+        "La gestion des tâches administratives et du budget"
+      ],
+      "hint": "Identifiez les activités domestiques et sociales complexes nécessitant une adaptation à l'environnement.",
+      "correct_answer": "L'utilisation des moyens de transport"
+    },
+    {
+      "question": "Quelle est l'utilité principale de la grille administrative AGGIR en gériatrie ?",
+      "options": [
+        "Diagnostiquer la présence de contre-indications lors d'une polymédication.",
+        "Évaluer la vitesse de marche et le risque de chute en consultation de ville.",
+        "Mesurer le degré de fragilité réversible chez les sujets autonomes de moins de 65 ans.",
+        "Déterminer le groupe iso-ressource (GIR 1 à 6) pour l'attribution de l'Allocation Personnalisée d'Autonomie (APA)."
+      ],
+      "hint": "Pensez au dispositif financier légal permettant de financer les aides à domicile ou l'hébergement.",
+      "correct_answer": "Déterminer le groupe iso-ressource (GIR 1 à 6) pour l'attribution de l'Allocation Personnalisée d'Autonomie (APA)."
+    },
+    {
+      "question": "Concernant les besoins nutritionnels de la personne âgée et le syndrome de dénutrition, quelle affirmation est correcte ?",
+      "options": [
+        "La perte de poids de plus de 5 % en un an est un phénomène physiologique normal lié à l'âge.",
+        "Le métabolisme réduit de la personne âgée justifie de limiter l'alimentation aux bouillons le soir.",
+        "La dénutrition chez le sujet âgé est une affection rare touchant moins de 1 % de la population.",
+        "Les besoins caloriques d'une personne âgée restent équivalents à ceux d'un sujet jeune."
+      ],
+      "hint": "Rejetez le préjugé répandu qui associe à tort l'avancée en âge à une diminution des besoins énergétiques.",
+      "correct_answer": "Les besoins caloriques d'une personne âgée restent équivalents à ceux d'un sujet jeune."
+    },
+    {
+      "question": "Qu'illustre le concept de « dépendance iatrogène » survenant au cours d'une hospitalisation ?",
+      "options": [
+        "Une perte d'indépendance directement causée par les interventions médicales ou les contraintes de soins.",
+        "Un refus délibéré du patient de réaliser ses gestes quotidiens en réponse à la présence des soignants.",
+        "Une détérioration cognitive irréversible causée par l'absence d'activités sociales à l'hôpital.",
+        "Une dépendance financière liée aux frais d'hospitalisation non remboursés."
+      ],
+      "hint": "Pensez aux conséquences néfastes et involontaires subies par le patient du fait des pratiques de soins ou prescriptions.",
+      "correct_answer": "Une perte d'indépendance directement causée par les interventions médicales ou les contraintes de soins."
+    },
+    {
+      "question": "Quelle proposition reflète fidèlement les données épidémiologiques et cliniques sur les chutes chez les personnes âgées ?",
+      "options": [
+        "Chuter constitue un symptôme banal du vieillissement physiologique ne nécessitant pas de bilan médical.",
+        "On parle de chutes à répétition uniquement à partir d'un seuil de 6 chutes dans la même année.",
+        "Les chutes sont responsables de moins de 500 décès par an en France.",
+        "Il n'est jamais normal de chuter, et environ un tiers des personnes de plus de 65 ans chute au moins une fois par an."
+      ],
+      "hint": "Rappelez-vous qu'une chute est toujours considérée comme le révélateur d'un dysfonctionnement pathologique.",
+      "correct_answer": "Il n'est jamais normal de chuter, et environ un tiers des personnes de plus de 65 ans chute au moins une fois par an."
+    },
+    {
+      "question": "Quel engrenage fonctionnel caractérise le syndrome post-chute (ou désadaptation posturale) ?",
+      "options": [
+        "Peur de tomber -> restriction d'activité -> déconditionnement physique -> augmentation du risque de chute.",
+        "Chute initiale -> atteinte articulaire irréversible -> impossibilité mécanique de flexion du genou.",
+        "Peur de tomber -> hyperactivité musculaire -> épuisement métabolique rapide -> alitement défensif.",
+        "Chute initiale -> syndrome confusionnel chronique -> perte de l'usage de la parole."
+      ],
+      "hint": "Suivez le cercle vicieux reliant l'anxiété de tomber à la réduction volontaire de la mobilité physique.",
+      "correct_answer": "Peur de tomber -> restriction d'activité -> déconditionnement physique -> augmentation du risque de chute."
+    },
+    {
+      "question": "Quelles mesures de prise en charge sont recommandées face à une personne âgée présentant des chutes récurrentes ?",
+      "options": [
+        "Réévaluer les prescriptions médicamenteuses pour limiter l'iatrogénie.",
+        "Proposer une activité physique adaptée et soutenir la poursuite de la marche.",
+        "Proscrire le repos strict au lit non justifié médicalement.",
+        "Imposer une contention physique au lit pour prévenir tout déplacement spontané."
+      ],
+      "hint": "Sélectionnez les interventions qui favorisent le maintien de la mobilité active et réduisent les pièges iatrogènes.",
+      "correct_answer": "Réévaluer les prescriptions médicamenteuses pour limiter l'iatrogénie."
+    },
+    {
+      "question": "Quels professionnels ou services peuvent être sollicités dans le cadre d'un plan d'aide au domicile pour une personne âgée en perte d'indépendance ?",
+      "options": [
+        "Kinésithérapeutes et ergothérapeutes pour la rééducation et l'aménagement du logement.",
+        "Soignants de SSIAD ou infirmiers libéraux pour les soins corporels et infirmiers.",
+        "Auxiliaires de vie sociale (AVS) ou aides ménagères pour le soutien aux activités quotidiennes.",
+        "Services d'accueil de jour pour soulager les aidants familiaux et stimuler le patient."
+      ],
+      "hint": "Considérez les différents volets du soutien médico-social, paramédical et d'aide aux aidants.",
+      "correct_answer": "Kinésithérapeutes et ergothérapeutes pour la rééducation et l'aménagement du logement."
+    },
+    {
+      "question": "En France, quelle est la proportion de personnes de plus de 80 ans vivant en institution (EHPAD) ?",
+      "options": [
+        "50 %",
+        "35 %",
+        "4 %",
+        "20 %"
+      ],
+      "hint": "Remettez en cause l'idée reçue en vous rappelant que la très grande majorité des octogénaires reste chez eux.",
+      "correct_answer": "4 %"
+    },
+    {
+      "question": "Quels termes lexicaux doivent être écartés de la pratique gériatrique en raison de leur imprécision ou de leur caractère médicalement obsolète ?",
+      "options": [
+        "« Presbyacousie », car la baisse d'audition est toujours d'origine infectieuse.",
+        "« Fragilité », car ce terme ne repose sur aucun critère clinique objective.",
+        "« Démence », qu'il convient de remplacer par « troubles neurocognitifs majeurs ».",
+        "« Sénilité », qui n'a pas de signification médicale valide."
+      ],
+      "hint": "Recherchez les termes imprécis ou péjoratifs couramment employés dans le langage non médical pour désigner le déclin cognitif.",
+      "correct_answer": "« Démence », qu'il convient de remplacer par « troubles neurocognitifs majeurs »."
+    },
+    {
+      "question": "Sur le plan biologique, à partir de quelle période de la vie s'amorcent les premiers processus physiologiques du vieillissement ?",
+      "options": [
+        "À l'âge mûr, aux alentours de 23-25 ans.",
+        "À l'âge de la retraite administrative (60 ans).",
+        "À 65 ans selon le seuil démographique de l'OMS.",
+        "Au seuil gériatrique de 75 ans défini par la pratique clinique."
+      ],
+      "hint": "Réfléchissez au moment où l'organisme achève son développement de croissance pour entrer dans la phase de sénescence progressive.",
+      "correct_answer": "À l'âge mûr, aux alentours de 23-25 ans."
+    },
+    {
+      "question": "Quelle est la différence d'objet d'étude entre la gérontologie et la gériatrie ?",
+      "options": [
+        "La gériatrie traite les aspects administratifs alors que la gérontologie assure les actes chirurgicaux.",
+        "Ces deux termes sont de simples synonymes utilisables de manière interchangeable.",
+        "La gérontologie s'occupe exclusivement des centenaires et la gériatrie des sujets de plus de 65 ans.",
+        "La gérontologie étudie le vieillissement sous ses aspects bio-médicaux, sociaux et culturels, tandis que la gériatrie est la médecine des personnes âgées."
+      ],
+      "hint": "Distinguez la discipline purement médicale de la science multidisciplinaire englobant la démographie et la sociologie.",
+      "correct_answer": "La gérontologie étudie le vieillissement sous ses aspects bio-médicaux, sociaux et culturels, tandis que la gériatrie est la médecine des personnes âgées."
+    },
+    {
+      "question": "Parmi les modifications sensorielles physiologiques liées au vieillissement, lesquelles sont fréquemment constatées ?",
+      "options": [
+        "La presbyacousie, affectant l'audition.",
+        "La presbytie, entraînant des difficultés de vision de près.",
+        "Une augmentation de la sensibilité aux saveurs salées et acides.",
+        "Une appétence marquée pour le goût sucré."
+      ],
+      "hint": "Pensez aux déficits sensoriels fréquents et aux modifications des préférences gustatives observées chez l'aîné.",
+      "correct_answer": "La presbyacousie, affectant l'audition."
+    },
+    {
+      "question": "Quelles modifications du système nerveux sont attribuables au vieillissement physiologique normal ?",
+      "options": [
+        "Une réduction de la sensibilité proprioceptive périphérique.",
+        "Une diminution de la sensation de soif.",
+        "Une amnésie rétrograde sévère effaçant tous les souvenirs d'enfance.",
+        "Une augmentation du temps de réaction."
+      ],
+      "hint": "Ciblez les changements physiologiques graduels (soif, proprioception, réflexes) en écartant les amnésies massives pathologiques.",
+      "correct_answer": "Une réduction de la sensibilité proprioceptive périphérique."
+    },
+    {
+      "question": "En gériatrie, à partir de quel nombre de médicaments prescrits simultanément parle-t-on de polymédication ?",
+      "options": [
+        "4 médicaments ou plus",
+        "10 médicaments ou plus",
+        "8 médicaments ou plus",
+        "2 médicaments ou plus"
+      ],
+      "hint": "Identifiez le seuil numérique à partir duquel le risque d'interactions et de contre-indications augmente significativement.",
+      "correct_answer": "4 médicaments ou plus"
+    },
+    {
+      "question": "Pour quelle raison essentielle le dépistage de la fragilité est-il intégré à la démarche gériatrique ?",
+      "options": [
+        "Pour interdire la pratique de toute activité physique aux patients à risque de chute.",
+        "Pour interrompre tous les traitements curatifs en raison de l'âge du patient.",
+        "Pour organiser systématiquement l'entrée du patient en établissement d'hébergement.",
+        "Pour prédire les risques de décompensation et adapter précocement les objectifs de soin."
+      ],
+      "hint": "Pensez aux objectifs d'anticipation, de prévention des décompensations et de personnalisation des soins.",
+      "correct_answer": "Pour prédire les risques de décompensation et adapter précocement les objectifs de soin."
+    },
+    {
+      "question": "Quelles sont les caractéristiques démographiques et le mode de vie des centenaires en France ?",
+      "options": [
+        "Les centenaires représentent désormais plus de 15 % de la population française globale.",
+        "La population comprend environ 86 % de femmes et près de la moitié vit à domicile.",
+        "La totalité des centenaires vit en hébergement médicalisé ou en hospitalisation de longue durée.",
+        "Il s'agit d'une population composée à 70 % d'hommes vivant tous en EHPAD."
+      ],
+      "hint": "Prenez en compte la surmortalité masculine au cours de la vie et le maintien à domicile d'un centenaire sur deux.",
+      "correct_answer": "La population comprend environ 86 % de femmes et près de la moitié vit à domicile."
+    },
+    {
+      "question": "Quelles conséquences la dépendance d'un proche âgé peut-elle entraîner chez l'aidant naturel ou familial ?",
+      "options": [
+        "Des difficultés financières et familiales.",
+        "Un risque élevé d'épuisement physique et psychologique.",
+        "Une amélioration spontanée de la santé physique et du sommeil de l'aidant.",
+        "Un risque accru d'infantilisation ou de maltraitance envers la personne dépendante."
+      ],
+      "hint": "Considérez les répercussions négatives physiques, psychiques et socio-économiques pesant sur l'entourage proche.",
+      "correct_answer": "Des difficultés financières et familiales."
+    }
+  ]
+}

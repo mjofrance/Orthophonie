@@ -1,0 +1,292 @@
+{
+  "title": "Neuropsychologie Quiz",
+  "type": "quiz",
+  "questions": [
+    {
+      "question": "En comparaison avec la lecture de mots fluides, pourquoi le processus de dénomination d'images ou d'objets nécessite-t-il un temps de traitement plus long (au moins une seconde) ?",
+      "options": [
+        "La lecture de mots demande une analyse visuelle plus complexe qui ralentit la sortie articulatoire par rapport aux images.",
+        "La dénomination active exclusivement la voie d'assemblage phonologique infralexicale.",
+        "Le traitement sémantique est totalement absent lors de la dénomination visuelle d'images.",
+        "La dénomination exige un accès préalable à la mémoire sémantique avant de pouvoir activer le lexique phonologique."
+      ],
+      "hint": "Réfléchissez à l'ordre dans lequel la mémoire sémantique et le lexique phonologique sont sollicités selon la tâche.",
+      "correct_answer": "La dénomination exige un accès préalable à la mémoire sémantique avant de pouvoir activer le lexique phonologique."
+    },
+    {
+      "question": "Quelles caractéristiques décrivent correctement le fonctionnement des mouvements oculaires lors de la lecture d'un texte ?",
+      "options": [
+        "Les saccades régressives représentent environ 10 % à 15 % des fixations chez un lecteur expert.",
+        "L'information visuelle est traitée principalement durant les fixations oculaires et non pendant les saccades.",
+        "Les lecteurs experts effectuent autant de saccades vers l'arrière que de saccades vers l'avant.",
+        "Le traitement des mots s'effectue de manière continue et ininterrompue durant le déplacement saccadique."
+      ],
+      "hint": "Considérez le moment où l'information textuelle est réellement traitée ainsi que la direction des balayages visuels.",
+      "correct_answer": "Les saccades régressives représentent environ 10 % à 15 % des fixations chez un lecteur expert."
+    },
+    {
+      "question": "Selon la théorie des traces multiples (Nadel et al., 2000), quel rôle spécifique jouent les traces hippocampiques dans la consolidation mnésique ?",
+      "options": [
+        "Elles empêchent la formation de souvenirs épisodiques en transférant immédiatement l'information vers le cortex préfrontal.",
+        "Elles servent uniquement au stockage à court terme des informations procédurales.",
+        "Elles encodent le contenu purement sémantique en remplaçant définitivement les traces corticales.",
+        "Elles fournissent un accès au contexte spatio-temporel et aux détails épisodiques du souvenir."
+      ],
+      "hint": "Faites la distinction entre le contenu de l'information et le contexte de son acquisition.",
+      "correct_answer": "Elles fournissent un accès au contexte spatio-temporel et aux détails épisodiques du souvenir."
+    },
+    {
+      "question": "Quel principe fondamental énoncé par Tulving et Thompson (1973) explique l'efficacité de la récupération d'une trace mnésique ?",
+      "options": [
+        "La vitesse d'extinction des traces mnésiques est indépendante de l'élaboration du traitement.",
+        "La réactivation des éléments présents dans le contexte d'encodage améliore la récupération.",
+        "L'activation exclusive du cortex moteur est indispensable pour rappeler une information déclarative.",
+        "L'absence totale d'indices visuels lors de la récupération garantit un rappel plus fidèle."
+      ],
+      "hint": "Pensez au lien entre la phase initiale d'acquisition et la phase de rappel.",
+      "correct_answer": "La réactivation des éléments présents dans le contexte d'encodage améliore la récupération."
+    },
+    {
+      "question": "Quelles caractéristiques du profil d'amnésie antérograde observe-t-on typiquement au cours de la maladie d'Alzheimer ?",
+      "options": [
+        "Une capacité de rétention épisodique intacte stimulée par le rappel libre.",
+        "Une très faible amélioration des performances lors de la présentation d'indiçages.",
+        "Une courbe d'apprentissage en plateau et un rappel différé très déficitaire.",
+        "La présence fréquente d'intrusions lors des épreuves de rappel."
+      ],
+      "hint": "Considérez la courbe d'apprentissage, la sensibilité aux indices et le taux d'intrusions.",
+      "correct_answer": "Une très faible amélioration des performances lors de la présentation d'indiçages."
+    },
+    {
+      "question": "Dans le cadre des troubles de la mémoire de travail associés à la maladie d'Alzheimer, quelle composante est préférentiellement et sévèrement touchée ?",
+      "options": [
+        "La mémoire procédurale pure",
+        "La boucle phonologique isolée",
+        "L'administrateur central",
+        "La mémoire perceptive implicite"
+      ],
+      "hint": "Pensez à l'instance responsable de la coordination et de la gestion du double tâche.",
+      "correct_answer": "L'administrateur central"
+    },
+    {
+      "question": "Comment différencie-t-on les lésions cérébrales primaires des lésions secondaires lors d'un traumatisme crânien ?",
+      "options": [
+        "Les lésions secondaires touchent uniquement les enfants de moins de 2 ans.",
+        "Les lésions primaires sont toujours réversibles, alors que les lésions secondaires mènent inévitablement à la démence.",
+        "Les lésions primaires désignent exclusivement les fractures osseuses du crâne sans atteinte parenchymateuse.",
+        "Les lésions primaires résultent du choc mécanique immédiat (contusions, lésions axonales), tandis que les lésions secondaires développent des complications consécutives (œdème, hématomes, hydrocéphalie)."
+      ],
+      "hint": "Distinguez l'impact mécanique immédiat des processus anatomo-pathologiques tardifs.",
+      "correct_answer": "Les lésions primaires résultent du choc mécanique immédiat (contusions, lésions axonales), tandis que les lésions secondaires développent des complications consécutives (œdème, hématomes, hydrocéphalie)."
+    },
+    {
+      "question": "Quelles assertions relatives à l'épidémiologie des traumatismes crâniens chez l'enfant sont exactes ?",
+      "options": [
+        "Avant 2 ans, les chutes (table à langer, escalier) et la maltraitance sont des étiologies prédominantes.",
+        "Le traumatisme crânien représente la première cause de décès accidentel chez les enfants de plus de 1 an.",
+        "Les traumatismes crâniens légers constituent l'immense majorité des cas recensés (70 à 90 %).",
+        "Les garçons sont dix fois plus touchés que les filles avant l'âge de 2 ans."
+      ],
+      "hint": "Pensez aux tranches d'âge et au rang de mortalité accidentelle.",
+      "correct_answer": "Avant 2 ans, les chutes (table à langer, escalier) et la maltraitance sont des étiologies prédominantes."
+    },
+    {
+      "question": "Dans le modèle de récupération après lésion cérébrale proposé par Kertesz (1993), qu meut-on observer lors de la phase s'opérant à distance de la lésion ?",
+      "options": [
+        "La régénération stricte et à l'identique de tous les neurones détruits.",
+        "La résorption immédiate de l'œdème local survenant dans les premières minutes post-impact.",
+        "La suppression complète de la plasticité cérébrale due à l'inhibition synaptique.",
+        "Une réorganisation fonctionnelle associée à la résolution du diaschisis et à la mise en place de compensations."
+      ],
+      "hint": "Considérez les réorganisations à long terme par opposition à la résorption locale aiguë.",
+      "correct_answer": "Une réorganisation fonctionnelle associée à la résolution du diaschisis et à la mise en place de compensations."
+    },
+    {
+      "question": "Quelle est la distinction fondamentale entre le processus de 'monitoring' et le processus de 'contrôle' en métacognition ?",
+      "options": [
+        "Le monitoring s'applique uniquement à la mémoire épisodique, alors que le contrôle régit la prise de décision motrice.",
+        "Le monitoring est un flux ascendant qui évalue l'état de la tâche, tandis que le contrôle est un flux descendant qui modifie l'action.",
+        "Le monitoring modifie directement l'environnement physique alors que le contrôle est une sensation passive de doute.",
+        "Le contrôle intervient avant l'exécution de la tâche pour évaluer sa difficulté, et le monitoring intervient après son achèvement."
+      ],
+      "hint": "Examinez la direction du flux d'information entre le niveau-objet et le méta-niveau.",
+      "correct_answer": "Le monitoring est un flux ascendant qui évalue l'état de la tâche, tandis que le contrôle est un flux descendant qui modifie l'action."
+    },
+    {
+      "question": "Parmi les exemples suivants, lesquels illustrent des connaissances métacognitives sur la personne ?",
+      "options": [
+        "Soutenir : 'Personne ne peut maintenir une attention soutenue sans faiblir pendant cinq heures d'affilée.'",
+        "Affirmer : 'Je retiens mieux les informations lorsque je révise le matin.'",
+        "Conclure : 'Pour réussir cet exercice de mathématiques, il faut obligatoirement calculer la dérivée.'",
+        "Constater : 'Mon frère retient plus rapidement les règles de grammaire que moi.'"
+      ],
+      "hint": "Identifiez les déclarations qui portent sur des variables intrapersonnelles, interpersonnelles ou universelles.",
+      "correct_answer": "Soutenir : 'Personne ne peut maintenir une attention soutenue sans faiblir pendant cinq heures d'affilée.'"
+    },
+    {
+      "question": "Dans quel contexte cognitif parle-t-on spécifiquement d'attention divisée ?",
+      "options": [
+        "Lorsqu'un individu doit traiter plusieurs sources d'information ou accomplir plusieurs tâches de façon simultanée.",
+        "Lors de la suppression involontaire de la perception lors d'une saccade oculaire.",
+        "Lors de l'alternance d'un état d'éveil passif vers un état d'endormissement.",
+        "Lorsqu'un individu se focalise sur un seul stimulus visuel en inhibant tous les bruits environnants."
+      ],
+      "hint": "Pensez au nombre de sources d'information à traiter simultanément.",
+      "correct_answer": "Lorsqu'un individu doit traiter plusieurs sources d'information ou accomplir plusieurs tâches de façon simultanée."
+    },
+    {
+      "question": "Quel effet observe-t-on sur l'interférence attentionnelle lorsque l'on écarte les éléments latéraux (ailiers) d'une lettre cible ou qu'on place un point de fixation préalablement ?",
+      "options": [
+        "L'interférence augmente drastiquement car le champ visuel s'élargit.",
+        "La taille du faisceau attentionnel devient fixe et indépendante des indices environnementaux.",
+        "L'interférence diminue en raison du resserrement ou de la meilleure focalisation du faisceau attentionnel.",
+        "La vitesse de réaction s'effondre systématiquement en raison d'une fatigue oculaire immediate."
+      ],
+      "hint": "Réfléchissez à l'ajustement du faisceau attentionnel et à la baisse du traitement périphérique.",
+      "correct_answer": "L'interférence diminue en raison du resserrement ou de la meilleure focalisation du faisceau attentionnel."
+    },
+    {
+      "question": "En réhabilitation psychosociale, quelles caractéristiques distinguent la remédiation cognitive de la psychoéducation ?",
+      "options": [
+        "La psychoéducation exige un entraînement répétitif intensif basé uniquement sur des tâches informatisées.",
+        "La remédiation cognitive sollicite le patient comme un 'athlète cognitif' à travers un entraînement d'intensité élevée et répétitive.",
+        "La remédiation cognitive vise spécifiquement la restauration des performances cognitives précises.",
+        "La psychoéducation cible principalement l'acquisition de connaissances sur la maladie et le développement de stratégies de coping."
+      ],
+      "hint": "Comparez l'intensité des exercices, les objectifs ciblés et le rôle du patient.",
+      "correct_answer": "La remédiation cognitive sollicite le patient comme un 'athlète cognitif' à travers un entraînement d'intensité élevée et répétitive."
+    },
+    {
+      "question": "Comment se caractérise la voie de lecture dite 'par assemblage' (ou voie indirecte) ?",
+      "options": [
+        "Elle annule toute possibilité de prononcer à voix haute les mots inconnus.",
+        "Elle repose sur le découpage du mot en unités infralexicales pour réassembler ensuite les phonèmes, étant privilégiée par les apprentis lecteurs.",
+        "Elle permet un accès visuel direct et instantané au lexique sémantique sans conversion phonologique.",
+        "Elle est utilisée exclusivement par les lecteurs experts pour la lecture très rapide des mots connus."
+      ],
+      "hint": "Considérez le profil des lecteurs qui l'utilisent majoritairement et le mécanisme de conversion des mots.",
+      "correct_answer": "Elle repose sur le découpage du mot en unités infralexicales pour réassembler ensuite les phonèmes, étant privilégiée par les apprentis lecteurs."
+    },
+    {
+      "question": "Lors du suivi d'un texte chez un lecteur expert, à quel phénomène correspond une saccade régressive ?",
+      "options": [
+        "L'abandon complet de l'activité de lecture suite à une surcharge cognitive.",
+        "Le saut de plusieurs lignes vers le bas pour accélérer la prise d'information.",
+        "Un mouvement des yeux vers l'arrière dans le texte pour vérifier ou clarifier une information.",
+        "Une fixation prolongée de plus de deux secondes sur un mot inconnu."
+      ],
+      "hint": "Pensez au sens de déplacement du regard dans la ligne de texte.",
+      "correct_answer": "Un mouvement des yeux vers l'arrière dans le texte pour vérifier ou clarifier une information."
+    },
+    {
+      "question": "Quelles manifestations langagières sont observées au stade modéré de la maladie d'Alzheimer ?",
+      "options": [
+        "Une présence accrue de paraphasies sémantiques et un manque du mot accentué.",
+        "Une altération de la compréhension orale et des difficultés en écriture.",
+        "Des persévérations verbales portant sur une syllabe, un mot ou un thème.",
+        "Une fluidité verbale parfaite et l'absence totale de manque du mot."
+      ],
+      "hint": "Considérez la présence de substitutions de mots, de répétitions et l'impact sur la compréhension.",
+      "correct_answer": "Une présence accrue de paraphasies sémantiques et un manque du mot accentué."
+    },
+    {
+      "question": "Dans le modèle écosystémique du développement humain de Bronfenbrenner, que désigne l'Ontosystème ?",
+      "options": [
+        "Le système des valeurs et des croyances culturelles globales.",
+        "Le réseau des institutions politiques et législatives qui régissent la société.",
+        "L'ensemble des caractéristiques biologiques, physiques, cognitives et socioaffectives propres au sujet.",
+        "Les interactions directes entre l'école, la famille et le milieu de travail."
+      ],
+      "hint": "Identifiez le niveau qui correspond aux caractéristiques propres de l'individu.",
+      "correct_answer": "L'ensemble des caractéristiques biologiques, physiques, cognitives et socioaffectives propres au sujet."
+    },
+    {
+      "question": "Comment l'utilisation de l'Échelle métacognitive (par exemple, le placement de gommettes de couleur au cours d'une lecture) soutient-elle l'intervention orthophonique ?",
+      "options": [
+        "Elle élimine la nécessité d'appliquer des stratégies de relecture réflexive.",
+        "Elle favorise le monitoring en temps réel en poussant le patient à identifier activement ses zones de difficulté ou de réussite.",
+        "Elle sert de test d'acuité visuelle et de détection du daltonisme en séance.",
+        "Elle remplace le traitement phonologique en automatisant la reconnaissance visuelle des lettres."
+      ],
+      "hint": "Pensez au processus d'auto-évaluation immédiat de la compréhension durant l'activité.",
+      "correct_answer": "Elle favorise le monitoring en temps réel en poussant le patient à identifier activement ses zones de difficulté ou de réussite."
+    },
+    {
+      "question": "Quelles affirmations concernant l'évaluation de la métacognition à l'aide de questionnaires standardisés sont vraies ?",
+      "options": [
+        "La version adolescente MCQ-Af est adaptée pour la tranche d'âge des 13-17 ans.",
+        "Le questionnaire de Jacobs et Paris (1987) évalue spécifiquement les connaissances métacognitives appliquées à la lecture.",
+        "Le MCQ-30 s'utilise uniquement pour diagnostiquer les lésions du cortex occipital.",
+        "Le MCQ-30 mesure des croyances métacognitives et possède une structure validée en population générale et clinique."
+      ],
+      "hint": "Prenez en compte les populations validées pour le MCQ-30 et le contenu de questionnaires spécifiques.",
+      "correct_answer": "La version adolescente MCQ-Af est adaptée pour la tranche d'âge des 13-17 ans."
+    },
+    {
+      "question": "Selon le modèle HERA (Hemispheric Encoding/Retrieval Asymmetry), quelle région cérébrale préfrontale montre une activation préférentielle lors de la récupération (rappel ou reconnaissance) d'informations mnésiques ?",
+      "options": [
+        "Le cortex préfrontal gauche exclusivement",
+        "Le cortex préfrontal droit",
+        "Le cervelet postérieur",
+        "Le lobe occipital gauche"
+      ],
+      "hint": "Considérez la latéralisation hémisphérique spécifique associée au rappel mnésique.",
+      "correct_answer": "Le cortex préfrontal droit"
+    },
+    {
+      "question": "Quelle est la définition neuropsychologique exacte d'un traumatisme crânien (TC) ?",
+      "options": [
+        "Une lésion cérébrale exclusivement causée par une rupture d'anévrisme spontanée.",
+        "Une pathologie neurodégénérative progressive d'origine génétique.",
+        "Un trouble du développement intellectuel présent dès la naissance.",
+        "Une lésion cérébrale acquise, d'origine traumatique externe, qui n'est ni congénitale ni dégénérative."
+      ],
+      "hint": "Identifiez les critères d'origine de la lésion pour exclure d'autres pathologies.",
+      "correct_answer": "Une lésion cérébrale acquise, d'origine traumatique externe, qui n'est ni congénitale ni dégénérative."
+    },
+    {
+      "question": "Lors d'une évaluation pragmatique du langage (par exemple via la batterie MEC), quelles manifestations témoignent de difficultés de communication conversationnelle ?",
+      "options": [
+        "Le respect parfait du tour de parole et l'adaptation précise au niveau d'information de l'auditeur.",
+        "L'utilisation excessive d'un langage imprécis avec des termes vagues ('truc', 'machin', 'chose').",
+        "L'incapacité à réajuster son discours lorsque l'interlocuteur émet des feedbacks négatifs.",
+        "La production récurrente de propos non pertinents ou illogiques par rapport au sujet en cours."
+      ],
+      "hint": "Examinez la pertinence des propos, la gestion des feedbacks et l'utilisation de termes vagues.",
+      "correct_answer": "L'utilisation excessive d'un langage imprécis avec des termes vagues ('truc', 'machin', 'chose')."
+    },
+    {
+      "question": "Dans le parcours de réhabilitation psychosociale, quel est l'objectif prioritaire de la phase de maintien à long terme ?",
+      "options": [
+        "Réaliser un entraînement cognitif de 8 heures par jour de niveau olympique.",
+        "Remplacer totalement la famille du patient dans l'accompagnement quotidien.",
+        "Prévenir le déconditionnement et soutenir la qualité de vie par une stimulation régulière et un suivi espacé.",
+        "Stopper immédiatement tout suivi médical ou psychosocial dès la sortie de l'hôpital."
+      ],
+      "hint": "Considérez les besoins d'un suivi espacé visant la pérennité de l'autonomie.",
+      "correct_answer": "Prévenir le déconditionnement et soutenir la qualité de vie par une stimulation régulière et un suivi espacé."
+    },
+    {
+      "question": "Quelles composantes exécutives sont habituellement sollicitées pour s'adapter à une tâche nouvelle et complexe ?",
+      "options": [
+        "La persévération rigide sur une seule idée fixe sans prise en compte des indices contextuels.",
+        "L'inhibition, qui permet de bloquer les réponses automatiques inadéquates ou les distracteurs.",
+        "La planification, qui consiste à organiser de manière séquentielle les étapes pour atteindre un but.",
+        "La flexibilité mentale, qui offre la capacité de passer d'une règle à une autre ou d'envisager des alternatives."
+      ],
+      "hint": "Pensez aux processus qui permettent de freiner des réponses automatiques, de changer de stratégie ou de structurer des étapes.",
+      "correct_answer": "L'inhibition, qui permet de bloquer les réponses automatiques inadéquates ou les distracteurs."
+    },
+    {
+      "question": "Outre les variations de la luminosité ambiante, quel facteur psychologique ou cognitif influence directement le diamètre pupillaire lors des mesures oculométriques ?",
+      "options": [
+        "La taille de la police de caractère indépendamment du sens des mots.",
+        "L'effort mental déployé et les émotions ressenties par le sujet.",
+        "Le nombre exact de neurones situés dans le lobe occipital.",
+        "La voie d'assemblage phonologique exclusivement."
+      ],
+      "hint": "Réfléchissez à l'impact des états internes de l'individu lors d'une tâche difficile.",
+      "correct_answer": "L'effort mental déployé et les émotions ressenties par le sujet."
+    }
+  ]
+}

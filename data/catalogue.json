@@ -132,6 +132,16 @@
           "title": "Gériatrie - QCM Royal 2",
           "href": "2a_geriatrie/2a_geriatrie_QCM_ROYAL2.html",
           "type": "html"
+        },
+        {
+          "title": "Gériatrie Flashcards",
+          "href": "./data/Gériatrie/Gériatrie-Flashcards.json",
+          "type": "flashcards"
+        },
+        {
+          "title": "Gériatrie Quiz",
+          "href": "./data/Gériatrie/Gériatrie-Quiz.json",
+          "type": "quiz"
         }
       ]
     },
@@ -167,6 +177,21 @@
           "title": "Imageries et explorations QCM Royal 2",
           "href": "1a_imageries_explorations/imageries_QCM_royal2.html",
           "type": "html"
+        }
+      ]
+    },
+    {
+      "name": "Neuropsychologie",
+      "items": [
+        {
+          "title": "Neuropsychologie Flashcards",
+          "href": "./data/Neuropsychologie/Neuropsychologie-Flashcards.json",
+          "type": "flashcards"
+        },
+        {
+          "title": "Neuropsychologie Quiz",
+          "href": "./data/Neuropsychologie/Neuropsychologie-Quiz.json",
+          "type": "quiz"
         }
       ]
     },
@@ -502,21 +527,6 @@
           "title": "Questions Générales : Sciences du Langage",
           "href": "1a_sciences_langage/sciences_langage_QCM_general.html",
           "type": "html"
-        }
-      ]
-    },
-    {
-      "name": "Test Neurologie",
-      "items": [
-        {
-          "title": "AVC Cartes",
-          "href": "./data/test_neurologie/AVC-Cartes.json",
-          "type": "flashcards"
-        },
-        {
-          "title": "AVC Quiz",
-          "href": "./data/test_neurologie/AVC-Quiz.json",
-          "type": "quiz"
         }
       ]
     }

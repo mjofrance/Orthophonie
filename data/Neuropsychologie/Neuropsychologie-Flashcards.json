@@ -1,0 +1,210 @@
+{
+  "title": "Neuropsychologie Flashcards",
+  "type": "flashcards",
+  "cards": [
+    {
+      "front": "Qu'est-ce que la phonologie par assemblage dans le modèle de lecture ?",
+      "back": "C'est la voie de lecture consistant à découper le mot en unités infralexicales pour les assembler ensuite. C'est la voie quasi exclusive des apprentis lecteurs."
+    },
+    {
+      "front": "Quelle différence de temps de traitement observe-t-on entre la dénomination d'un objet et la lecture d'un mot écrit ?",
+      "back": "La dénomination d'un objet prend au moins 1 seconde, alors que la lecture d'un mot écrit nécessite environ 250 à 500 ms."
+    },
+    {
+      "front": "Quel est l'ordre d'accès aux systèmes mnésiques lors de la dénomination d'un objet visualisé ?",
+      "back": "L'accès se fait d'abord à la mémoire sémantique, puis au lexique phonologique."
+    },
+    {
+      "front": "En oculométrie lors de la lecture, qu'est-ce qu'une fixation oculaire ?",
+      "back": "C'est la phase durant laquelle le regard est dirigé et reste immobile sur une zone spécifique du texte."
+    },
+    {
+      "front": "Quelle est la durée moyenne d'une saccade oculaire en lecture ?",
+      "back": "Elle dure environ 30 ms avec très peu de variabilité entre les individus."
+    },
+    {
+      "front": "Les informations visuelles du texte sont-elles traitées par le cerveau pendant l'exécution des saccades oculaires ?",
+      "back": "Non, les informations visuelles ne sont pas traitées pendant les saccades oculaires."
+    },
+    {
+      "front": "Que représentent les saccades régressives en lecture et quelle est leur proportion chez le lecteur expert ?",
+      "back": "Ce sont des mouvements oculaires de retour vers l'arrière dans le texte. Elles représentent 10 à 15 % des fixations chez l'expert (environ 1 saccade arrière pour 9 avant)."
+    },
+    {
+      "front": "Outre les variations de luminosité, quels facteurs cognitifs et émotionnels modifient le diamètre pupillaire ?",
+      "back": "Le diamètre pupillaire se modifie en fonction de l'effort mental fourni et des émotions ressenties."
+    },
+    {
+      "front": "Quel est l'objectif principal de la remédiation cognitive dans le cadre de la réhabilitation psychosociale ?",
+      "back": "Restaurer ou optimiser la performance cognitive spécifique pour améliorer le fonctionnement au quotidien."
+    },
+    {
+      "front": "En remédiation cognitive, quel rôle métaphorique attribue-t-on au patient ?",
+      "back": "Le patient est considéré comme un « athlète cognitif » réalisant un entraînement cognitif intensif et répétitif."
+    },
+    {
+      "front": "En quoi le rôle du patient diffère-t-il entre la psychoéducation et la remédiation cognitive ?",
+      "back": "En psychoéducation, le patient est un « apprenant actif » visant l'acquisition de connaissances, tandis qu'en remédiation cognitive, il est un « athlète cognitif » travaillant la performance spécifique."
+    },
+    {
+      "front": "Quelle est l'intensité caractéristique des interventions en remédiation cognitive ?",
+      "back": "L'intensité est élevée et basée sur un travail répétitif."
+    },
+    {
+      "front": "Dans le modèle écosystémique de Bronfenbrenner, à quoi correspond l'ontosystème ?",
+      "back": "Il s'agit des caractéristiques propres de l'individu (composantes physiques, biologiques, cognitives et socioaffectives)."
+    },
+    {
+      "front": "Selon le modèle de Bronfenbrenner, qu'est-ce que le microsystème ?",
+      "back": "C'est le milieu immédiat dans lequel l'individu interagit directement (ex. famille, école, pairs, milieu de travail, maison)."
+    },
+    {
+      "front": "Dans le modèle écosystémique de Bronfenbrenner, de quoi est constitué le mésosystème ?",
+      "back": "Il correspond aux interrelations et liens entre les différents microsystèmes dans lesquels la personne évolue (ex. relations entre la famille et l'école)."
+    },
+    {
+      "front": "À quel niveau du modèle de Bronfenbrenner appartiennent les politiques de santé, les lois ou le système d'aide sociale ?",
+      "back": "L'exosystème."
+    },
+    {
+      "front": "Dans le modèle de Bronfenbrenner, à quoi se réfère le macrosystème ?",
+      "back": "Au contexte culturel, idéologique et sociétal englobant l'ensemble des systèmes (valeurs, croyances, normes sociales, milieu socio-économique)."
+    },
+    {
+      "front": "Selon le modèle écosystémique de Bronfenbrenner : Quel niveau regroupe la famille élargie, le voisinage et l'école directe du jeune ?",
+      "back": "Le microsystème."
+    },
+    {
+      "front": "En mémoire, comment définit-on la notion d'élaboration lors de la phase d'encodage ?",
+      "back": "C'est l'ensemble des stratégies spontanées ou dirigées (organisation, catégorisation, imagerie mentale) utilisées pour approfondir le traitement de l'information."
+    },
+    {
+      "front": "Selon la théorie des traces multiples (Nadel et al., 2000), quelle est la fonction respective des traces hippocampiques et des traces corticales ?",
+      "back": "Les traces hippocampiques préservent l'accès au contexte spatio-temporel (aspects épisodiques), tandis que les traces corticales stockent le contenu de l'information (aspects sémantiques)."
+    },
+    {
+      "front": "Selon le modèle HERA, quelle région cérébrale s'active préférentiellement lors du rappel ou de la reconnaissance d'une information ?",
+      "back": "Le cortex préfrontal droit."
+    },
+    {
+      "front": "Qu'énonce le principe de spécificité de l'encodage (Tulving & Thomson, 1973) ?",
+      "back": "L'efficacité de la récupération dépend de la réactivation des indices et du contexte présents au moment de l'encodage initial."
+    },
+    {
+      "front": "Quel système mnésique est le premier et le plus sévèrement touché dans la maladie d'Alzheimer ?",
+      "back": "La mémoire épisodique."
+    },
+    {
+      "front": "Quelles sont les caractéristiques principales du déficit mnésique antérograde dans la maladie d'Alzheimer ?",
+      "back": "Un déficit dès l'encodage, une courbe d'apprentissage en plateau, un rappel différé très déficitaire, de fréquentes intrusions et peu d'amélioration à l'indiçage."
+    },
+    {
+      "front": "Comment se manifestent précocement les troubles de la mémoire sémantique dans la maladie d'Alzheimer ?",
+      "back": "Ils se traduisent dans le langage par un discours vague et un manque du mot en dénomination."
+    },
+    {
+      "front": "Quelle composante de la mémoire de travail est principalement altérée dans la maladie d'Alzheimer ?",
+      "back": "L'administrateur central, ce qui provoque une forte sensibilité aux interférences et des difficultés en double tâche."
+    },
+    {
+      "front": "Quelles sont les évolutions des troubles du langage entre le stade précoce et le stade modéré de la maladie d'Alzheimer ?",
+      "back": "Au stade précoce, le manque du mot prédomine. Au stade modéré, s'y ajoutent des paraphasies sémantiques, des persévérations, des troubles de la compréhension orale et des difficultés en écriture."
+    },
+    {
+      "front": "Dans le processus de récupération après une lésion cérébrale, que distingue-t-on entre les zones proches et à distance de la lésion (Kertesz, 1993) ?",
+      "back": "À proximité, la récupération concerne les conséquences directes. À distance, la réorganisation fonctionnelle s'accompagne de la résolution du phénomène de diaschisis."
+    },
+    {
+      "front": "Qu'est-ce que le phénomène de diaschisis en neuropsychologie ?",
+      "back": "C'est la baisse temporaire de fonction ou de métabolisme dans une région cérébrale distante mais anatomiquement connectée à la zone lésée."
+    },
+    {
+      "front": "Qu'est-ce qui caractérise un Traumatisme Crânien (TC) du point de vue étiologique ?",
+      "back": "C'est une lésion cérébrale acquise d'origine traumatique, ni dégénérative ni congénitale."
+    },
+    {
+      "front": "Où se situent préférentiellement les contusions cérébrales par choc et contre-coup lors d'un traumatisme crânien ?",
+      "back": "Elles se situent fréquemment dans les régions fronto-temporales."
+    },
+    {
+      "front": "Quelle est la cause de l'hydrocéphalie post-traumatique après un traumatisme crânien ?",
+      "back": "Une entrave à la circulation du liquide céphalo-rachidien entraînant une dilatation des ventricules cérébraux."
+    },
+    {
+      "front": "Au-delà de 1 ans, quelle est la place du traumatisme crânien dans les causes de mortalité accidentelle chez l'enfant ?",
+      "back": "C'est la 1ère cause des décès accidentels chez l'enfant de plus de 1 an (représentant près d'un quart des décès)."
+    },
+    {
+      "front": "Quel outil de bilan orthophonique/neuropsychologique est couramment utilisé pour évaluer la communication pragmatique (MEC) ?",
+      "back": "Le protocole MEC (Protocole de Montréal d'Évaluation de la Communication)."
+    },
+    {
+      "front": "En pragmatique du langage, comment s'expriment les perturbations verbales chez un patient cérébrolésé ?",
+      "back": "Par la présence de faux départs, réitérations/répétitions, propos non pertinents et un emploi abusif de termes imprécis (« truc », « machin »)."
+    },
+    {
+      "front": "Pourquoi un manque de réponse d'un enfant lors d'une conversation peut-il résulter d'un facteur attentionnel ou d'inhibition ?",
+      "back": "Parce que répondre exige de stopper l'activité en cours (désengagement attentionnel) et d'inhiber le comportement d'action spontané pour traiter le message oral."
+    },
+    {
+      "front": "Qu'est-ce que l'attention sélective ?",
+      "back": "C'est la capacité cognitive permettant de sélectionner et de traiter les informations pertinentes tout en ignorant les distracteurs ou informations non pertinentes."
+    },
+    {
+      "front": "Qu'est-ce que l'attention divisée ?",
+      "back": "C'est la capacité à partager ses ressources attentionnelles pour traiter simultanément plusieurs sources d'informations ou exécuter plusieurs tâches en même temps."
+    },
+    {
+      "front": "Dans une tâche d'attention visuelle sélective (type Flanker), quel est l'effet de l'augmentation de l'écartement des distracteurs ailiers autour de la cible ?",
+      "back": "L'augmentation de l'écartement diminue l'effet d'interférence généré par les ailiers."
+    },
+    {
+      "front": "Quel est l'effet de la présence d'un point de fixation préalable à l'emplacement exact de la lettre cible dans une tâche attentionnelle ?",
+      "back": "Elle réduit l'interférence périphérique en rétrécissant le faisceau attentionnel sur la zone cible exacte."
+    },
+    {
+      "front": "Comment se définit la métacognition ?",
+      "back": "C'est la capacité à réfléchir sur ses propres processus mentaux, à les surveiller et à adapter ses stratégies en fonction des exigences de la tâche."
+    },
+    {
+      "front": "Quelles sont les trois grandes composantes de la métacognition ?",
+      "back": "1. Les connaissances métacognitives 2. Les expériences métacognitives 3. L'auto-régulation et le contrôle."
+    },
+    {
+      "front": "En métacognition, qu'est-ce que le monitoring (surveillance) ?",
+      "back": "C'est le flux d'information ascendant (du niveau-objet vers le méta-niveau) qui permet d'évaluer en continu l'état et l'efficacité de la tâche en cours."
+    },
+    {
+      "front": "En métacognition, qu'est-ce que le contrôle métacognitif ?",
+      "back": "C'est le flux d'information descendant (du méta-niveau vers le niveau-objet) par lequel les décisions métacognitives modifient ou ajustent l'action en cours."
+    },
+    {
+      "front": "Donnez un exemple de variable métacognitive intrapersonnelle liée à la connaissance de soi.",
+      "back": "« Je retiens mieux les informations quand je révise le matin. »"
+    },
+    {
+      "front": "Donnez un exemple de variable métacognitive interpersonnelle.",
+      "back": "« Mon frère apprend les langues étrangères plus vite que moi. »"
+    },
+    {
+      "front": "Donnez un exemple de variable métacognitive universelle.",
+      "back": "« Personne ne peut maintenir une attention maximale en continu pendant 5 heures d'affilée. »"
+    },
+    {
+      "front": "En quoi consiste la connaissance métacognitive liée à la tâche ?",
+      "back": "À comprendre la nature, les exigences, la complexité et les contraintes spécifiques imposées par la tâche à réaliser."
+    },
+    {
+      "front": "Qu'est-ce que la connaissance stratégique en métacognition ?",
+      "back": "C'est la connaissance des différentes procédures ou techniques disponibles (ex. répétition, chunking, mnémotechnique) et de leurs conditions optimales d'application."
+    },
+    {
+      "front": "Quel questionnaire évalue la structure à 5 facteurs des croyances métacognitives liées notamment à l'anxiété et à la dépression ?",
+      "back": "Le MCQ-30 (Metacognitions Questionnaire - 30)."
+    },
+    {
+      "front": "Quel est le but de l'utilisation de l'Échelle Métacognitive (gommettes de couleur) lors d'une séance d'orthophonie chez l'enfant ?",
+      "back": "Développer et rendre explicite le monitoring métacognitif en temps réel pendant la lecture et verbaliser les résolutions de difficultés."
+    }
+  ]
+}
