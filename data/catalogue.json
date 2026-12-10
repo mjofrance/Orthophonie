@@ -401,6 +401,21 @@
       ]
     },
     {
+      "name": "Pharmacologie",
+      "items": [
+        {
+          "title": "Pharmacologie-Flashcards 1/2",
+          "href": "./data/Pharmacologie/Pharmacologie-Flashcards-1-2.json",
+          "type": "flashcards"
+        },
+        {
+          "title": "Pharmacologie-Flashcards 2/2",
+          "href": "./data/Pharmacologie/Pharmacologie-Flashcards-2-2.json",
+          "type": "flashcards"
+        }
+      ]
+    },
+    {
       "name": "Phonation et Deglutition",
       "items": [
         {

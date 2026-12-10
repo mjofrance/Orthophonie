@@ -1,0 +1,286 @@
+{
+  "title": "Pharmacologie-Flashcards 1/2",
+  "type": "flashcards",
+  "cards": [
+    {
+      "front": "De quel acide aminé dérive la synthèse de la dopamine ?",
+      "back": "La tyrosine."
+    },
+    {
+      "front": "Quelle est l'étape intermédiaire directe entre la tyrosine et la dopamine dans la chaîne de biosynthèse ?",
+      "back": "La DOPA (dihydroxyphenylalanine), transformée ensuite en dopamine par la DOPA-décarboxylase."
+    },
+    {
+      "front": "Quelle enzyme permet la transformation de la dopamine en noradrénaline dans les neurones noradrénergiques ?",
+      "back": "La dopamine hydroxylase."
+    },
+    {
+      "front": "Quelles sont les trois molécules de la famille des catécholamines ?",
+      "back": "La dopamine, la noradrénaline et l'adrénaline."
+    },
+    {
+      "front": "Quelles sont les deux principales enzymes responsables du métabolisme et de la dégradation des catécholamines ?",
+      "back": "Les monoamines oxydases (MAO) et la catéchol-O-méthyltransférase (COMT)."
+    },
+    {
+      "front": "Quel transporteur vésiculaire assure le stockage présynaptique de la dopamine ?",
+      "back": "Le transporteur VMAT (Vesicular Monoamine Transporter)."
+    },
+    {
+      "front": "Quel est le métabolite terminal de la dégradation de la dopamine servant de marqueur urinaire de sa production périphérique ?",
+      "back": "L'acide homovanillique (HVA)."
+    },
+    {
+      "front": "Quelle pathologie tumorale des surrénales peut être diagnostiquée par le dosage de l'acide homovanillique (HVA) urinaire ?",
+      "back": "Le phéochromocytome."
+    },
+    {
+      "front": "Quel transporteur réinternalise la dopamine de la fente synaptique vers le neurone présynaptique ?",
+      "back": "Le transporteur DAT (Dopamine Transporter)."
+    },
+    {
+      "front": "Comment sont classés les récepteurs dopaminergiques selon leur effet sur la production d'AMPc ?",
+      "back": "La famille D1 (D1 et D5) est activatrice (augmente l'AMPc), tandis que la famille D2 (D2, D3 et D4) est inhibitrice (diminue l'AMPc)."
+    },
+    {
+      "front": "Sur le plan de la localisation cérébrale, où se situent préférentiellement les récepteurs D3, D4 et D5 ?",
+      "back": "Ils sont localisés dans des structures spécifiques liées au système limbique."
+    },
+    {
+      "front": "Quelle voie dopaminergique centrale comprend la majorité des neurones à dopamine et contrôle la motricité ?",
+      "back": "La voie nigro-striée (environ 80% des neurones dopaminergiques)."
+    },
+    {
+      "front": "Quelle voie dopaminergique centrale est associée au circuit de récompense, au plaisir et à la motivation ?",
+      "back": "La voie mésolimbique."
+    },
+    {
+      "front": "Quel effet produit la stimulation dopaminergique de la voie tubéro-infundibulaire au niveau hypophysaire ?",
+      "back": "L'inhibition de la sécrétion de prolactine par les cellules lactotropes de l'antéhypophyse."
+    },
+    {
+      "front": "Quel est l'effet d'une faible dose de dopamine (« dose rénale ») sur les vaisseaux mésentériques et rénaux ?",
+      "back": "Une vasodilatation induite par la stimulation des récepteurs D1 de la musculature lisse vasculaire."
+    },
+    {
+      "front": "Quel effet cardiaque et vasculaire prédomine lors de l'administration de dopamine à dose moyenne ?",
+      "back": "Un effet $\\beta_1$-adrénergique positif avec une action inotrope positive et vasodilatatrice artériolaire."
+    },
+    {
+      "front": "Quel effet additionnel apparaît lors de l'administration de dopamine à forte dose ($> 10\\ \\mu\\text{g/kg}$) ?",
+      "back": "Un effet $\\alpha$-adrénergique entraînant une vasoconstriction et un renforcement inotrope positif."
+    },
+    {
+      "front": "Pourquoi la dopamine administrée en IV est-elle réservée au traitement des chocs (cardiogénique/septique) et n'agit-elle pas sur le SNC ?",
+      "back": "Parce qu'elle ne traverse pas la barrière hémato-encéphalique (BHE)."
+    },
+    {
+      "front": "Pourquoi l'apomorphine doit-elle systématiquement être co-administrée avec la dompéridone ?",
+      "back": "Parce qu'elle stimule les récepteurs D2 de l'area postrema provoquant un effet fortement émétisant, que la dompéridone (antagoniste D2 périphérique) bloque."
+    },
+    {
+      "front": "Citez deux agonistes dopaminergiques directs dérivés de l'ergot de seigle.",
+      "back": "La bromocriptine, la cabergoline ou le lisuride."
+    },
+    {
+      "front": "Citez deux agonistes dopaminergiques directs non dérivés de l'ergot de seigle.",
+      "back": "Le piribédil, le ropinirole, le pramipexole ou le quinagolide."
+    },
+    {
+      "front": "Quel effet indésirable spécifique lié au contrôle des impulsions peut survenir sous agonistes dopaminergiques directs ?",
+      "back": "Des troubles du comportement comme le jeu pathologique ou l'hypersexualité."
+    },
+    {
+      "front": "Pourquoi la L-DOPA est-elle toujours associée à un inhibiteur de la DOPA-décarboxylase périphérique (ex : carbidopa) ?",
+      "back": "Pour empêcher sa dégradation périphérique précoce en dopamine et lui permettre de franchir la barrière hémato-encéphalique."
+    },
+    {
+      "front": "Quel est le mécanisme d'action de la cocaïne sur la synapse dopaminergique ?",
+      "back": "C'est un inhibiteur des transporteurs DAT, empêchant la recapture de la dopamine synaptique."
+    },
+    {
+      "front": "Par quel mécanisme les amphétamines augmentent-elles massivement la dopamine synaptique ?",
+      "back": "Elles libèrent la dopamine de ses vésicules et provoquent sa sortie dans la synapse par réversion du fonctionnement du transporteur DAT."
+    },
+    {
+      "front": "Citez deux molécules inhibites de la MAO-B (IMAO-B) utilisées dans la maladie de Parkinson.",
+      "back": "La sélégiline et la rasagiline."
+    },
+    {
+      "front": "Quel médicament anti-parkinsonien agit spécifiquement en favorisant la libération centrale de dopamine dans le striatum ?",
+      "back": "L'amantadine."
+    },
+    {
+      "front": "Selon la théorie dopaminergique, quel niveau d'activité dopaminergique sous-tend les symptômes productifs (positifs) de la schizophrénie ?",
+      "back": "Une hyperactivité dopaminergique centrale."
+    },
+    {
+      "front": "Quels sont les deux principaux types d'effets indésirables centraux observés avec les antipsychotiques de première génération ?",
+      "back": "Les troubles moteurs extrapyramidaux (syndrome pseudo-parkinsonien) et les troubles endocriniens (hyperprolactinémie)."
+    },
+    {
+      "front": "Pourquoi la dompéridone n'entraîne-t-elle pas d'effets indésirables moteurs extrapyramidaux contrairement au métoclopramide ?",
+      "back": "Parce qu'elle ne traverse pas la barrière hémato-encéphalique, conservant un effet strictement périphérique."
+    },
+    {
+      "front": "Qu'appelle-t-on un « neuroleptique caché » ?",
+      "back": "Un médicament dont l'indication principale n'est pas le système dopaminergique, mais qui possède une action antagoniste D2 secondaire responsable d'effets indésirables neuroleptiques."
+    },
+    {
+      "front": "Quel est le mécanisme d'action de la tétrabénazine dans le traitement de la chorée de Huntington ?",
+      "back": "C'est un antagoniste indirect qui diminue le stockage vésiculaire de la dopamine par inhibition des transporteurs VMAT-1 et VMAT-2."
+    },
+    {
+      "front": "À partir de quel précurseur est biosynthétisée l'histamine et par quelle enzyme ?",
+      "back": "À partir de la L-histidine sous l'action de la L-histidine décarboxylase."
+    },
+    {
+      "front": "Quels sont les quatre types cellulaires de l'organisme qui stockent l'histamine ?",
+      "back": "Les neurones histaminergiques, les mastocytes, les polynucléaires basophiles et les cellules entérochromaffin-like (ECL)."
+    },
+    {
+      "front": "Dans quelle région de l'hypothalamus se situent les corps cellulaires des neurones histaminergiques du SNC ?",
+      "back": "Dans le noyau tubéro-mamillaire."
+    },
+    {
+      "front": "Quel signal physiologique spécifique déclenche la libération d'histamine par les cellules ECL de la paroi stomacale ?",
+      "back": "La stimulation par la gastrine."
+    },
+    {
+      "front": "Quel mécanisme immunologique provoque la dégranulation d'histamine par les mastocytes lors d'une réaction allergique ?",
+      "back": "La liaison de l'antigène (allergène) aux anticorps IgE fixés à la surface des mastocytes."
+    },
+    {
+      "front": "Qu'est-ce qui différencie une pseudo-allergie (intoxication histaminique) d'une vraie allergie ?",
+      "back": "La pseudo-allergie provient d'un apport/libération d'histamine non spécifique sans intervention du système immunitaire ni médiation par les IgE."
+    },
+    {
+      "front": "Quel rôle jouent les récepteurs H1 au niveau du système nerveux central ?",
+      "back": "Ils participent au maintien de l'état d'éveil (vigilance)."
+    },
+    {
+      "front": "Quel est l'effet de la stimulation des récepteurs H1 sur les muscles lisses bronchiques ?",
+      "back": "Une contraction du muscle lisse entraînant une bronchoconstriction."
+    },
+    {
+      "front": "Sur quelles cellules se trouvent les récepteurs H2 régulant la sécrétion d'acide gastrique ?",
+      "back": "Sur les cellules pariétales de l'estomac."
+    },
+    {
+      "front": "Quel est l'effet de la stimulation des autorécepteurs présynaptiques H3 dans le SNC ?",
+      "back": "La diminution de la libération de neurotransmetteurs (dont l'histamine), diminuant la vigilance."
+    },
+    {
+      "front": "Quel est le mécanisme d'action de la bétahistine dans les troubles vertigineux ?",
+      "back": "C'est un faible agoniste H1 et un antagoniste des récepteurs présynaptiques H3, favorisant la libération centrale d'histamine et la micro-circulation de l'oreille interne."
+    },
+    {
+      "front": "Pourquoi les antihistaminiques H1 de première génération provoquent-ils une sédation importante ?",
+      "back": "Parce qu'ils sont lipophiles et franchissent la barrière hémato-encéphalique pour bloquer les récepteurs H1 centraux."
+    },
+    {
+      "front": "Quels sont les effets secondaires anticholinergiques typiques des antihistaminiques H1 de première génération ?",
+      "back": "Sécheresse buccale, rétention urinaire, troubles de l'accommodation et ralentissement du transit intestinal."
+    },
+    {
+      "front": "Quels récepteurs sont bloqués par le dimenhydrinate pour prévenir le mal des transports ?",
+      "back": "Les récepteurs histaminergiques H1 et muscariniques M1 au niveau du centre du vomissement et de l'appareil vestibulaire."
+    },
+    {
+      "front": "Pourquoi les antihistaminiques H1 de deuxième génération sont-ils privilégiés dans la rhinite allergique ?",
+      "back": "Ils sont plus hydrophiles, passent peu la BHE (peu sédatifs) et sont sélectifs des récepteurs H1 (sans effets anticholinergiques)."
+    },
+    {
+      "front": "Citez deux molécules antihistaminiques H1 de deuxième génération.",
+      "back": "La cétirizine, la loratadine, la desloratadine, la lévocétirizine ou la fexofénadine."
+    },
+    {
+      "front": "Quel est le mécanisme d'action du chromoglycate de sodium ?",
+      "back": "C'est un antihistaminique indirect qui inhibe la dégranulation et la libération d'histamine par les mastocytes."
+    },
+    {
+      "front": "Quel est l'effet pharmacologique des antihistaminiques H2 (ex : cimétidine, ranitidine) ?",
+      "back": "Ils bloquent la stimulation des récepteurs H2 sur la cellule pariétale, diminuant la sécrétion d'acide gastrique."
+    },
+    {
+      "front": "Quel est l'acide aminé précurseur de la biosynthèse de la sérotonine (5-HT) ?",
+      "back": "Le tryptophane."
+    },
+    {
+      "front": "Pourquoi le tryptophane est-il considéré comme le facteur limitant de la synthèse centrale de la sérotonine ?",
+      "back": "Parce que la sérotonine ne traverse pas la BHE ; seul le tryptophane peut franchir la barrière pour être transformé dans le cerveau."
+    },
+    {
+      "front": "Où est produite la grande majorité (80 à 90%) de la sérotonine totale du corps humain ?",
+      "back": "Dans les cellules entérochromaffines (EC) de la paroi intestinale."
+    },
+    {
+      "front": "Quelle hormone de la régulation du rythme nycthéméral est dérivation directe du métabolisme de la sérotonine dans l'épiphyse ?",
+      "back": "La mélatonine."
+    },
+    {
+      "front": "Quel transporteur présynaptique spécifique assure la recapture de la sérotonine dans la synapse ?",
+      "back": "Le transporteur SERT (Serotonin Transporter)."
+    },
+    {
+      "front": "Quelle est la seule famille de récepteurs sérotoninergiques qui soit un canal ionique cationique et non un RCPG ?",
+      "back": "La famille 5-$HT_3$."
+    },
+    {
+      "front": "Quel est l'effet périphérique de la stimulation des récepteurs 5-$HT_3$ situés au niveau vagal et de la zone chémoréceptrice ?",
+      "back": "Un effet fortement émétisant (déclenchement de nausées et vomissements)."
+    },
+    {
+      "front": "Quel est le rôle physiologique de la sérotonine libérée par les plaquettes sanguines lors d'une lésion ?",
+      "back": "Un effet pro-agrégant plaquettaire participant à l'hémostase."
+    },
+    {
+      "front": "Quel est le mécanisme des triptans dans le traitement de la crise migraineuse ?",
+      "back": "Ce sont des agonistes des récepteurs 5-$HT_{1B/1D}$ provoquant la vasoconstriction des vaisseaux intracrâniens et l'inhibition des neuropeptides algogènes."
+    },
+    {
+      "front": "Pour quelle indication la buspirone est-elle prescrite ?",
+      "back": "Pour le traitement des troubles anxieux (agoniste 5-$HT_{1A}$ dénué d'effet myorelaxant ou sédatif)."
+    },
+    {
+      "front": "Pourquoi le benfluorex (Médiator) a-t-il été retiré du marché ?",
+      "back": "Son activité agoniste 5-$HT_{2B}$ entraînait des valvulopathies cardiaques graves et des hypertensions artérielles pulmonaires (HTAP)."
+    },
+    {
+      "front": "Sur quels récepteurs sérotoninergiques agissent principalement des substances hallucinogènes comme le LSD ou la psilocybine ?",
+      "back": "Les récepteurs 5-$HT_{2A}$."
+    },
+    {
+      "front": "Citez deux exemples d'inhibiteurs sélectifs de la recapture de la sérotonine (ISRS).",
+      "back": "La fluoxétine (Prozac®) et la paroxétine (Deroxat®)."
+    },
+    {
+      "front": "Quel double mécanisme d'action caractérise le tramadol ?",
+      "back": "Agonisme direct des récepteurs opiacés et inhibition de la recapture de la sérotonine."
+    },
+    {
+      "front": "Quels sont les quatre grands groupes de symptômes caractéristiques du syndrome sérotoninergique ?",
+      "back": "Troubles psychiques (agitation, confusion), troubles moteurs (myoclonies, tremblements), troubles végétatifs (hyperthermie, tachycardie) et troubles digestifs (diarrhée)."
+    },
+    {
+      "front": "Quel symptôme permet de différencier le syndrome sérotoninergique du syndrome malin des neuroleptiques ?",
+      "back": "L'agitation psychomotrice particulièrement marquée."
+    },
+    {
+      "front": "Qu'est-ce qu'un « sérotoninergique caché » ? Citez un exemple.",
+      "back": "Un médicament sans indication sérotoninergique primaire mais augmentant la 5-HT (ex : le linézolid, le lithium, le néfopam ou le millepertuis)."
+    },
+    {
+      "front": "Quelle classe de médicaments antagonistes des récepteurs 5-$HT_3$ (sétrons) est indiquée dans les vomissements post-chimiothérapie ?",
+      "back": "Les sétrons (ex : ondansétron, granisétron, palonosétron)."
+    },
+    {
+      "front": "Quel est le précurseur d'origine alimentaire indispensable à la synthèse de la noradrénaline dans le système nerveux sympathique ?",
+      "back": "La tyrosine."
+    },
+    {
+      "front": "Dans quelle structure endocrine l'adrénaline est-elle principalement synthétisée en réponse au stress ?",
+      "back": "Dans la médullo-surrénale."
+    }
+  ]
+}

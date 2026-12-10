@@ -1,0 +1,314 @@
+{
+  "title": "Pharmacologie-Flashcards 2/2",
+  "type": "flashcards",
+  "cards": [
+    {
+      "front": "Qu'est-ce qu'un accident vasculaire cérébral (AVC) ?",
+      "back": "Un déficit neurologique aigu en rapport avec un processus ischémique ou hémorragique dans le territoire d'une artère à destinée cérébrale."
+    },
+    {
+      "front": "Quel mécanisme vasculaire est illustré par ce schéma ?",
+      "back": "L'AVC ischémique, caractérisé par un caillot sanguin qui interrompt la circulation dans une artère cérébrale."
+    },
+    {
+      "front": "Qu'est-ce qui caractérise un trouble neurocognitif (TNC) majeur par rapport à un TNC mineur ?",
+      "back": "Le TNC majeur entraîne une réduction cognitive suffisamment importante pour altérer les activités quotidiennes et provoquer une perte d'autonomie."
+    },
+    {
+      "front": "Quels sont les trois principaux facteurs prédictifs de survenue d'une dyskinésie bucco-faciale ?",
+      "back": "1. Le sexe féminin 2. Les antécédents de syndrome parkinsonien ou un âge élevé 3. La prise de certains médicaments (notamment les neuroleptiques)"
+    },
+    {
+      "front": "Quel mécanisme récepteur sous-tend la survenue d'une dyskinésie tardive sous neuroleptiques ?",
+      "back": "L'action antagoniste sur les récepteurs dopaminergiques $D_2$ des voies nigro-striées impliquées dans la régulation du mouvement."
+    },
+    {
+      "front": "Comment se définit la dystonie sur le plan moteur ?",
+      "back": "Des contractions toniques involontaires, incoercibles et soutenues, de survenue intermittente, provoquant des mouvements lents ou des postures anormales."
+    },
+    {
+      "front": "Qu'est-ce que la dysphonie spasmodique ?",
+      "back": "Une dystonie focale des muscles laryngés entraînant une voix rauque, cassée ou enrouée."
+    },
+    {
+      "front": "Quelles sont les caractéristiques temporelles de la confusion aiguë ?",
+      "back": "Son début est brutal ou rapidement progressif, et ses symptômes fluctuent au cours de la journée avec une recrudescence vespérale."
+    },
+    {
+      "front": "Par quels mécanismes la contraception oestroprogestative augmente-t-elle le risque d'AVC ?",
+      "back": "Par la modification du bilan lipidique, l'augmentation de la pression artérielle et l'induction d'un effet pro-coagulant favorisant les thromboses artérielles."
+    },
+    {
+      "front": "Pourquoi associe-t-on des progestatifs aux œstrogènes dans la contraception hormonale combinée ?",
+      "back": "Pour tamponner l'action nocive et pro-thrombotique des œstrogènes tout en assurant l'inhibition de l'ovulation et le contrôle du cycle."
+    },
+    {
+      "front": "Pourquoi la thérapie par déprivation d'androgènes (ADT) dans le cancer de la prostate favorise-t-elle l'AVC ischémique ?",
+      "back": "Elle exacerbe les troubles métaboliques ($\\uparrow$ plaques d'athérome), induit une réponse pro-inflammatoire et favorise la nécrose/décollement des plaques."
+    },
+    {
+      "front": "Quel est le mécanisme d'action pharmacodynamique des vasoconstricteurs ORL ?",
+      "back": "Ce sont des sympathomimétiques agonistes des récepteurs adrénergiques $\\alpha_1$ et $\\alpha_2$ provoquant une vasoconstriction de la muqueuse nasale."
+    },
+    {
+      "front": "Quel est le risque indésirable grave majeur motivant la prudence d'emploi des vasoconstricteurs ORL ?",
+      "back": "Le risque de poussées hypertensives et de thromboses artérielles (AVC ischémiques ou hémorragiques et infarctus du myocarde)."
+    },
+    {
+      "front": "Citez deux molécules vasoconstrictorices utilisées par voie orale ou nasale dans le rhume.",
+      "back": "La pseudoéphédrine et la phényléphrine (ou la naphazoline, l'oxymétazoline)."
+    },
+    {
+      "front": "Quel est le mécanisme d'action cellulaire des benzodiazépines ?",
+      "back": "Elles sont des agonistes favorisant l'ouverture du canal chlorure ($Cl^-$) médiée par le neurotransmetteur GABA."
+    },
+    {
+      "front": "Quels sont les principaux effets indésirables aigus à court terme de la prise de benzodiazépines ?",
+      "back": "Somnolence, amnésie, troubles de l'attention, ataxie, dysarthrie, ralentissement psychomoteur et confusion."
+    },
+    {
+      "front": "Quel risque cognitif est suspecté lors de l'usage chronique au long cours des benzodiazépines ?",
+      "back": "L'apparition de troubles neurocognitifs persistants et une augmentation du risque de démence (impact amyloïde et baisse de la plasticité cérébrale)."
+    },
+    {
+      "front": "Quel neurotransmetteur est antagonisé par les médicaments dits « atropiniques » ?",
+      "back": "L'acétylcholine (par fixation sur les récepteurs muscariniques)."
+    },
+    {
+      "front": "Quelles sont les manifestations centrales d'une forte charge anticholinergique chez la personne âgée ?",
+      "back": "Confusion, agitation psychomotrice, difficultés de mémorisation, détérioration cognitive et risque de démence."
+    },
+    {
+      "front": "En gériatrie, comment résume-t-on schématiquement le syndrome anticholinergique ?",
+      "back": "« Tout ce qui sèche, tout ce qui ralentit » (sécheresse buccale/oculaire, constipation/iléus, rétention urinaire, confusion/ralentissement)."
+    },
+    {
+      "front": "Quels effets apparaissent lorsque l'activité anticholinergique d'un traitement devient très élevée ?",
+      "back": "Rétention urinaire majeure, fécale/iléus paralytique, tachyarythmie, agitation, désorientation, hallucinations et comitialité."
+    },
+    {
+      "front": "Quel est le mécanisme d'action principal des antipsychotiques de 1ère génération (AP 1G) ?",
+      "back": "Un antagonisme fort et prédominant des récepteurs dopaminergiques $D_2$."
+    },
+    {
+      "front": "En quoi le profil réceptorial des antipsychotiques atypiques (AP 2G) diffère-t-il des AP 1G ?",
+      "back": "Ils associent l'antagonisme $D_2$ à un antagonisme des récepteurs sérotoninergiques $5\\text{-HT}_{2A}$, muscariniques, $\\alpha$-adrénergiques et histaminiques $H_1$."
+    },
+    {
+      "front": "Voici les profils réceptoriaux des antipsychotiques atypiques : Quel récepteur supplémentaire la clozapine et l'olanzapine bloquent-elles fortement par rapport à la rispéridone ?",
+      "back": "Les récepteurs muscariniques $M_1$ et histaminergiques $H_1$."
+    },
+    {
+      "front": "Comment le blocage $D_2$ par les neuroleptiques provoque-t-il le syndrome extrapyramidal ?",
+      "back": "La baisse d'action de la dopamine lève l'inhibition qu'elle exerce sur les neurones cholinergiques, entraînant un excès relatif d'acétylcholine (tremblements, rigidité, akinésie)."
+    },
+    {
+      "front": "Qu'est-ce que la dystonie aiguë induite par les neuroleptiques ?",
+      "back": "Une réaction précoce (quelques jours) caractérisée par des spasmes musculaires involontaires des yeux, de la langue, du cou ou du tronc."
+    },
+    {
+      "front": "Qu'est-ce que l'akathisie médicamenteuse ?",
+      "back": "Un besoin impérieux de bouger avec un sentiment d'agitation permanente, piétinement et balancement, survenant après le début d'un traitement antipsychotique."
+    },
+    {
+      "front": "Quels sont les signes cliniques majeurs du syndrome malin des neuroleptiques ?",
+      "back": "Hyperthermie sévère (dérégulation thermique), rigidité musculaire majeure, confusion et hausse des enzymes musculaires sérimiques."
+    },
+    {
+      "front": "Pourquoi les antipsychotiques antagonistes $D_2$ peuvent-ils entraîner une gynécomastie ou une galactorrhée ?",
+      "back": "La dopamine inhibe normalement la libération de prolactine. Son blocage $D_2$ lève ce frein et provoque une hyperprolactinémie."
+    },
+    {
+      "front": "Quelles sont les principales familles d'antibiotiques connues pour leur ototoxicité ?",
+      "back": "Les aminosides, les macrolides et la vancomycine."
+    },
+    {
+      "front": "Quel est le facteur de risque principal de l'ototoxicité induite par les macrolides ?",
+      "back": "Une posologie élevée entraînant de fortes concentrations sanguines (souvent $> 4\\,\\text{g/j}$)."
+    },
+    {
+      "front": "Pourquoi le suivi thérapeutique pharmacologique (STP) est-il obligatoire lors d'un traitement par aminosides ?",
+      "back": "En raison de leur zone thérapeutique étroite et de leur risque élevé de néphrotoxicité et d'ototoxicité dose-dépendante."
+    },
+    {
+      "front": "Quelle est la particularité de la demi-vie d'élimination des aminosides dans l'oreille interne ?",
+      "back": "Leur élimination y est très lente, avec une demi-vie allant de 10-13 jours après dose unique jusqu'à 30 jours après doses multiples."
+    },
+    {
+      "front": "Quelle différence de toxicité otopériphérique observe-t-on entre la streptomycine et la néomycine ?",
+      "back": "La streptomycine a une toxicité prédominant sur la cochlée (surdité), tandis que la néomycine a une toxicité prédominant sur le vestibule (vertiges, nystagmus, ataxie)."
+    },
+    {
+      "front": "Quel est le mécanisme cellulaire suspecté de l'ototoxicité des aminosides ?",
+      "back": "La création d'un stress oxydatif (ROS) entraînant l'apoptose et la nécrose des cellules ciliées de la cochlée et de la stria vascularis."
+    },
+    {
+      "front": "Par quel mécanisme hémodynamique les AINS (et l'aspirine à forte dose) réduisent-ils l'audition ?",
+      "back": "L'inhibition des cyclooxygénases (COX) réduit la synthèse de prostaglandines vasodilatatrices, entraînant une vasoconstriction et une baisse du flux sanguin cochléaire."
+    },
+    {
+      "front": "Par quel mécanisme le furosémide (diurétique de l'anse) perturbe-t-il la fonction auditive ?",
+      "back": "Par blocage des co-transporteurs $NKCC1$ et $NKCC2$ présents dans l'oreille interne, altérant la régulation osmotique de l'endolymphe."
+    },
+    {
+      "front": "Pourquoi l'association du furosémide avec un aminoside décuple-t-elle le risque de surdité ?",
+      "back": "Le furosémide diminue la fonction de barrière de l'endothélium cochléaire, facilitant la pénétration de l'aminoside dans l'oreille interne."
+    },
+    {
+      "front": "Quels sont les facteurs de risque généraux d'ototoxicité médicamenteuse ?",
+      "back": "Fortes doses, traitement prolongé, insuffisance rénale, âges extrêmes, co-administration d'autres ototoxiques et antécédents de surdité ou traumatisme sonore."
+    },
+    {
+      "front": "Qu'est-ce que la biodisponibilité ($F$) d'un médicament ?",
+      "back": "La fraction de la dose administrée qui atteint la circulation générale sous forme inchangée."
+    },
+    {
+      "front": "Quelle est la formule théorique reliant la biodisponibilité ($F$) à l'effet de premier passage hépatique ($F_{EPP}$) ?",
+      "back": "$F = F_{Res} \\times (1 - F_{EPP})$"
+    },
+    {
+      "front": "Qu'est-ce que l'effet de premier passage (EPP) intestinal et hépatique ?",
+      "back": "La dégradation métabolique subie par le médicament dans la paroi intestinale et le foie avant d'atteindre la circulation systémique."
+    },
+    {
+      "front": "Quelles sont les deux principales protéines plasmatiques responsables de la liaison des médicaments dans le sang ?",
+      "back": "L'albumine et l'$\\alpha_1$-glycoprotéine acide."
+    },
+    {
+      "front": "Pourquoi la fraction libre ($f_u$) d'un médicament est-elle la seule efficace et éliminable ?",
+      "back": "Car seule la fraction non liée aux protéines plasmatiques peut traverser les membranes biologiques, diffuser dans les tissus cibles et être filtrée/métabolisée."
+    },
+    {
+      "front": "Comment se définit le volume de distribution ($V_d$) d'un médicament ?",
+      "back": "Un volume fictif représentant l'espace dans lequel il faudrait diluer la dose administrée pour obtenir la concentration sanguine mesurée ($V_d = \\frac{\\text{Dose}}{\\text{[Sang]}}$)."
+    },
+    {
+      "front": "Que traduit un volume de distribution ($V_d$) élevé (ex: $50\\,\\text{L}$) ?",
+      "back": "Une très forte diffusion du médicament hors du sang et une importante captation tissulaire."
+    },
+    {
+      "front": "En quoi consiste la Phase 1 du métabolisme hépatique des médicaments ?",
+      "back": "La fonctionnalisation de la molécule par des réactions d'oxydation, de réduction, de sulfonation ou d'hydrolyse."
+    },
+    {
+      "front": "En quoi consiste la Phase 2 du métabolisme hépatique ?",
+      "back": "La conjugaison du médicament ou de son métabolite de phase 1 avec un groupement polaire (ex: glucuronide, sucre) pour faciliter son excrétion."
+    },
+    {
+      "front": "Quelle est l'isoforme des cytochromes P450 (CYP450) la plus représentée dans le métabolisme médicamenteux hépatique ?",
+      "back": "Le CYP3A4."
+    },
+    {
+      "front": "Quelle est la conséquence pharmacocinétique de l'inhibition enzymatique d'un CYP450 par un médicament B ?",
+      "back": "La diminution du métabolisme du médicament métabolisé par ce CYP, entraînant une augmentation de ses concentrations sanguines et un risque de toxicité."
+    },
+    {
+      "front": "Quels sont les trois mécanismes concourant à l'excrétion rénale d'un médicament ?",
+      "back": "1. La filtration glomérulaire 2. La réabsorption tubulaire 3. La sécrétion tubulaire active"
+    },
+    {
+      "front": "Quelles conditions moléculaires restreignent la filtration glomérulaire rénale ?",
+      "back": "Seule la fraction libre ($f_u$) non liée aux protéines et dont le poids moléculaire est inférieur à $60\\,000\\text{ Da}$ peut être filtrée."
+    },
+    {
+      "front": "Qu'est-ce que la clairance ($CL$) totale d'un médicament ?",
+      "back": "Le volume théorique de sang totalement épuré d'une substance par unité de temps ($CL = CL_{rénal} + CL_{hépatique}$)."
+    },
+    {
+      "front": "Comment se définit la demi-vie plasmatique ($t_{1/2}$) d'une molécule ?",
+      "back": "Le temps nécessaire pour diminuer de moitié la concentration plasmatique du médicament."
+    },
+    {
+      "front": "En pharmacodynamie, quelle est la définition d'un agoniste ?",
+      "back": "Un ligand qui se lie à un récepteur et l'active, reproduisant tout ou partie de l'effet biologique du messager endogène."
+    },
+    {
+      "front": "En pharmacodynamie, quelle est la définition d'un antagoniste ?",
+      "back": "Un ligand qui se fixe sur un récepteur sans l'activer, empêchant ou réduisant la liaison et l'action du ligand naturel."
+    },
+    {
+      "front": "Que mesure le paramètre $E_{max}$ sur une courbe concentration-effet ?",
+      "back": "L'effet maximal pouvant être obtenu par le médicament, ce qui définit son efficacité."
+    },
+    {
+      "front": "Que mesure la $CE_{50}$ sur une courbe concentration-effet ?",
+      "back": "La concentration de médicament permettant d'obtenir $50\\%$ de l meffet maximal ($E_{max}$), ce qui définit sa puissance."
+    },
+    {
+      "front": "Comment évolue la courbe d'un agoniste en présence d'un antagoniste compétitif ?",
+      "back": "Elle subit un déplacement vers la droite : la $CE_{50}$ augmente (baisse de puissance), mais l'effet maximal $E_{max}$ reste atteignable à forte concentration."
+    },
+    {
+      "front": "Quel est l'effet d'un antagoniste non compétitif sur les paramètres $E_{max}$ et $CE_{50}$ d'un agoniste ?",
+      "back": "Il diminue l'effet maximal ($E_{max} \\downarrow$) et l'antagonisme est insurmontable même en augmentant la concentration d'agoniste."
+    },
+    {
+      "front": "Comment définit-on l'index thérapeutique d'un médicament ?",
+      "back": "L'intervalle entre la concentration efficace et la concentration au-dessus de laquelle le risque d'effets indésirables augmente."
+    },
+    {
+      "front": "Quels sont les trois grands types d'interactions médicamenteuses ?",
+      "back": "1. Interactions pharmacocinétiques (modification de l'ADME) 2. Interactions pharmacodynamiques (synergie ou antagonisme d'effet) 3. Interactions physico-chimiques (incompatibilités de mélange)"
+    },
+    {
+      "front": "Que représentent respectivement les structures A et B sur ce schéma synaptique ?",
+      "back": "A = Neurone pré-synaptique (axone/élément sécréteur) B = Neurone post-synaptique (dendrite/élément récepteur)"
+    },
+    {
+      "front": "Pourquoi l'acétylcholine peut-elle ralentir le cœur mais augmenter les sécrétions salivaires ?",
+      "back": "Parce qu'elle agit sur des sous-types de récepteurs différents selon le tissu : récepteurs $M_2$ au niveau cardiaque et récepteurs $M_3$ au niveau des glandes salivaires."
+    },
+    {
+      "front": "Voir tableau des récepteurs cholinergiques : Quel récepteur muscarinique est responsable de la sécrétion de salive et de la contraction de la vessie ?",
+      "back": "Le récepteur muscarinique $M_3$ (exprimé dans les glandes salivaires, le muscle lisse vésical et les bronches)."
+    },
+    {
+      "front": "Quel est l'effet physiologique global du système orthosympathique sur l'organisme ?",
+      "back": "Préparer l'organisme à l'action (« fuite ou combat ») : $\\uparrow$ fréquence cardiaque, bronchodilatation, inhibition digestive, stockage urinaire et mydriase."
+    },
+    {
+      "front": "Quel est l'effet de la stimulation des récepteurs $\\beta_1$ adrénergiques au niveau du cœur ?",
+      "back": "Augmentation de la fréquence cardiaque (effet chronotrope positif) et augmentation de la force de contraction (effet inotrope positif)."
+    },
+    {
+      "front": "Quel est l'effet de la stimulation des récepteurs $\\beta_2$ adrénergiques au niveau pulmonaire ?",
+      "back": "Relaxation du muscle lisse bronchique entraînant une bronchodilatation."
+    },
+    {
+      "front": "Quel est l'effet de la stimulation des récepteurs adrénergiques $\\alpha_1$ sur l'œil et le tube digestif ?",
+      "back": "Dilatation pupillaire (mydriase) au niveau oculaire et freinage de la motricité intestinale au niveau digestif."
+    },
+    {
+      "front": "Quel est l'effet du système parasympathique sur la fréquence cardiaque via les récepteurs $M_2$ ?",
+      "back": "Une diminution de la fréquence cardiaque (bradycardie)."
+    },
+    {
+      "front": "Quels sont les rôles des récepteurs histaminergiques $H_1$ en périphérie et au niveau central ?",
+      "back": "Périphérie : médiation des réactions allergiques (prurit, œdème, bronchoconstriction). Central : régulation du rythme veille/sommeil (maintien de l'éveil)."
+    },
+    {
+      "front": "Pourquoi les antihistaminiques $H_1$ de 1ère génération provoquent-ils fréquemment de la somnolence ?",
+      "back": "Parce qu'ils franchissent la barrière hémato-encéphalique et bloquent les récepteurs $H_1$ centraux impliqués dans l'éveil."
+    },
+    {
+      "front": "Quel sous-type de récepteur sérotoninergique est la cible des antiémétiques indiqués dans la prévention des vomissements ?",
+      "back": "Le récepteur $5\\text{-HT}_3$."
+    },
+    {
+      "front": "Quels sous-types de récepteurs dopaminergiques augmentent l'AMPc et sont considérés comme excitateurs ?",
+      "back": "Les récepteurs $D_1$ et $D_5$."
+    },
+    {
+      "front": "Quels sous-types de récepteurs dopaminergiques réduisent l'AMPc et ont un effet inhibiteur ?",
+      "back": "Les récepteurs $D_2$, $D_3$ et $D_4$."
+    },
+    {
+      "front": "Un médicament provoque : une baisse du pouls, des larmes, de la salivation et une diarrhée. Quel système a-t-il stimulé ?",
+      "back": "Le système parasympathique (agoniste muscarinique)."
+    },
+    {
+      "front": "Qu'entend-on par « charge cholinergique » d'un traitement médicamenteux ?",
+      "back": "Le cumul des effets indésirables atropiniques apportés par l'ensemble des molécules à activité anticholinergique prescrites chez un même patient."
+    }
+  ]
+}
