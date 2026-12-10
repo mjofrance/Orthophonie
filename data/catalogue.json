@@ -181,7 +181,6 @@
       ]
     },
     {
-<<<<<<< HEAD
       "name": "Neuropsychologie",
       "items": [
         {
@@ -197,8 +196,6 @@
       ]
     },
     {
-=======
->>>>>>> 67c69dcdb833a4ad51c27bcc50ee85eb7b4744be
       "name": "Neuroscience 2",
       "items": [
         {
@@ -360,6 +357,26 @@
           "title": "Oralité - QCM Royal",
           "href": "2a_oralite/2a_oralite_QCM_ROYAL.html",
           "type": "html"
+        }
+      ]
+    },
+    {
+      "name": "Oralité & Fonctions OMF",
+      "items": [
+        {
+          "title": "Oralité & Fonctions OMF Quiz 1/3",
+          "href": "./data/Oralité & Fonctions OMF/Oralité-&-Fonctions-OMF-Quiz-1-3.json",
+          "type": "quiz"
+        },
+        {
+          "title": "Oralité & Fonctions OMF Quiz 2/3",
+          "href": "./data/Oralité & Fonctions OMF/Oralité-&-Fonctions-OMF-Quiz-2-3.json",
+          "type": "quiz"
+        },
+        {
+          "title": "Oralité & Fonctions OMF Quiz 3/3",
+          "href": "./data/Oralité & Fonctions OMF/Oralité-&-Fonctions-OMF-Quiz-3-3.json",
+          "type": "quiz"
         }
       ]
     },
@@ -530,21 +547,6 @@
           "title": "Questions Générales : Sciences du Langage",
           "href": "1a_sciences_langage/sciences_langage_QCM_general.html",
           "type": "html"
-        }
-      ]
-    },
-    {
-      "name": "Test Neurologie",
-      "items": [
-        {
-          "title": "AVC Cartes",
-          "href": "./data/test_neurologie/AVC-Cartes.json",
-          "type": "flashcards"
-        },
-        {
-          "title": "AVC Quiz",
-          "href": "./data/test_neurologie/AVC-Quiz.json",
-          "type": "quiz"
         }
       ]
     }

@@ -1,0 +1,303 @@
+{
+  "title": "Oralité & Fonctions OMF Quiz 3/3",
+  "type": "quiz",
+  "questions": [
+    {
+      "question": "Quelle est la différence fondamentale entre l'orthopédie dento-faciale et l'orthodontie en termes d'action thérapeutique ?",
+      "options": [
+        "L'orthodontie modifie la croissance des sutures osseuses, alors que l'orthopédie dento-faciale déplace uniquement les incisives.",
+        "L'orthopédie dento-faciale corrige le chevauchement dentaire, tandis que l'orthodontie répare les fentes palatines.",
+        "L'orthopédie dento-faciale s'adresse uniquement aux adultes, tandis que l'orthodontie s'adresse exclusivement aux enfants.",
+        "L'orthopédie dento-faciale intervient sur les bases osseuses, tandis que l'orthodontie concerne les arcades alvéolo-dentaires."
+      ],
+      "hint": "Réfléchissez au niveau d'action anatomique de chaque discipline (os basal vs arcade dentaire).",
+      "correct_answer": "L'orthopédie dento-faciale intervient sur les bases osseuses, tandis que l'orthodontie concerne les arcades alvéolo-dentaires."
+    },
+    {
+      "question": "Dans le cadre d'une analyse céphalométrique de profil, quelle valeur du décalage A'B' caractérise une Classe I squelettique ?",
+      "options": [
+        "A'B' = -5 mm",
+        "A'B' = 0 mm",
+        "A'B' = 10 mm",
+        "A'B' = 5 mm"
+      ],
+      "hint": "Pensez à la valeur numérique qui traduit l'absence de décalage sagittal entre les bases.",
+      "correct_answer": "A'B' = 0 mm"
+    },
+    {
+      "question": "Dans le plan frontal, quel signe clinique spécifique permet de diagnostiquer une endoalvéolie par rapport à une endognathie ?",
+      "options": [
+        "L'inclinaison coronopalatine d'un secteur latéral.",
+        "Un chevauchement incisif uniquement antérieur.",
+        "Une macroglossie associée à une béance antérieure.",
+        "Une déviation du point mentonnier uniquement."
+      ],
+      "hint": "Cherchez l'orientation coronale spécifique observée au niveau des dents du secteur latéral.",
+      "correct_answer": "L'inclinaison coronopalatine d'un secteur latéral."
+    },
+    {
+      "question": "Quels sont les sites anatomiques cibles prioritaires des traitements orthopédiques (par opposition aux traitements orthodontiques) ?",
+      "options": [
+        "Le ligament desmodontal uniquement.",
+        "L'ensemble alvéolo-dentaire.",
+        "Les bases osseuses.",
+        "La suture intermaxillaire."
+      ],
+      "hint": "Identifiez les structures osseuses et suturales modifiées par l'orthopédie.",
+      "correct_answer": "Les bases osseuses."
+    },
+    {
+      "question": "À quel type morphologique facial la supraclusie incisive est-elle le plus souvent corrélée ?",
+      "options": [
+        "Au schéma hyperdivergent sévère.",
+        "Au schéma dolichofacial.",
+        "Au type normodivergent strict sans recouvrement.",
+        "Au type brachyfacial."
+      ],
+      "hint": "Pensez au type facial caractérisé par une hauteur verticale diminuée et une forte musculature.",
+      "correct_answer": "Au type brachyfacial."
+    },
+    {
+      "question": "D'après les données présentées, quelle forme d'arcade dentaire est la plus fréquente en France, représentant environ 50 % des patients ?",
+      "options": [
+        "La forme parabolique standard (« normal tapered »).",
+        "La forme large ovoïde (« wide ovoid »).",
+        "La forme oblongue étroite (« narrow tapered »).",
+        "La forme carrée (« square »)."
+      ],
+      "hint": "Recherchez le terme anglais décrivant une forme d'arcade effilée et étroite.",
+      "correct_answer": "La forme oblongue étroite (« narrow tapered »)."
+    },
+    {
+      "question": "Quelles particularités anatomiques et cliniques sont le plus souvent associées aux fentes palatines et/ou labio-palatines ?",
+      "options": [
+        "Une absence totale de prise en charge orthophonique.",
+        "Une supraclusie incisive systématique.",
+        "Une prognathie mandibulaire associée dans certains cas.",
+        "Un déficit de croissance du maxillaire et du prémaxillaire."
+      ],
+      "hint": "Considérez les conséquences d'une fente sur la croissance du plateau maxillaire et sur la dynamique des maxillaires.",
+      "correct_answer": "Une prognathie mandibulaire associée dans certains cas."
+    },
+    {
+      "question": "Quel est le rôle principal de l'utilisation d'une force postéro-antérieure via le masque de Delaire ?",
+      "options": [
+        "Élargir uniquement la suture palatine moyenne dans le sens transversal.",
+        "Obtenir un effet sutural tout en limitant les mouvements alvéolo-dentaires.",
+        "Provoquer une rétraction pure du bloc incisivo-canin mandibulaire.",
+        "Corriger une supraclusie en ingérant les molaires inférieures."
+      ],
+      "hint": "Pensez à la direction de la force exercée par cet appareil et à l'effet recherché sur la suture osseuse.",
+      "correct_answer": "Obtenir un effet sutural tout en limitant les mouvements alvéolo-dentaires."
+    },
+    {
+      "question": "Lors de l'étude de l'intercuspidie, de quelle valeur l'arcade maxillaire déborde-t-elle normalement l'arcade antagoniste (surplomb) au niveau de chaque dent ?",
+      "options": [
+        "-2 mm",
+        "5 mm",
+        "0 mm",
+        "2 mm"
+      ],
+      "hint": "Rappelez-vous la valeur millimétrique standard mentionnée pour le débordement de l'arcade supérieure.",
+      "correct_answer": "2 mm"
+    },
+    {
+      "question": "Quel élément biologique est présenté comme un préalable indispensable à tout déplacement dentaire ?",
+      "options": [
+        "L'intégrité du desmodonte et le remaniement osseux.",
+        "La fusion complète de toutes les sutures crâniennes.",
+        "La présence obligatoire de toutes les dents de sagesse.",
+        "L'absence totale de forces musculaires labio-linguales."
+      ],
+      "hint": "Pensez au tissu de soutien qui entoure la racine dentaire et permet la réaction osseuse sous pression/traction.",
+      "correct_answer": "L'intégrité du desmodonte et le remaniement osseux."
+    },
+    {
+      "question": "Quelles caractéristiques céphalométriques et anatomiques définissent une Classe II squelettique de profil ?",
+      "options": [
+        "Une prognathie maxillaire et/ou une rétrognathie mandibulaire.",
+        "Une valeur de décalage A'B' de -5 mm.",
+        "Une valeur de décalage A'B' égale à 5 mm.",
+        "Une promandibulie associée à une rétromaxillie."
+      ],
+      "hint": "Considérez le sens du décalage (maxillaire en avant ou mandibule en arrière) et le signe de la valeur A'B'.",
+      "correct_answer": "Une prognathie maxillaire et/ou une rétrognathie mandibulaire."
+    },
+    {
+      "question": "Comment est définie la dysharmonie dento-maxillaire (DDM) dans le plan horizontal ?",
+      "options": [
+        "Une absence de contact incisif dans le sens vertical.",
+        "Un articulé croisé unilatéral d'origine fonctionnelle.",
+        "Une non-concordance entre la largeur des dents et le périmètre des arcades.",
+        "Une asymétrie entre la hauteur de la branche montante gauche et droite."
+      ],
+      "hint": "Pensez au rapport entre la taille cumulée des dents et l'espace disponible sur l'os.",
+      "correct_answer": "Une non-concordance entre la largeur des dents et le périmètre des arcades."
+    },
+    {
+      "question": "Quel schéma facial est le plus fréquemment associé à la présence d'une béance incisive ?",
+      "options": [
+        "Le type brachyfacial.",
+        "Le schéma hypodivergent strict.",
+        "Le schéma dolichofacial.",
+        "La Classe I squelettique idéale."
+      ],
+      "hint": "Rapprochez l'infraclusion/béance d'un visage allongé présentant une typologie hyperdivergente.",
+      "correct_answer": "Le schéma dolichofacial."
+    },
+    {
+      "question": "Quels éléments permettent d'établir le diagnostic différentiel d'une Classe III squelettique ?",
+      "options": [
+        "L'évaluation exclusive de la forme des arcades en vue occlusale.",
+        "Une valeur de décalage A'B' égale à -5 mm.",
+        "L'analyse céphalométrique à partir d'un repère crânien pour déterminer si l'anomalie vient du maxillaire, de la mandibule ou des deux.",
+        "La présence d'un décalage A'B' positif de 5 mm."
+      ],
+      "hint": "Pensez au signe du décalage céphalométrique A'B' et à l'outil permettant de situer l'origine osseuse (haute ou basse).",
+      "correct_answer": "Une valeur de décalage A'B' égale à -5 mm."
+    },
+    {
+      "question": "Quelle anomalie linguale spécifique est mentionnée parmi les cas particuliers associant orthophonie et orthodontie dans le syndrome de Down ?",
+      "options": [
+        "L'ankyloglossie rétractile.",
+        "L'agénésie linguale partielle.",
+        "La macroglossie.",
+        "La microglossie congénitale."
+      ],
+      "hint": "Cherchez le terme médical désignant un volume lingual anormalement augmenté.",
+      "correct_answer": "La macroglossie."
+    },
+    {
+      "question": "Quel bénéfice clinique des traitements orthodontiques fonctionnels (« functional orthodontic appliances ») est souligné dans le support de cours ?",
+      "options": [
+        "Remplacer définitivement la rééducation orthophonique.",
+        "Provoquer la fusion immédiate de la suture palatine.",
+        "Réduire le risque de traumatismes dentaires.",
+        "Éviter tout recours au remaniement osseux parodontal."
+      ],
+      "hint": "Réfléchissez à l'effet protecteur de la réduction du surplomb incisif face aux chocs accidentels.",
+      "correct_answer": "Réduire le risque de traumatismes dentaires."
+    },
+    {
+      "question": "Dans le sens antéro-postérieur, quelles anomalies concernent le secteur alvéolaire plutôt que la base osseuse proprement dite ?",
+      "options": [
+        "La proalvéolie maxillaire ou mandibulaire.",
+        "La prognathie maxillaire.",
+        "La rétrognathie mandibulaire.",
+        "La rétroalvéolie maxillaire ou mandibulaire."
+      ],
+      "hint": "Distinguez la racine suffixe « -alvéolie » (structure dento-alvéolaire) de « -gnathie » (base osseuse).",
+      "correct_answer": "La proalvéolie maxillaire ou mandibulaire."
+    },
+    {
+      "question": "Dans le plan frontal, quelle étiquette diagnostique globale attribue-t-on à un déficit de largeur d'une arcade ?",
+      "options": [
+        "Une supraclusie incisive.",
+        "Une proalvéolie bimaxillaire.",
+        "Une dysharmonie dento-dentaire verticale.",
+        "Une insuffisance transversale."
+      ],
+      "hint": "Pensez au plan de l'espace qui étudie les dimensions gauche-droite et la largeur des mâchoires.",
+      "correct_answer": "Une insuffisance transversale."
+    },
+    {
+      "question": "Quels appareillages ou interventions orthopédiques sont préconisés dans la prise en charge des fentes palatines pour corriger les déficits structuraux ?",
+      "options": [
+        "Le masque de Delaire pour le sens postéro-antérieur.",
+        "Un traitement multiattache exclusif sans aucune intervention orthopédique.",
+        "Une mentonnière de rétraction mandibulaire isolée.",
+        "La disjonction palatine pour le sens transversal."
+      ],
+      "hint": "Recherchez les deux traitements orthopédiques combinant expansion transversale et traction antérieure du maxillaire.",
+      "correct_answer": "Le masque de Delaire pour le sens postéro-antérieur."
+    },
+    {
+      "question": "Si l'analyse céphalométrique de profil révèle un décalage A'B' = -5 mm, quelle qualification squelettique attribue-t-on au patient ?",
+      "options": [
+        "Classe I squelettique.",
+        "Endognathie maxillaire pure.",
+        "Classe III squelettique.",
+        "Classe II squelettique."
+      ],
+      "hint": "Observez le signe négatif de la valeur céphalométrique A'B'.",
+      "correct_answer": "Classe III squelettique."
+    },
+    {
+      "question": "Sur quelle structure anatomique repose l'ensemble (« tiroir ») alvéolo-dentaire ?",
+      "options": [
+        "Sur sa base osseuse.",
+        "Uniquement sur le ligament desmodontal.",
+        "Directement sur le cartilage nasal.",
+        "Sur la suture zygomatico-maxillaire."
+      ],
+      "hint": "Rappelez-vous la métaphore du « tiroir » glissant sur son support osseux.",
+      "correct_answer": "Sur sa base osseuse."
+    },
+    {
+      "question": "Quelles obligations déontologiques et professionnelles incombent au praticien lors de la prise en charge d'un traitement en orthopédie dento-faciale ?",
+      "options": [
+        "Proposer des soins de qualité basés sur les connaissances acquises actualisées.",
+        "Informer les patients aussi objectivement que possible.",
+        "Réaliser le traitement orthodontique sans établir de bilan céphalométrique préalable.",
+        "Garantir un remboursement intégral par l'Assurance Maladie à tout âge."
+      ],
+      "hint": "Sélectionnez les principes d'information du patient et de conformité aux connaissances scientifiques actuelles.",
+      "correct_answer": "Proposer des soins de qualité basés sur les connaissances acquises actualisées."
+    },
+    {
+      "question": "Quelle est la principale différence anatomique entre une « rétrognathie » et une « rétroalvéolie » ?",
+      "options": [
+        "La rétrognathie touche les enfants, alors que la rétroalvéolie ne touche que les adultes.",
+        "La rétrognathie concerne la base osseuse, tandis que la rétroalvéolie concerne le secteur alvéolo-dentaire.",
+        "La rétrognathie est une anomalie transversale, tandis que la rétroalvéolie est une anomalie verticale.",
+        "La rétrognathie correspond à l'avancement de la mandibule, et la rétroalvéolie à son élargissement."
+      ],
+      "hint": "Analysez la racine des termes : « -gnathie » pour l'os basal, « -alvéolie » pour le secteur dento-alvéolaire.",
+      "correct_answer": "La rétrognathie concerne la base osseuse, tandis que la rétroalvéolie concerne le secteur alvéolo-dentaire."
+    },
+    {
+      "question": "Quelle condition réglementaire régit la prise en charge des traitements d'orthopédie dento-faciale par l'Assurance Maladie ?",
+      "options": [
+        "La prise en charge est automatique et sans limite d'âge pour tous les patients.",
+        "Seuls les traitements réalisés exclusivement par rééducation orthophonique sont remboursés.",
+        "La prise en charge est soumise à des conditions spécifiques liées notamment à l'âge et à la nature des malpositions.",
+        "Le remboursement dépend uniquement de la couleur de l'appareillage utilisé."
+      ],
+      "hint": "Pensez aux facteurs limitants habituels des soins orthodontiques (notamment le seuil d'âge du patient).",
+      "correct_answer": "La prise en charge est soumise à des conditions spécifiques liées notamment à l'âge et à la nature des malpositions."
+    },
+    {
+      "question": "Quels plans d'analyse dans l'espace sont systématiquement étudiés pour établir un diagnostic complet en orthopédie dento-faciale ?",
+      "options": [
+        "Le plan oblique temporal.",
+        "Le plan sagittal (sens antéro-postérieur).",
+        "Le plan horizontal.",
+        "Le plan frontal."
+      ],
+      "hint": "Identifiez les trois plans tridimensionnels fondamentaux de l'espace tridimensionnel clinique.",
+      "correct_answer": "Le plan sagittal (sens antéro-postérieur)."
+    },
+    {
+      "question": "Quel terme qualifie spécifiquement le mouvement thérapeutique visant les arcades alvéolo-dentaires ?",
+      "options": [
+        "Mouvements chirurgicaux résectifs.",
+        "Mouvements orthodontiques.",
+        "Mouvements orthopédiques.",
+        "Mouvements fonctionnels vertébraux."
+      ],
+      "hint": "Distinguez l'action sur les dents (orthodontie) de l'action sur les os (orthopédie).",
+      "correct_answer": "Mouvements orthodontiques."
+    },
+    {
+      "question": "Quelles composantes osseuses ou anatomiques peuvent être à l'origine d'un tableau de Classe III squelettique ?",
+      "options": [
+        "Une rétromaxillie (déficit d'avance du maxillaire).",
+        "Une promandibulie (excès d'avance de la mandibule).",
+        "Une prognathie maxillaire isolée avec un décalage A'B' positif élevé.",
+        "Une combinaison d'une rétromaxillie et d'une promandibulie."
+      ],
+      "hint": "Réfléchissez aux anomalies du maxillaire (en arrière) et de la mandibule (en avant) qui créent l'inversion sagittale.",
+      "correct_answer": "Une rétromaxillie (déficit d'avance du maxillaire)."
+    }
+  ]
+}

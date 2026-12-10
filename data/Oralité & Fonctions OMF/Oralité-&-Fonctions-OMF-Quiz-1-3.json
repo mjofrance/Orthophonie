@@ -1,0 +1,303 @@
+{
+  "title": "Oralité & Fonctions OMF Quiz 1/3",
+  "type": "quiz",
+  "questions": [
+    {
+      "question": "Quelles sont les deux principales hormones libérées dans la circulation sanguine lors de la succion de l'aréole qui déclenchent respectivement la synthèse et l'éjection du lait maternel ?",
+      "options": [
+        "Le cortisol et l'adrénaline",
+        "La FSH et la LH",
+        "La prolactine et l'ocytocine",
+        "L'œstrogène et la progestérone"
+      ],
+      "hint": "Pensez aux hormones hypophysaires antérieures et postérieures impliquées dans la lactation.",
+      "correct_answer": "La prolactine et l'ocytocine"
+    },
+    {
+      "question": "De la naissance au premier mois de vie, quel est le nombre recommandé de tétées efficaces par jour pour assurer une bonne conduite de l'allaitement ?",
+      "options": [
+        "4 à 6 tétées efficaces par jour",
+        "15 à 20 tétées efficaces par jour",
+        "3 à 5 tétées efficaces par jour",
+        "8 à 12 tétées efficaces par jour"
+      ],
+      "hint": "Considérez le rythme fréquent nécessaire à la phase de calibration au cours des premières semaines.",
+      "correct_answer": "8 à 12 tétées efficaces par jour"
+    },
+    {
+      "question": "Quels anomalies anatomiques ou signes fonctionnels chez le nouveau-né peuvent perturber le schéma de succion et conduire à des difficultés d'allaitement maternel ?",
+      "options": [
+        "Une rétrognathie",
+        "Des claquements de langue fréquents durant la tétée",
+        "Une béance tubaire permanente",
+        "Un frein de langue serré"
+      ],
+      "hint": "Identifiez les facteurs oro-myo-faciaux réduisant l'efficacité de la prise en bouche de l'aréole et la dynamique linguale.",
+      "correct_answer": "Une rétrognathie"
+    },
+    {
+      "question": "Lors de l'examen de la production vocale chez un patient présentant une suspicion d'insuffisance vélaire, quelle épreuve phonétique est préconisée pour démasquer la fuite nasale et les mécanismes compensatoires ?",
+      "options": [
+        "Faire répéter une liste de mots cibles contenant des consonnes orales",
+        "Demander l'ingestion guidée d'un liquide coloré",
+        "Évaluer la lecture de phrases composées exclusivement de voyelles nasales",
+        "Réaliser une spirométrie forcée en expiration"
+      ],
+      "hint": "Réfléchissez au type de phonèmes (oraux vs nasaux) qui exigent une fermeture vélo-pharyngée hermétique.",
+      "correct_answer": "Faire répéter une liste de mots cibles contenant des consonnes orales"
+    },
+    {
+      "question": "Lors de l'examen clinique de la cavité buccale à la recherche d'une cause anatomique d'insuffisance vélo-pharyngée, quel signe visuel recherche-t-on sur le palais lors de l'émission prolongée du son « Ahhhh » ?",
+      "options": [
+        "Une fermeture complète spontanée du cavum sans contraction vélaire",
+        "Une invagination bilatérale des piliers antérieurs",
+        "Une déviation axiale exclusive de la pointe de la langue",
+        "Un sillon blanc médian qui se creuse"
+      ],
+      "hint": "Recherchez le signe d'une fente sous-muqueuse au niveau de la ligne médiane du palais mol.",
+      "correct_answer": "Un sillon blanc médian qui se creuse"
+    },
+    {
+      "question": "Parmi les propositions suivantes, lesquelles constituent des causes anatomiques de disproportion vélo-pharyngée ?",
+      "options": [
+        "Une séquelle de chirurgie d'avancement maxillaire",
+        "Un voile du palais brièvement développé (voile court)",
+        "Un cavum particulièrement large",
+        "Une hypertrophie du muscle orbiculaire des lèvres"
+      ],
+      "hint": "Considérez les structures modifiant la distance entre le bord libre du voile et la paroi pharyngée postérieure.",
+      "correct_answer": "Une séquelle de chirurgie d'avancement maxillaire"
+    },
+    {
+      "question": "De quelle manière une hypertrophie amygdalienne importante peut-elle altérer la résonance vocale par malposition du voile du palais ?",
+      "options": [
+        "Elle provoque exclusivement des bruits d'autophonie respiratoire",
+        "Elle bloque la trompe d'Eustache en entraînant systématiquement une hyperacousie permanente",
+        "Elle abolit le réflexe de déglutition fœtal sans modifier le timbre vocal",
+        "Elle peut créer une rhinolalie fermée si le voile est projeté en haut, ou ouverte si elle l'avance"
+      ],
+      "hint": "Distinguez l'impact d'un voile empêché d'abaissement ou retenu en position avancée sur le flux d'air nasal.",
+      "correct_answer": "Elle peut créer une rhinolalie fermée si le voile est projeté en haut, ou ouverte si elle l'avance"
+    },
+    {
+      "question": "En cas d'insuffisance d'ouverture de la trompe d'Eustache (dysfonction tubaire), quelles pathologies de l'oreille moyenne risquent principalement de se développer ?",
+      "options": [
+        "Une presbyacousie précoce et des otites externes bactériennes",
+        "Une ostéosclérose primitive de la chaîne des osselets sans atteinte tympanique",
+        "Une otite séro-muqueuse et une rétraction tympanique par dépression",
+        "Une autophonie d'effort guérissant systématiquement à la manœuvre de Valsalva"
+      ],
+      "hint": "Pensez aux conséquences d'une mauvaise aération et de la baisse de pression dans la caisse du tympan.",
+      "correct_answer": "Une otite séro-muqueuse et une rétraction tympanique par dépression"
+    },
+    {
+      "question": "Quelles caractéristiques cliniques et évolutives sont associées à la trompe auditive béante ?",
+      "options": [
+        "Une autophonie perçue lors de la respiration, de la mastication ou de la déglutition",
+        "L'existence d'un traitement médical codifié avec un niveau de preuve très élevé",
+        "Une guérison spontanée observée dans plus d'un tiers des cas",
+        "Une sensation de plénitude d'oreille et la perception d'acouphènes pulsatiles ou de cliquetis"
+      ],
+      "hint": "Sélectionnez les signes fonctionnels liés à un conduit tubaire anormalement perméable en permanence.",
+      "correct_answer": "Une autophonie perçue lors de la respiration, de la mastication ou de la déglutition"
+    },
+    {
+      "question": "Lors d'une déglutition atypique, quel schéma de contraction musculaire compensatoire observe-t-on le plus souvent lors de l'avalement ?",
+      "options": [
+        "Une contraction bilatérale et sélective des seuls sterno-cléido-mastoïdiens",
+        "Un serrage des lèvres et une contraction du muscle mentonnier, sans contraction des masséters",
+        "Une hypotonie complète des lèvres avec élévation exclusive du voile du palais",
+        "Une contraction puissante des masséters associée à l'occlusion des arcades dentaires"
+      ],
+      "hint": "Observez quels muscles de la face se contractent pour compenser l'absence de calage oclusal par les masséters.",
+      "correct_answer": "Un serrage des lèvres et une contraction du muscle mentonnier, sans contraction des masséters"
+    },
+    {
+      "question": "Quelles sont les conséquences articulatoires ou dento-squelettiques fréquemment causées par une déglutition atypique persistance avec poussée linguale ?",
+      "options": [
+        "Le déchaussement des dents par contraintes répétés de l'apex lingual",
+        "Des troubles de l'articulation portant notamment sur les phonèmes /t, d, n, s, z/",
+        "Des malpositions dentaires, comme un décalage au niveau des molaires",
+        "Une hypertrophie isolee du cartilage cricoïde sans impact dentaire"
+      ],
+      "hint": "Pensez aux répercussions d'une poussée linguale antérieure/latérale sur l'alignement dentaire et la précision des phonèmes apicaux.",
+      "correct_answer": "Le déchaussement des dents par contraintes répétés de l'apex lingual"
+    },
+    {
+      "question": "À quel stade du développement intra-utérin le réflexe de déglutition du liquide amniotique apparaît-il chez le fœtus ?",
+      "options": [
+        "Au quatrième mois de vie intra-utérine",
+        "Uniquement lors du neuvième mois de vie intra-utérine",
+        "Au cours du premier mois de vie intra-utérine",
+        "Au septième mois de vie intra-utérine"
+      ],
+      "hint": "Situez l'émergence de ce réflexe dans le deuxième trimestre de la gestation.",
+      "correct_answer": "Au quatrième mois de vie intra-utérine"
+    },
+    {
+      "question": "Selon le consensus international de Goday et al. (2019) basé sur la CIFHS de l'OMS, comment est défini le Trouble de l'Alimentation Pédiatrique (PFD/TAP) ?",
+      "options": [
+        "Une sélectivité alimentaire transitoire d'origine purement psychologique sans retentissement pondéral",
+        "Un retard de parole isolé secondaire à une anomalie anatomique des lèvres",
+        "Une impossibilité mécanique absolue d'avaler des solides persistant après l'âge de 6 ans",
+        "Un apport alimentaire en inadéquation avec l'âge associé à un dysfonctionnement médical, nutritionnel, alimentaire et/ou psychosocial"
+      ],
+      "hint": "Rappelez-vous la formule globale associant inadéquation des apports et dysfonctionnements multi-domaines.",
+      "correct_answer": "Un apport alimentaire en inadéquation avec l'âge associé à un dysfonctionnement médical, nutritionnel, alimentaire et/ou psychosocial"
+    },
+    {
+      "question": "D'après la classification des origines embryologiques des structures corporelles liées à l'oralité, quels systèmes ou organes sont issus du mésoderme ?",
+      "options": [
+        "Les viscères et le système lymphatique",
+        "Les muscles",
+        "Le système artériel et le cœur",
+        "Le squelette"
+      ],
+      "hint": "Distinguez les structures de soutien et de circulation (mésoderme) des organes profonds et lymphatiques (endoderme).",
+      "correct_answer": "Les muscles"
+    },
+    {
+      "question": "Vers quelle semaine d'aménorrhée (SA) observe-t-on in utero l'apparition des premiers mouvements antéro-postérieurs de la langue ?",
+      "options": [
+        "Environ 4 SA",
+        "Environ 24 SA",
+        "Environ 38 SA",
+        "Environ 10 SA"
+      ],
+      "hint": "Ciblez la fin du premier trimestre de grossesse pour la première motricité linguale fœtale.",
+      "correct_answer": "Environ 10 SA"
+    },
+    {
+      "question": "À quel stade de gestation le processus de succion-déglutition devient-il mature et identique à celui rencontré chez le nouveau-né à terme ?",
+      "options": [
+        "42 SA",
+        "34 SA",
+        "14 SA",
+        "22 SA"
+      ],
+      "hint": "Pensez au seuil de prématurité à partir duquel la coordination orale permet d'éviter l'alimentation entérale.",
+      "correct_answer": "34 SA"
+    },
+    {
+      "question": "Lors du début de la diversification alimentaire chez le nourrisson (vers 4-6 mois), quelles recommandations guidant les premières introductions d'aliments sont préconisées ?",
+      "options": [
+        "Mélanger systématiquement plusieurs fruits et légumes dès le premier jour de diversification",
+        "Débuter la diversification entre 4 et 6 mois de vie",
+        "Introduire un seul légume ou un seul fruit à la fois sur plusieurs jours consécutifs",
+        "Proposer soit la voie classique (cuillère/purée), soit la diversification menée par l'enfant (DME/main)"
+      ],
+      "hint": "Sélectionnez les règles d'introduction progressive des saveurs et les modes de présentation admis entre 4 et 6 mois.",
+      "correct_answer": "Débuter la diversification entre 4 et 6 mois de vie"
+    },
+    {
+      "question": "Quelle est l'action principale du muscle corrugateur du sourcil, innervé par le nerf facial (VII) ?",
+      "options": [
+        "Il élève la lèvre supérieure et le pied narinaire",
+        "Il fronce les sourcils et est qualifié de muscle de la douleur et de la sévérité",
+        "Il permet la fermeture hermétique des paupières lors du clignement",
+        "Il abaisse la commissure labiale en étirant la joue vers le bas"
+      ],
+      "hint": "Associez ce muscle à l'expression mimique de la lèvre supérieure ou du regard frontal médian.",
+      "correct_answer": "Il fronce les sourcils et est qualifié de muscle de la douleur et de la sévérité"
+    },
+    {
+      "question": "Quelle est la fonction précise du muscle releveur commun de la lèvre supérieure et de l'aile du nez (muscle para-latéro-nasal) ?",
+      "options": [
+        "Provoquer l'éversion de la paupière inférieure",
+        "Abaiser le coin de la bouche et froncé le menton",
+        "Assurer la traction postérieure du modiolus lors du sourire",
+        "Élever la lèvre supérieure et le pied narinaire"
+      ],
+      "hint": "Observez le nom même du muscle pour identifier les deux structures mobiles qu'il attire vers le haut.",
+      "correct_answer": "Élever la lèvre supérieure et le pied narinaire"
+    },
+    {
+      "question": "Parmi les muscles peauciers de la face innervés par le nerf facial, lesquels participent à l'abaissement de la lèvre inférieure et de la commissure labiale ?",
+      "options": [
+        "Le muscle carré du menton",
+        "Le muscle abaisseur de l'angle de la bouche",
+        "Le muscle de la houppe du menton (mentonnier)",
+        "Le muscle corrugateur"
+      ],
+      "hint": "Repérez les muscles situés sous la fente buccale dans la région mentonnière et marginale mandibulaire.",
+      "correct_answer": "Le muscle carré du menton"
+    },
+    {
+      "question": "Quelle est l'échelle clinique la plus largement utilisée dans la pratique médicale pour évaluer et coter la sévérité d'une paralysie faciale périphérique (PFP) ?",
+      "options": [
+        "Le score d'Apgar",
+        "L'échelle de coma de Glasgow",
+        "La classification de House et Brackmann",
+        "La classification de Mallampati"
+      ],
+      "hint": "Pensez au score gradué de I à VI utilisé universellement en ORL et neurologie pour le nerf VII.",
+      "correct_answer": "La classification de House et Brackmann"
+    },
+    {
+      "question": "Lors des premières semaines de vie (0 à 1 mois), quelle séquence temporelle caractérise le déroulement d'une tétée efficace ?",
+      "options": [
+        "Une seuleSalve de 3 succions suivie d'un sommeil immédiat du bébé sans relâchement de l'aréole",
+        "Des déglutitions continues et uninterrupted sans aucune pause pendant au moins 45 minutes",
+        "Une succion unique séparée de 2 minutes de pause avant chaque déglutition isolée",
+        "Une courte période de succions rapides suivie de salves de succion-déglutition entrecoupées de pauses, puis des déglutitions toutes les 3 à 4 succions avant le lâchement du sein"
+      ],
+      "hint": "Observez la transition entre la phase d'amorçage rapide et les salves régulières de déglutition.",
+      "correct_answer": "Une courte période de succions rapides suivie de salves de succion-déglutition entrecoupées de pauses, puis des déglutitions toutes les 3 à 4 succions avant le lâchement du sein"
+    },
+    {
+      "question": "Lorsqu'un nourrisson stimule l'aréole par la succion, quels processus physiologiques directs sont déclenchés par l'arrivée des hormones hypophysaires par voie sanguine ?",
+      "options": [
+        "La fermeture complète des trompes d'Eustache fœtales",
+        "La synthèse du lait",
+        "La synchondrose immédiate des sutures crâniennes",
+        "L'éjection du lait"
+      ],
+      "hint": "Distinguez les deux réponses mammaires majeures provoquées par la prolactine et l'ocytocine.",
+      "correct_answer": "La synthèse du lait"
+    },
+    {
+      "question": "Quelle est la caractéristique majeure de la rétraction tympanique globale (atélectasie tympanique) consécutive à une dysfonction tubaire chronique sévère ?",
+      "options": [
+        "Elle est non décollable à la manœuvre de Valsalva et peut entraîner une destruction progressive des osselets",
+        "Elle touche uniquement la pars flaccida sans jamais altérer la pars tensa",
+        "Elle s'efface spontanément et instantanément lors du mouchage",
+        "Elle s'accompagne exclusivement d'une surdité de perception profonde"
+      ],
+      "hint": "Réfléchissez à l'irréversibilité de l'adhérence tympanique et à ses conséquences sur la chaîne ossiculaire.",
+      "correct_answer": "Elle est non décollable à la manœuvre de Valsalva et peut entraîner une destruction progressive des osselets"
+    },
+    {
+      "question": "Lors du bilan d'un Trouble de l'Alimentation Pédiatrique (TAP), quels axes d'évaluation doivent être systématiquement investigués par l'équipe pluridisciplinaire ?",
+      "options": [
+        "Les compétences alimentaires (motricité oro-faciale, gestion des textures)",
+        "Le domaine médical (surveillance de l'hydratation, croissance, pathologies associées)",
+        "Le domaine nutritionnel (diversité des aliments, enrichissements)",
+        "Le domaine psychosocial et psychologique (comportement pendant les repas, évitement, interactions)"
+      ],
+      "hint": "Rappelez-vous des quatre piliers fondamentaux identifiés dans la définition internationale du PFD.",
+      "correct_answer": "Les compétences alimentaires (motricité oro-faciale, gestion des textures)"
+    },
+    {
+      "question": "Chez le nourrisson allaité au sein, comment la langue se positionne-t-elle physiologiquement pour permettre la déglutition du lait ?",
+      "options": [
+        "Horizontalement entre les bourrelets gingivaux supérieur et inférieur",
+        "Interposée latéralement entre les bourrelets molaires uniquement",
+        "Retirée profondément dans l'hypopharynx pour former un obstacle mécanique",
+        "Plaquée verticalement contre le voile du palais sans toucher les bourrelets"
+      ],
+      "hint": "Considérez l'étalement lingual nécessaire à la stabilisation de la mâchoire inférieure par rapport au crâne.",
+      "correct_answer": "Horizontalement entre les bourrelets gingivaux supérieur et inférieur"
+    },
+    {
+      "question": "Au cours de la vie embryonnaire, durant quelle période les bourgeons faciaux se développent-ils et s'assemblent-ils principalement ?",
+      "options": [
+        "Le 8ème mois de gestation",
+        "Le 1er et le 2nd mois de gestation",
+        "Les 24 premières heures suivant la fécondation",
+        "Le 5ème et le 6ème mois de gestation"
+      ],
+      "hint": "Recherchez la période précoce de l'embryogenèse faciale (premières semaines après la conception).",
+      "correct_answer": "Le 1er et le 2nd mois de gestation"
+    }
+  ]
+}

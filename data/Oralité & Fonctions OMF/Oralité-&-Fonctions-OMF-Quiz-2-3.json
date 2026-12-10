@@ -1,0 +1,292 @@
+{
+  "title": "Oralité & Fonctions OMF Quiz 2/3",
+  "type": "quiz",
+  "questions": [
+    {
+      "question": "Pourquoi est-il déconseillé d'introduire des farines ou des féculents contenant de l'amidon dans l'alimentation du nourrisson avant l'âge de 5 à 6 mois ?",
+      "options": [
+        "L'amidon détruit la flore intestinale naissante et empêche la réabsorption de l'eau.",
+        "L'estomac du nourrisson sécrète trop de présure, ce qui neutralise la digestion de l'amidon.",
+        "Le système digestif du nourrisson manque d'amylase salivaire et pancréatique pour découper l'amidon.",
+        "L'amidon bloque l'action de la lipase, empêchant la digestion des lipides du lait."
+      ],
+      "hint": "Considérez les enzymes spécifiques nécessaires au découpage chimique des glucides complexes.",
+      "correct_answer": "Le système digestif du nourrisson manque d'amylase salivaire et pancréatique pour découper l'amidon."
+    },
+    {
+      "question": "Quelle particularité anatomique et fonctionnelle de l'estomac du nourrisson explique la survenue fréquente de régurgitations benignes ?",
+      "options": [
+        "Un œsophage trop long qui retient le lait avant sa pénétration dans l'estomac.",
+        "Une production excessive d'acide chlorhydrique qui irrite la muqueuse œsophagienne.",
+        "Des mouvements péristaltiques trop rapides qui expulsent le bol alimentaire vers le haut.",
+        "Un cardia mal fermé associé à un très petit volume stomacal."
+      ],
+      "hint": "Réfléchissez à l'immaturité de la jonction entre l'œsophage et l'estomac.",
+      "correct_answer": "Un cardia mal fermé associé à un très petit volume stomacal."
+    },
+    {
+      "question": "Quels facteurs physiologiques ou environnementaux augmentent fortement la déperdition hydrique chez le jeune enfant et nécessitent une vigilance accrue ?",
+      "options": [
+        "Un épisode de fièvre élevé.",
+        "La présence de diarrhées ou de vomissements.",
+        "Une température extérieure élevée.",
+        "Des affections ou difficultés respiratoires."
+      ],
+      "hint": "Pensez aux différentes voies par lesquelles l'organisme élimine ou perd de l'eau en situation de stress ou de maladie.",
+      "correct_answer": "Un épisode de fièvre élevé."
+    },
+    {
+      "question": "Quelle proportion des besoins énergétiques totaux du nourrisson est consommée spécifiquement par son cerveau ?",
+      "options": [
+        "10 %",
+        "25 %",
+        "60 %",
+        "44 %"
+      ],
+      "hint": "Ne confondez pas le pourcentage du poids corporel représenté par l'organe et sa consommation métabolique.",
+      "correct_answer": "44 %"
+    },
+    {
+      "question": "Pourquoi les lipides doivent-ils constituer 50 % à 55 % de l'apport énergétique total chez le nourrisson de 0 à 5 mois ?",
+      "options": [
+        "Ils sont essentiels à la maturation du système nerveux central et à la myélinisation.",
+        "Ils permettent de remplacer l'eau manquante dans le corps du nourrisson.",
+        "Le système digestif ne sait digérer aucun autre macronutriment avant l'âge de 6 mois.",
+        "Ils évitent la surcharge du travail rénal lié à l'élimination du sodium."
+      ],
+      "hint": "Pensez au développement de l'organe le plus gourmand en énergie durant les premiers mois de vie.",
+      "correct_answer": "Ils sont essentiels à la maturation du système nerveux central et à la myélinisation."
+    },
+    {
+      "question": "Parmi les acides gras suivants, lesquels appartiennent à la famille des Oméga-3 essentiels devant être apportés préférentiellement au nourrisson ?",
+      "options": [
+        "Acide alpha-linolénique (ALA)",
+        "Acide eicosapentaénoïque (EPA)",
+        "Acide linoléique (LA)",
+        "Acide docosahexanoïque (DHA)"
+      ],
+      "hint": "Distinguez la série des acides gras polyinsaturés Oméga-3 de celle des Oméga-6.",
+      "correct_answer": "Acide alpha-linolénique (ALA)"
+    },
+    {
+      "question": "Quel est le risque principal lié à un dépassement prolongé de la limite haute des apports en protéines (au-delà de 15 % de l'AET) avant l'âge de 3 ans ?",
+      "options": [
+        "Une intolérance irréversible au lactose et aux sucres complexes.",
+        "Un risque accru de développer une obésité ultérieure et de surcharger les reins immatures.",
+        "Une cassure brutale de la courbe de taille par fermeture prématurée des cartilages.",
+        "Une fonte musculaire rapide causée par l'inhibition du métabolisme de base."
+      ],
+      "hint": "Réfléchissez aux conséquences à long terme sur la masse corporelle et le travail de filtration des déchets.",
+      "correct_answer": "Un risque accru de développer une obésité ultérieure et de surcharger les reins immatures."
+    },
+    {
+      "question": "Pendant la phase de diversification jusqu'à 1 an, quelle quantité quotidienne de viande ou de poisson couvre l'apport de sécurité conseillé de 10 g de protéines ?",
+      "options": [
+        "2 cuillères à soupe à chacun des deux repas principaux.",
+        "50 g de viande mixée répartis sur la journée.",
+        "2 cuillères à café (ou 1/4 d'œuf dur) une seule fois par jour.",
+        "Un œuf dur entier par jour."
+      ],
+      "hint": "Rappelez-vous que les besoins protéiques du nourrisson sont mesurés en petites cuillères pour éviter les excès.",
+      "correct_answer": "2 cuillères à café (ou 1/4 d'œuf dur) une seule fois par jour."
+    },
+    {
+      "question": "Lorsqu'on propose une alimentation végétarienne à un jeune enfant, quelle association d'aliments permet de garantir un apport équilibré en acides aminés indispensables ?",
+      "options": [
+        "Ajouter de l'huile de colza dans un jus de légumes verts.",
+        "Mélanger deux types de fruits crus au cours du même repas.",
+        "Proposer uniquement des tubercules cuits à l'eau.",
+        "Associer une céréale à une légumineuse ou à un produit laitier."
+      ],
+      "hint": "Pensez aux associations traditionnelles comme le riz avec des lentilles ou la semoule avec des pois chiches.",
+      "correct_answer": "Associer une céréale à une légumineuse ou à un produit laitier."
+    },
+    {
+      "question": "Quelle est la recommandation officielle concernant l'introduction des produits sucrés chez le nourrisson avant l'âge de 1 an ?",
+      "options": [
+        "Aucun produit sucré ne doit être donné avant l'âge de 1 an.",
+        "Le miel peut être utilisé dès 3 mois pour sucrer les tisanes de digestion.",
+        "Seuls les jus de fruits du commerce sans sucres ajoutés sont autorisés dès 4 mois.",
+        "Ils sont autorisés à condition d'être mélangés au lait du soir."
+      ],
+      "hint": "Gardez à l'esprit la prévention de l'appétence pour le goût sucré et l'hygiène bucco-dentaire.",
+      "correct_answer": "Aucun produit sucré ne doit être donné avant l'âge de 1 an."
+    },
+    {
+      "question": "Concernant le fer dans l'alimentation du nourrisson, quelles affirmations décrivent correctement son absorption et sa présence dans le lait ?",
+      "options": [
+        "Le lait maternel contient plus de 10 mg de fer pour 100 g.",
+        "Le fer du lait de vache a un taux d'absorption faible compris entre 5 % et 10 %.",
+        "Le fer du lait maternel bénéficie d'un taux d'absorption d'environ 50 %.",
+        "Le fer héminique (issu de la viande et du poisson) est plus facilement absorbé que le fer non-héminique."
+      ],
+      "hint": "Évaluez la différence de biodisponibilité entre les formes héminiques et non-héminiques du fer.",
+      "correct_answer": "Le fer du lait maternel bénéficie d'un taux d'absorption d'environ 50 %."
+    },
+    {
+      "question": "Quel est le rôle biologique principal justifiant une attention particulière à l'apport en fluor chez le jeune enfant ?",
+      "options": [
+        "Il est l'élément central nécessaire à la synthèse de l'hémoglobine.",
+        "Il favorise l'absorption digestive des vitamines liposolubles comme la vitamine D.",
+        "Il participe à la structure du squelette et renforce l'émail des dents pour prévenir les caries.",
+        "Il régule la motricité intestinale et prévient les coliques du nourrisson."
+      ],
+      "hint": "Pensez à la protection de la surface dentaire et de l'ossification.",
+      "correct_answer": "Il participe à la structure du squelette et renforce l'émail des dents pour prévenir les caries."
+    },
+    {
+      "question": "Quelles vitamines de la catégorie des vitamines liposolubles (A, D, E, K) sont correctement associées à leur fonction majeure chez le nourrisson ?",
+      "options": [
+        "Vitamine D : indispensable à l'absorption intestinale du calcium et à sa fixation sur les os.",
+        "Vitamine E : principale vitamine luttant contre l'anémie en transportant l'oxygène.",
+        "Vitamine A : rôle dans la croissance osseuse, la vision et la santé de la peau.",
+        "Vitamine K : action antihémorragique prévenant la survenue d'hématomes."
+      ],
+      "hint": "Vérifiez le rôle physiologique de chaque vitamine hydrophobe citée.",
+      "correct_answer": "Vitamine D : indispensable à l'absorption intestinale du calcium et à sa fixation sur les os."
+    },
+    {
+      "question": "Pourquoi une supplémentation systématique en vitamine K est-elle prescrite chez les nourrissons exclusivement allaités au sein pendant les premières semaines ?",
+      "options": [
+        "La vitamine K détruit les protéines de lait de vache responsables des allergies précoces.",
+        "Elle remplace le manque de lipides dans le colostrum.",
+        "Elle est indispensable pour déclencher le réflexe de succion-déglutition à la naissance.",
+        "Le lait maternel est très pauvre en vitamine K et la flore intestinale du bébé n'est pas encore mature."
+      ],
+      "hint": "Réfléchissez à la source interne de production de cette vitamine et à son moment d'apparition.",
+      "correct_answer": "Le lait maternel est très pauvre en vitamine K et la flore intestinale du bébé n'est pas encore mature."
+    },
+    {
+      "question": "Sur le plan fonctionnel et neurologique, comment se distingue l'oralité primaire de l'oralité secondaire chez le jeune enfant ?",
+      "options": [
+        "L'oralité primaire nécessite obligatoirement des aliments solides pour se mettre en place.",
+        "L'oralité primaire concerne exclusivement la respiration nasale, l'oralité secondaire concerne l'absorption des lipides.",
+        "L'oralité primaire apparaît à 10 mois avec l'éruption des premières molaires, l'oralité secondaire disparaît à 3 ans.",
+        "L'oralité primaire repose sur des réflexes d'agrippement et de tétée, tandis que l'oralité secondaire est une phase volontaire intégrant la cuillère et la mastication."
+      ],
+      "hint": "Opposez le caractère réflexe automatique du nouveau-né au comportement alimentaire volontaire du plus grand.",
+      "correct_answer": "L'oralité primaire repose sur des réflexes d'agrippement et de tétée, tandis que l'oralité secondaire est une phase volontaire intégrant la cuillère et la mastication."
+    },
+    {
+      "question": "Entre 6 et 8 mois, quelle compétence neuromusculaire et comportementale apparaît généralement chez le nourrisson au moment des repas ?",
+      "options": [
+        "Il peut manger seul un croûton de pain et tenir son biberon.",
+        "Il sait boire seul au verre sans renverser son contenu.",
+        "Il ne possède plus aucun mouvement de mastication et ne peut qu'avaler des liquides.",
+        "Il maîtrise l'usage de la fourchette pour piquer les morceaux."
+      ],
+      "hint": "Considérez les objets ou aliments simples que l'enfant commence à agripper seul vers la moitié de sa première année.",
+      "correct_answer": "Il peut manger seul un croûton de pain et tenir son biberon."
+    },
+    {
+      "question": "Quelles sont typiquement les premières dents qui percent chez le nourrisson aux alentours de 6 à 8 mois ?",
+      "options": [
+        "Les 4 canines.",
+        "Les 2 incisives centrales inférieures.",
+        "Les 4 premières prémolaires supérieures.",
+        "Les incisives latérales supérieures uniquement."
+      ],
+      "hint": "Pensez aux dents situées au centre du bas de la mâchoire.",
+      "correct_answer": "Les 2 incisives centrales inférieures."
+    },
+    {
+      "question": "Pourquoi la période située autour de 10 mois est-elle considérée comme une étape clé pour l'introduction des morceaux tendres dans l'alimentation ?",
+      "options": [
+        "Car le lait maternel ou infantile n'apporte plus aucune calorie après 10 mois.",
+        "Parce que l'enfant possède obligatoirement ses 20 dents de lait à cet âge précis.",
+        "Si l'introduction des morceaux est retardée au-delà de 12 mois, l'acceptation ultérieure des nouvelles textures devient beaucoup plus difficile.",
+        "Parce que la déglutition par la voie nasale se ferme définitivement à cet âge."
+      ],
+      "hint": "Réfléchissez au risque de refus alimentaire ou de néophobie des textures solides chez l'enfant plus âgé.",
+      "correct_answer": "Si l'introduction des morceaux est retardée au-delà de 12 mois, l'acceptation ultérieure des nouvelles textures devient beaucoup plus difficile."
+    },
+    {
+      "question": "Quelle est la fenêtre d'âge recommandée par les instances de santé pour débuter la diversification alimentaire chez le nourrisson ?",
+      "options": [
+        "Strictement à partir de 9 mois.",
+        "Dès l'âge de 2 mois révolus.",
+        "Entre 4 et 6 mois révolus.",
+        "À partir de 12 mois seulement."
+      ],
+      "hint": "Cette période se situe au milieu de la première année, lorsque l'enfant développe ses capacités motrices buccales.",
+      "correct_answer": "Entre 4 et 6 mois révolus."
+    },
+    {
+      "question": "En suivant l'évolution conseillée des textures alimentaires durant la diversification, quelles textures sont adaptées aux étapes de 4-6 mois et de 8-10 mois ?",
+      "options": [
+        "Purée très lisse et homogène entre 4 et 6 mois.",
+        "Purée épaisse granuleuse à partir de 6-8 mois.",
+        "Petits morceaux très tendres qui s'écrasent entre la langue et le palais à partir de 8 mois.",
+        "Nourriture crue entière et dure dès 4 mois."
+      ],
+      "hint": "Pensez à la progression continue de la fluidité vers la solidité selon les capacités de mastication.",
+      "correct_answer": "Purée très lisse et homogène entre 4 et 6 mois."
+    },
+    {
+      "question": "Parmi les légumes suivants, lesquels sont déconseillés au tout début de la diversification en raison de leur forte teneur en fibres irritantes ou difficiles à digérer ?",
+      "options": [
+        "Les haricots verts effilés et la courge butternut.",
+        "Le vert de poireau, les cœurs d'artichaut et les salsifis.",
+        "La carotte, la courgette épépinée et la pointe d'asperge.",
+        "La pomme de terre et le potiron."
+      ],
+      "hint": "Identifiez les légumes réputés pour contenir des fibres particulièrement filandreuses.",
+      "correct_answer": "Le vert de poireau, les cœurs d'artichaut et les salsifis."
+    },
+    {
+      "question": "Quelle est la différence fondamentale entre une allergie alimentaire et une intolérance alimentaire ?",
+      "options": [
+        "Il n'y a aucune différence, ces deux termes désignent exactement le même mécanisme biologique.",
+        "L'allergie est toujours causée par les sucres, alors que l'intolérance est causée par les protéines.",
+        "L'allergie est une hyper-réaction du système immunitaire indépendante de la dose, tandis que l'intolérance implique un dysfonctionnement digestif dépendant de la dose.",
+        "L'intolérance provoque un choc anaphylactique immédiat, alors que l'allergie cause uniquement des gaz."
+      ],
+      "hint": "Examinez l'implication du système immunitaire et la relation entre la quantité consommée et la sévérité du symptôme.",
+      "correct_answer": "L'allergie est une hyper-réaction du système immunitaire indépendante de la dose, tandis que l'intolérance implique un dysfonctionnement digestif dépendant de la dose."
+    },
+    {
+      "question": "Quelles manifestations cliniques peuvent témoigner d'une réaction allergique alimentaire chez le jeune enfant ?",
+      "options": [
+        "Manifestations cutanées : poussées d'eczéma atopique ou urticaire.",
+        "Accélération brutale de l'éruption de toutes les dents de lait.",
+        "Troubles digestifs : vomissements, reflux gastro-œsophagien (RGO), ou douleurs abdominales accompagnées de coliques.",
+        "Manifestations ORL et pulmonaires : rhinite récurrente ou asthme."
+      ],
+      "hint": "Sélectionnez les signes touchant les voies cutanées, digestives et respiratoires.",
+      "correct_answer": "Manifestations cutanées : poussées d'eczéma atopique ou urticaire."
+    },
+    {
+      "question": "En cas de diagnostic confirmé d'Allergie aux Protéines de Lait de Vache (APLV) chez le nourrisson non allaité, quelle préparation infantile doit être prescrite ?",
+      "options": [
+        "Un hydrolysat poussé (extensif) de protéines ou une formule à base d'acides aminés.",
+        "Un lait 3ème âge classique sans aucune modification de protéines.",
+        "Un lait de vache classique enrichi en fer et en vitamine D.",
+        "Un lait acidifié avec ferments lactiques et fort taux de lactose."
+      ],
+      "hint": "Considérez le traitement technologique qui découpe les protéines entières en minuscules fragments non réactifs.",
+      "correct_answer": "Un hydrolysat poussé (extensif) de protéines ou une formule à base d'acides aminés."
+    },
+    {
+      "question": "Quel ingrédient est fréquemment ajouté aux formules infantiles dites 'AR' (Anti-Régurgitation) pour augmenter leur viscosité dans l'estomac ?",
+      "options": [
+        "Du sucre blanc raffiné pour alourdir le lait.",
+        "Des protéines de lactosérum non hydrolysées à haute dose.",
+        "De l'amidon de maïs, de riz ou de la farine de caroube.",
+        "Des huiles riches en acides gras saturés pour figer la préparation."
+      ],
+      "hint": "Recherchez les agents gélifiants d'origine végétale couramment employés en diététique infantile.",
+      "correct_answer": "De l'amidon de maïs, de riz ou de la farine de caroube."
+    },
+    {
+      "question": "Selon les repères moyens de croissance d'un nourrisson né à terme (3 à 3,5 kg), à quel âge son poids de naissance est-il typiquement multiplié par 3 ?",
+      "options": [
+        "À l'âge de 6 mois (environ 7 kg).",
+        "À l'âge de 3 ans (environ 12 kg).",
+        "Dès l'âge de 3 mois.",
+        "À l'âge de 1 an (environ 9 kg)."
+      ],
+      "hint": "Pensez aux jalons anthropométriques clés célébrés lors du tout premier anniversaire de l'enfant.",
+      "correct_answer": "À l'âge de 1 an (environ 9 kg)."
+    }
+  ]
+}
