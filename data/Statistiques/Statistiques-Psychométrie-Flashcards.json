@@ -1,0 +1,186 @@
+{
+  "title": "Statistiques-Psychométrie Flashcards",
+  "type": "flashcards",
+  "cards": [
+    {
+      "front": "Qu'est-ce qu'un test psychométrique ?",
+      "back": "Un instrument standardisé, validé psychométriquement, qui permet d'évaluer une mesure et de la comparer à un échantillon de référence."
+    },
+    {
+      "front": "Quelles sont les trois propriétés fondamentales qui définissent un test psychométrique ?",
+      "back": "1. La standardisation 2. La validation psychométrique 3. L'étalonnage (échantillon de référence)"
+    },
+    {
+      "front": "En psychométrie, que signifie la 'standardisation' d'un test ?",
+      "back": "C'est le fait de définir précisément et à l'identique pour tous les sujets les conditions de passation, le matériel, les consignes, les limites de temps et les règles de cotation."
+    },
+    {
+      "front": "Pourquoi le non-respect de la standardisation compromet-il les résultats d'un test ?",
+      "back": "Cela introduit des erreurs dans les scores et rend impossible toute comparaison valide avec l'échantillon d'étalonnage."
+    },
+    {
+      "front": "Quels sont les 5 grands types de tests utilisés en évaluation psychologique ?",
+      "back": "1. Épreuves d'aptitude 2. Questionnaires 3. Entretiens semi-structurés 4. Grilles d'observation 5. Tests projectifs"
+    },
+    {
+      "front": "Selon la Théorie Classique des Tests, un test est considéré comme 'très valide' si son score dépend principalement de :",
+      "back": "La variance vraie d'intérêt (le construit psychologique spécifique que l'on souhaite mesurer)."
+    },
+    {
+      "front": "Quelles sont les trois composantes de la variance du score total selon la Théorie Classique des Tests ?",
+      "back": "1. La variance vraie d'intérêt 2. La variance vraie de non-intérêt 3. La variance d'erreur aléatoire"
+    },
+    {
+      "front": "Dans la Théorie Classique des Tests, à quoi correspond la 'variance vraie de non-intérêt' ?",
+      "back": "Aux variations systématiques du score causées par des facteurs externes au construit mesuré (par exemple, la motivation ou l'anxiété lors d'un test visuo-spatial)."
+    },
+    {
+      "front": "Qu'est-ce que la sensibilité d'un test psychométrique ?",
+      "back": "La capacité d'un test à distinguer précisément les individus les uns des autres selon leur niveau sur le construit mesuré."
+    },
+    {
+      "front": "Quel indicateur statistique est directement lié à la sensibilité d'un test ?",
+      "back": "L'écart-type : plus l'écart-type des scores dans l'échantillon est élevé, plus la sensibilité du test est importante."
+    },
+    {
+      "front": "Qu'indique une étendue des scores extrêmement restreinte dans le bas de l'échelle d'un test ?",
+      "back": "Un effet plancher : le test est trop difficile pour la population évaluée."
+    },
+    {
+      "front": "Qu'indique un effet plafond lors de l'évaluation de la sensibilité d'un test ?",
+      "back": "Une concentration des scores au maximum de l'échelle, signifiant que le test est trop facile pour l'échantillon."
+    },
+    {
+      "front": "Pourquoi la sensibilité et la validité d'un test dépendent-elles directement de l'échantillon évalué ?",
+      "back": "Si le niveau de difficulté du test est inadapté à l'échantillon (trop facile ou trop difficile), la sensibilité devient nulle et le test perd sa validité dans ce contexte."
+    },
+    {
+      "front": "Pourquoi est-il incorrect de dire qu'un test psychométrique est 'validé' de manière absolue ?",
+      "back": "Un test n'est valide que pour une population (échantillon) spécifique et pour un usage précis."
+    },
+    {
+      "front": "Comment la covariance entre les items influence-t-elle la fidélité par consistance interne ?",
+      "back": "Une covariance élevée (items fortement corrélés) indique une forte fidélité (scores stables et précis), tandis qu'une covariance nulle indique une faible fidélité."
+    },
+    {
+      "front": "Quelle condition préalable est indispensable pour que l'analyse de la consistance interne ait un sens ?",
+      "back": "Tous les items du test doivent mesurer la même dimension ou le même construit (homogénéité / unidimensionnalité)."
+    },
+    {
+      "front": "Qu'est-ce que la validité de contenu ?",
+      "back": "Le degré auquel les items du test recouvrent entièrement — et uniquement — les différents aspects du construit à mesurer."
+    },
+    {
+      "front": "Comment est généralement évaluée la validité faciale d'un test ?",
+      "back": "En demandant à un panel d'experts (chercheurs, cliniciens, patients ou proches) de juger si le contenu des items semble pertinent par rapport au trouble ou construit visé."
+    },
+    {
+      "front": "Pourquoi les patients et leurs proches sont-ils parfois inclus parmi les 'experts' pour la validité faciale ?",
+      "back": "Car ils ont l'expérience directe du vécu du trouble au quotidien, ce qui permet d'évaluer la pertinence concrète des items."
+    },
+    {
+      "front": "En quoi consiste la validité empirique d'un test ?",
+      "back": "À vérifier que le score du test présente des corrélations statistiques cohérentes avec d'autres indicateurs ou critères externes."
+    },
+    {
+      "front": "Quelle est la différence entre validité concourante et validité prédictive ?",
+      "back": "La validité concourante évalue la corrélation avec un critère mesuré au même moment, tandis que la validité prédictive évalue la corrélation avec un critère mesuré plus tard dans le temps."
+    },
+    {
+      "front": "Quelle est la différence entre validité convergente et validité divergente ?",
+      "back": "La validité convergente exige une corrélation forte avec des outils mesurant le même construit, alors que la validité divergente exige une corrélation faible avec des outils mesurant des construits différents."
+    },
+    {
+      "front": "Qu'est-ce que la validité liée à l'utilisateur ?",
+      "back": "La garantie que le clinicien ou praticien administre le test correctement et interprète les résultats sans commettre d'erreurs méthodologiques."
+    },
+    {
+      "front": "Qu'est-ce que la validité incrémentielle ?",
+      "back": "La capacité d'un nouveau test à apporter de l'information supplémentaire utile par rapport aux instruments déjà existants et utilisés."
+    },
+    {
+      "front": "Lors de la création d'un test, quelles sont les trois consignes majeures pour sélectionner les items définitifs ?",
+      "back": "1. Conserver des items de difficulté variée (un peu faciles, beaucoup moyens, un peu difficiles) 2. Maximer la fidélité globale 3. Conserver la variété des items pour préserver la validité"
+    },
+    {
+      "front": "En quoi consiste l'étape de contre-validation lors de la construction d'un test ?",
+      "back": "À administrer la version finale sélectionnée à un nouvel échantillon pour vérifier si ses propriétés psychométriques se maintiennent."
+    },
+    {
+      "front": "Pourquoi un mauvais échantillonnage est-il critique pour un test psychométrique ?",
+      "back": "Car un échantillon non représentatif ou inadapté invalide totalement l'étalonnage et la pertinence des normes de comparaison."
+    },
+    {
+      "front": "Comment définit-on l'intervalle de confiance à 95% ($IC_{95\\%}$) d'un score brut ?",
+      "back": "L'intervalle dans lequel on a 95% de chances de trouver le score vrai du participant."
+    },
+    {
+      "front": "Si un patient obtient un score brut de 69 avec un $IC_{95\\%} = [66 ; 72]$, quelle est la conclusion rigoureuse ?",
+      "back": "On peut affirmer avec 95% de certitude que le score vrai du patient est compris entre 66 et 72."
+    },
+    {
+      "front": "Selon les règles d'utilisation des tests, quelle est la condition déontologique principale avant de choisir un outil d'évaluation ?",
+      "back": "Sélectionner un test ayant fait l'objet d'une validation psychométrique et d'un étalonnage adapté à la population et à l'objectif visé."
+    },
+    {
+      "front": "Pourquoi les observations qualitatives réalisées durant la passation d'un test sont-elles essentielles ?",
+      "back": "Elles fournissent le contexte (stress, déconcentration, fatigue, stratégie) indispensable pour interpréter correctement la signification d'un score quantitatif."
+    },
+    {
+      "front": "Quelle part de la variance des scores d'intelligence peut dépendre du clinicien qui fait passer le test ?",
+      "back": "Environ 12.5% de la variance des scores peut s'expliquer par un biais lié à l'évaluateur."
+    },
+    {
+      "front": "Quelle est la différence entre une 'accommodation' et une 'adaptation' en cas de rupture de standardisation ?",
+      "back": "L'accommodation n'altère pas la nature de la mesure (étalonnage conservé mais noté au rapport), alors que l'adaptation modifie fortement la tâche (l'étalonnage ne peut plus être utilisé)."
+    },
+    {
+      "front": "Que doit faire le psychologue s'il réalise une 'accommodation' de la passation pour un patient ?",
+      "back": "Il doit explicitement la mentionner dans le compte-rendu écrit et pondérer prudemment ses conclusions."
+    },
+    {
+      "front": "Que doit faire le praticien s'il est contraint de réaliser une 'adaptation' majeure d'un test ?",
+      "back": "Il ne doit pas utiliser les tables d'étalonnage pour tirer des conclusions normatives ou diagnostiques."
+    },
+    {
+      "front": "Quels types de facteurs externes à l'aptitude ciblée influencent directement la performance lors d'un test d'intelligence ?",
+      "back": "L'attention, la mémoire de travail, le contrôle attentionnel, l'anxiété/stress, le bruit, la fatigue et l'attitude de l'évaluateur."
+    },
+    {
+      "front": "Pourquoi deux individus ayant obtenu un score global identique (ex. QI = 100) peuvent-ils présenter des profils cognitifs très différents ?",
+      "back": "Parce que le score global résulte d'une combinaison de multiples sous-composantes (forces et faiblesses) qui compensent différemment l'une l'autre selon la personne."
+    },
+    {
+      "front": "Quel risque clinique majeur entraîne une interprétation trop simpliste ou rigide des scores globaux de QI ?",
+      "back": "Cela mène à des erreurs de diagnostic ou des dérives (comme la confusion entre un déficit sensori-moteur et une déficience intellectuelle)."
+    },
+    {
+      "front": "Comment l'erreur de mesure influence-t-elle la précision des diagnostics basés sur un seul item de test ?",
+      "back": "Le score sur un seul item comporte une part importante de hasard/erreur aléatoire, ce qui rend l'interprétation d'un item isolée très peu fiable."
+    },
+    {
+      "front": "Quel est l'intérêt principal de l'analyse des écarts entre les subtests d'une batterie d'évaluation ?",
+      "back": "Dégager le profil spécifique des forces et faiblesses du patient pour formuler des hypothèses diagnostiques ciblées et des recommandations."
+    },
+    {
+      "front": "Comment éviter la création de faux positifs lors de l'analyse des profils de subtests ?",
+      "back": "En croisant les informations entre plusieurs épreuves et en tenant toujours compte de l'erreur de mesure aléatoire."
+    },
+    {
+      "front": "Quelle est l'exigence essentielle lors de la restitution orale des résultats au patient ?",
+      "back": "La restitution doit être interactive, bienveillante et adaptée au niveau de compréhension du patient, en évitant les jargons statistiques bruts sans explication."
+    },
+    {
+      "front": "Quels sont les éléments structurants essentiels qui doivent figurer dans un compte-rendu d'évaluation psychométrique ?",
+      "back": "1. Identification et motif de la demande 2. Éléments d'anamnèse 3. Tests administrés et observations qualitatives 4. Résultats et synthèse quantitative/qualitative 5. Recommandations"
+    },
+    {
+      "front": "Que risque d'entraîner l'utilisation d'une grille d'étalonnage obsolète ou inadaptée à la culture du patient ?",
+      "back": "Une invalidation complète du diagnostic en produisant de faux déficits ou de fausses normes."
+    },
+    {
+      "front": "Quelle démarche déontologique s'impose si les résultats d'un test s'avèrent non conclusifs ou contradictoires ?",
+      "back": "Relativiser les conclusions, formuler des hypothèses prudentes et proposer une réorientation ou des investigations complémentaires."
+    }
+  ]
+}

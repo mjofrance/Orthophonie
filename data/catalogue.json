@@ -574,6 +574,21 @@
           "type": "html"
         }
       ]
+    },
+    {
+      "name": "Statistiques",
+      "items": [
+        {
+          "title": "Statistiques-Psychométrie Flashcards",
+          "href": "./data/Statistiques/Statistiques-Psychométrie-Flashcards.json",
+          "type": "flashcards"
+        },
+        {
+          "title": "Statistiques-Psychométrie Quiz",
+          "href": "./data/Statistiques/Statistiques-Psychométrie-Quiz.json",
+          "type": "quiz"
+        }
+      ]
     }
   ]
 }

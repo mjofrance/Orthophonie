@@ -1,0 +1,512 @@
+{
+  "title": "Statistiques-Psychométrie Quiz",
+  "type": "quiz",
+  "questions": [
+    {
+      "question": "Un psychologue reçoit un enfant de 6 ans et demi présentant des conflits familiaux récurrents, un décrochage scolaire et un abandon de ses activités de loisirs. Quelle démarche doit impérativement précéder le choix et l'administration de tout test ?",
+      "options": [
+        "Vérifier la validité faciale des questionnaires auprès des parents de l'enfant.",
+        "Formuler la question clinique précise à laquelle l'évaluation doit répondre.",
+        "Établir un étalonnage préalable sur la classe d'âge de l'enfant.",
+        "Administrer une batterie standardisée complète afin d'explorer toutes les dimensions cognitives."
+      ],
+      "hint": "Réfléchissez au tout premier point de départ qui justifie et oriente une évaluation psychologique.",
+      "correct_answer": "Formuler la question clinique précise à laquelle l'évaluation doit répondre."
+    },
+    {
+      "question": "Pour évaluer un patient, un clinicien décide de s'appuyer exclusivement sur son sens clinique et ses observations qualitatives, sans recourir à des mesures objectives. Quel risque principal cette posture comporte-t-elle ?",
+      "options": [
+        "Introduire une variance d'erreur aléatoire due à la longueur excessive des épreuves.",
+        "Piloter l'évaluation sans indicateurs objectifs et fiables, à l'image d'un hélicoptère sans tableau de bord.",
+        "Fausser l'étalonnage du patient en utilisant des scores bruts non transformés.",
+        "Transformer l'entretien clinique en une passation trop robotisée et rigide."
+      ],
+      "hint": "Pensez à la métaphore du cockpit d'hélicoptère opposant l'absence d'instruments de bord à l'absence de visibilité extérieure.",
+      "correct_answer": "Piloter l'évaluation sans indicateurs objectifs et fiables, à l'image d'un hélicoptère sans tableau de bord."
+    },
+    {
+      "question": "Dans l'histoire de l'évaluation psychologique, quelle épreuve ancienne datant de la Chine des années 600 à 700 après J.-C. constitue le premier test répertorié ?",
+      "options": [
+        "Classer des figures géométriques selon leur degré de symétrie.",
+        "Dessiner simultanément un carré et un cercle.",
+        "Mesurer les protubérances crâniennes pour évaluer les aptitudes mathématiques.",
+        "Mémoriser une liste de mots abstraits en temps limité."
+      ],
+      "hint": "Il s'agissait d'une tâche graphique impliquant deux formes géométriques simples à réaliser en même temps.",
+      "correct_answer": "Dessiner simultanément un carré et un cercle."
+    },
+    {
+      "question": "Un chercheur crée un questionnaire dont il adapte librement les consignes orales et le temps limite pour chaque participant. Pourquoi cet outil ne peut-il pas être qualifié de test psychométrique ?",
+      "options": [
+        "Il manque nécessairement d'un intervalle de confiance à $95\\%$.",
+        "Il ne respecte pas la propriété fondamentale de standardisation.",
+        "Il ne permet pas de calculer une variance vraie de non-intérêt.",
+        "Il empêche toute analyse qualitative du comportement du sujet."
+      ],
+      "hint": "Revenez aux trois propriétés essentielles qui définissent un test : conditions de passation, validation et comparaison à une norme.",
+      "correct_answer": "Il ne respecte pas la propriété fondamentale de standardisation."
+    },
+    {
+      "question": "Un professionnel affirme qu'un test chiffré est toujours plus fiable qu'un avis clinique subjectif. Quelle situation démontre que cette affirmation est erronée ?",
+      "options": [
+        "La restitution des résultats au patient sans lui communiquer ses scores bruts.",
+        "L'administration d'un test dont l'étalonnage repose sur des scores $z$ plutôt que sur des rangs percentiles.",
+        "La passation d'un test comportant une majorité d'items de difficulté moyenne.",
+        "L'utilisation d'un test mal conçu, mal traduit, mal choisi ou mal utilisé par le praticien."
+      ],
+      "hint": "Pensez aux quatre grandes sources d'erreur qui peuvent invalider la valeur d'un test par rapport à un simple avis subjectif.",
+      "correct_answer": "L'utilisation d'un test mal conçu, mal traduit, mal choisi ou mal utilisé par le praticien."
+    },
+    {
+      "question": "La phrénologie prétendait évaluer la « bosse des maths » en mesurant précisément des reliefs du crâne. Quel principe fondamental de la psychométrie cet exemple historique permet-il d'illustrer ?",
+      "options": [
+        "La standardisation est impossible lorsqu'on évalue des caractéristiques physiques.",
+        "Tout test d'aptitude mathématique doit contenir une majorité d'items difficiles pour être sensible.",
+        "Les mesures anatomiques ont une fidélité inférieure aux questionnaires auto-rapportés.",
+        "Obtenir une mesure objective et chiffrée ne garantit pas qu'il s'agisse d'une bonne mesure du construit."
+      ],
+      "hint": "Distinguez le simple fait de quantifier quelque chose de la pertinence réelle de cette quantification.",
+      "correct_answer": "Obtenir une mesure objective et chiffrée ne garantit pas qu'il s'agisse d'une bonne mesure du construit."
+    },
+    {
+      "question": "En tant que science de la mesure des phénomènes psychologiques (ou métrologie), quels sont les trois objectifs conjoints visés par la psychométrie ?",
+      "options": [
+        "Éliminer toute observation qualitative, standardiser le vécu du patient et prédire son avenir scolaire.",
+        "Obtenir une mesure non biaisée, représentative de la personne et donnant lieu à des décisions utiles.",
+        "Maximiser la variance d'erreur aléatoire, réduire le nombre d'items et uniformiser les diagnostics.",
+        "Rendre les tests accessibles sans formation, supprimer l'étalonnage et éviter les entretiens oraux."
+      ],
+      "hint": "Pensez aux critères de qualité d'une mesure fiable : absence de distorsion, fidélité au sujet et pertinence de l'action.",
+      "correct_answer": "Obtenir une mesure non biaisée, représentative de la personne et donnant lieu à des décisions utiles."
+    },
+    {
+      "question": "Lorsqu'un clinicien doit choisir un test parmi plusieurs outils disponibles sur le marché, quel critère constitue la seule véritable garantie de la qualité de l'instrument ?",
+      "options": [
+        "La notoriété clinique de l'auteur ou de la maison d'édition qui commercialise le test.",
+        "La présence d'une batterie complète permettant d'éviter tout entretien d'anamnèse.",
+        "La rigueur de la démarche de validation psychométrique suivie lors de son développement.",
+        "Le fait que le test ait été traduit dans plusieurs langues par un traducteur unique."
+      ],
+      "hint": "La qualité d'un outil dépend directement de la façon dont ses étapes de construction ont été menées.",
+      "correct_answer": "La rigueur de la démarche de validation psychométrique suivie lors de son développement."
+    },
+    {
+      "question": "Dans la chronologie générale de développement d'un test, quelle étape suit immédiatement la vérification des propriétés psychométriques sur l'échantillon initial ?",
+      "options": [
+        "Étalonner le test auprès d'une population de référence.",
+        "Choisir les items à conserver pour la version finale.",
+        "Définir le construit et l'opérationnaliser.",
+        "Constituer un échantillon de participants."
+      ],
+      "hint": "Une fois que l'on sait quels items fonctionnent bien statistiquement, que fait-on avant de figer la procédure de passation ?",
+      "correct_answer": "Choisir les items à conserver pour la version finale."
+    },
+    {
+      "question": "Un étudiant souhaite créer un test pour mesurer un concept totalement flou ou inventé (tel que le « schbrzuk ») sans en préciser les contours théoriques. Pourquoi cette entreprise est-elle impossible ?",
+      "options": [
+        "La théorie classique des tests interdit de mesurer des construits abstraits.",
+        "Il faudrait d'abord procéder à une traduction inversée pour clarifier le terme.",
+        "Il est impossible de concevoir et d'opérationnaliser un test sans avoir d'abord défini précisément le concept à mesurer.",
+        "Un concept inventé ne peut jamais suivre une distribution normale lors de l'étalonnage."
+      ],
+      "hint": "Référez-vous à l'idée fondamentale de la toute première étape de création d'un test.",
+      "correct_answer": "Il est impossible de concevoir et d'opérationnaliser un test sans avoir d'abord défini précisément le concept à mesurer."
+    },
+    {
+      "question": "Lors de l'élaboration d'un test d'aptitude cognitive, un concepteur rédige une question de logique pour laquelle deux options de réponse différentes sont rationnellement défendables. Quel critère de création d'items est enfreint ?",
+      "options": [
+        "La réussite à l'item doit être indépendante de l'échantillon de référence.",
+        "L'item doit obligatoirement inclure des facteurs secondaires pour tester l'attention.",
+        "Un item de test d'aptitude doit impérativement présenter une seule bonne réponse.",
+        "L'item doit être validé par un processus de rétro-traduction avant d'être rédigé."
+      ],
+      "hint": "Pensez aux trois règles de base qui encadrent la rédaction des items dans un test d'aptitude.",
+      "correct_answer": "Un item de test d'aptitude doit impérativement présenter une seule bonne réponse."
+    },
+    {
+      "question": "Un item conçu pour évaluer le raisonnement mathématique contient des formulations syntaxiques très complexes et un vocabulaire littéraire rare, faisant échouer des élèves pourtant bons en calcul mais faibles en lecture. Quelle règle de création d'items n'est pas respectée ?",
+      "options": [
+        "L'item doit maximiser la variance vraie de non-intérêt.",
+        "La difficulté de l'item doit être calibrée pour des étudiants universitaires.",
+        "Réussir l'item doit dépendre aussi peu que possible d'autres facteurs que l'aptitude mesurée.",
+        "L'item doit comporter au moins deux pistes de résolution possibles."
+      ],
+      "hint": "Interrogez-vous sur l'influence des compétences parasites qui ne font pas partie du construit ciblé.",
+      "correct_answer": "Réussir l'item doit dépendre aussi peu que possible d'autres facteurs que l'aptitude mesurée."
+    },
+    {
+      "question": "Dans le cadre de la théorie classique des tests, la variance totale des scores observés se décompose en trois éléments. Lequel s'ajoute à la variance vraie d'intérêt et à la variance d'erreur aléatoire ?",
+      "options": [
+        "La variance d'étalonnage normatif.",
+        "La variance de validité faciale.",
+        "La variance vraie de non-intérêt.",
+        "La variance d'accommodation clinique."
+      ],
+      "hint": "Il s'agit de facteurs systématiques mesurés par le test mais qui ne correspondent pas à ce que l'on cherche à évaluer.",
+      "correct_answer": "La variance vraie de non-intérêt."
+    },
+    {
+      "question": "Un test de calcul mental très facile permet de bien discriminer des élèves de CE2, mais tous les étudiants de L2 psychologie obtiennent la note maximale. Quelle propriété psychométrique illustre cette différence ?",
+      "options": [
+        "La fidélité, qui augmente mécaniquement avec l'âge des participants.",
+        "La validité faciale, qui ne s'applique qu'aux populations scolaires.",
+        "L'étalonnage par scores $z$, qui est impossible chez les adultes.",
+        "La sensibilité, qui dépend directement de l'échantillon dans lequel le test est utilisé."
+      ],
+      "hint": "Quelle propriété évalue la capacité d'un outil à différencier les participants entre eux selon leur niveau ?",
+      "correct_answer": "La sensibilité, qui dépend directement de l'échantillon dans lequel le test est utilisé."
+    },
+    {
+      "question": "Pourquoi est-il scientifiquement inexact d'affirmer dans l'absolu qu'un test psychométrique « est validé » ?",
+      "options": [
+        "Un test est seulement plus ou moins valide, dans un échantillon particulier et pour une utilisation particulière.",
+        "Seuls les tests projectifs peuvent prétendre à une validation définitive.",
+        "La validation d'un test est annulée dès que l'on calcule un intervalle de confiance.",
+        "La fidélité suffit à garantir la qualité d'un test sans nécessiter de validation."
+      ],
+      "hint": "Pensez aux trois conditions (degré, population, usage) qui relativisent toujours la validité d'un outil.",
+      "correct_answer": "Un test est seulement plus ou moins valide, dans un échantillon particulier et pour une utilisation particulière."
+    },
+    {
+      "question": "Quelle conséquence directe entraîne l'administration d'un test dont le niveau de difficulté est totalement inadapté à l'échantillon évalué ?",
+      "options": [
+        "Il suffit d'appliquer une accommodation des consignes pour rendre le score interprétable.",
+        "Le test ne peut pas être valide dans cet échantillon particulier.",
+        "Les scores bruts doivent être convertis en quantilage pour restaurer la validité.",
+        "Le test acquiert automatiquement une excellente validité prédictive divergente."
+      ],
+      "hint": "Reliez la notion de niveau de difficulté adapté à la capacité du test à mesurer ce qu'il doit mesurer dans un groupe donné.",
+      "correct_answer": "Le test ne peut pas être valide dans cet échantillon particulier."
+    },
+    {
+      "question": "Un participant passe un même test d'attention à deux reprises dans des conditions identiques, mais ses scores varient fortement sous l'effet du hasard. Quelle propriété psychométrique fait défaut à cet instrument ?",
+      "options": [
+        "La validité de contenu.",
+        "La fidélité (ou fiabilité).",
+        "La validité faciale.",
+        "L'étalonnage en échelle réduite."
+      ],
+      "hint": "Cette propriété vérifie si les scores sont stables, précis et reproductibles.",
+      "correct_answer": "La fidélité (ou fiabilité)."
+    },
+    {
+      "question": "Un nouveau questionnaire censé diagnostiquer le TDA/H contient uniquement des questions sur l'agitation motrice et omet totalement les difficultés d'attention soutenue. Quel aspect de la validité de contenu est compromis ?",
+      "options": [
+        "Le questionnaire présente un défaut de contre-validation linguistique.",
+        "L'outil manque de validité liée à l'utilisateur lors de la restitution.",
+        "Le contenu des items recouvre des aspects extérieurs au construit cherché.",
+        "Le contenu des items ne recouvre pas tous les aspects du construit cherché."
+      ],
+      "hint": "La validité de contenu pose deux questions : le test couvre-t-il *uniquement* le construit, et le couvre-t-il *entièrement* ?",
+      "correct_answer": "Le contenu des items ne recouvre pas tous les aspects du construit cherché."
+    },
+    {
+      "question": "Un test conçu pour mesurer l'estime de soi intègre plusieurs items évaluant en réalité l'anxiété sociale. Quel critère spécifique de la validité de contenu est violé ?",
+      "options": [
+        "Le contenu des items ne recouvre pas uniquement le construit visé.",
+        "Le test comporte trop d'items moyens par rapport aux items difficiles.",
+        "La passation nécessite une adaptation plutôt qu'une accommodation.",
+        "L'étalonnage par rangs percentiles n'est pas adapté aux questionnaires de personnalité."
+      ],
+      "hint": "Pensez à la seconde exigence de la validité de contenu concernant les frontières du construit.",
+      "correct_answer": "Le contenu des items ne recouvre pas uniquement le construit visé."
+    },
+    {
+      "question": "Quelle méthode est la plus fréquemment utilisée pour vérifier la validité de contenu d'un nouveau questionnaire avant sa diffusion ?",
+      "options": [
+        "La validité faciale, en demandant à un panel d'experts de juger la qualité des items.",
+        "Le calcul de l'intervalle de confiance à $95\\%$ sur un échantillon de référence.",
+        "L'analyse de la variance d'erreur aléatoire entre deux passations.",
+        "La procédure de traduction inversée effectuée par deux bilingues."
+      ],
+      "hint": "Cette méthode fait appel au jugement spécialisé sur l'apparence et la pertinence des questions.",
+      "correct_answer": "La validité faciale, en demandant à un panel d'experts de juger la qualité des items."
+    },
+    {
+      "question": "Dans la classification générale des formes de validité, quelle grande catégorie se distingue de la « validité liée à la construction du test » ?",
+      "options": [
+        "La validité liée au quantilage des scores bruts.",
+        "La validité liée à la traduction inversée du manuel.",
+        "La validité liée à l'anamnèse familiale du patient.",
+        "La validité liée à l'utilisation du test (et à l'utilisateur)."
+      ],
+      "hint": "Même le meilleur test du monde échoue s'il est mal administré ou mal interprété par le professionnel.",
+      "correct_answer": "La validité liée à l'utilisation du test (et à l'utilisateur)."
+    },
+    {
+      "question": "Quelles sont les quatre composantes qui structurent la validité empirique d'un test ?",
+      "options": [
+        "Rangs percentiles, quantilage, scores $z$ et échelle réduite.",
+        "Sensibilité, fidélité, homogénéité et standardisation.",
+        "Faciale, de contenu, de construit et liée à l'utilisateur.",
+        "Concourante convergente, concourante divergente, prédictive convergente et prédictive divergente."
+      ],
+      "hint": "Elle croise deux axes : simultané versus futur, et rapprochement versus différenciation.",
+      "correct_answer": "Concourante convergente, concourante divergente, prédictive convergente et prédictive divergente."
+    },
+    {
+      "question": "Un praticien administre un test reconnu pour sa grande rigueur psychométrique, mais il inverse les barèmes de correction et interprète mal le profil obtenu. Quelle validité est directement mise en défaut ?",
+      "options": [
+        "La validité prédictive convergente.",
+        "La validité liée à l'utilisateur.",
+        "La validité de contenu.",
+        "La validité faciale."
+      ],
+      "hint": "Cette validité dépend entièrement de la compétence et de la rigueur du professionnel qui manipule l'outil.",
+      "correct_answer": "La validité liée à l'utilisateur."
+    },
+    {
+      "question": "Lors de la sélection finale des items d'un test après l'expérimentation sur un échantillon, quelle répartition de difficulté est recommandée ?",
+      "options": [
+        "Une majorité d'items très faciles pour rassurer le patient lors de la passation.",
+        "Un peu d'items faciles, beaucoup d'items moyens et un peu d'items difficiles.",
+        "Autant d'items faciles que d'items difficiles, sans aucun item moyen.",
+        "Uniquement des items difficiles pour éviter tout effet plafond."
+      ],
+      "hint": "Pensez à une courbe de distribution équilibrée qui privilégie le centre tout en gardant des extrêmes.",
+      "correct_answer": "Un peu d'items faciles, beaucoup d'items moyens et un peu d'items difficiles."
+    },
+    {
+      "question": "Au moment de choisir les items définitifs d'un test, comment concilier au mieux les exigences de fidélité et de validité ?",
+      "options": [
+        "Conserver le plus d'items possibles qui augmentent la fidélité tout en gardant des items suffisamment variés pour préserver la validité.",
+        "Éliminer les items qui augmentent la fidélité s'ils sont de difficulté moyenne.",
+        "Ne retenir que des items faciles afin de supprimer la variance d'erreur aléatoire.",
+        "Réduire le test à cinq items très similaires pour maximiser la vitesse de passation."
+      ],
+      "hint": "La quantité d'items sert la précision statistique, tandis que leur diversité protège la couverture du concept.",
+      "correct_answer": "Conserver le plus d'items possibles qui augmentent la fidélité tout en gardant des items suffisamment variés pour préserver la validité."
+    },
+    {
+      "question": "Pourquoi les concepteurs doivent-ils réaliser une contre-validation après avoir sélectionné les items définitifs d'un test ?",
+      "options": [
+        "Elle garantit que le praticien n'aura jamais besoin d'adapter les consignes.",
+        "Elle sert à remplacer l'étape d'étalonnage auprès d'un échantillon de référence.",
+        "La contre-validation permet de traduire automatiquement le test vers l'anglais.",
+        "La version finale n'a plus la même longueur, ni la même fatigue ou difficulté, ce qui peut modifier ses propriétés psychométriques."
+      ],
+      "hint": "Un test raccourci ou réorganisé se comporte-t-il exactement comme la version longue expérimentale ?",
+      "correct_answer": "La version finale n'a plus la même longueur, ni la même fatigue ou difficulté, ce qui peut modifier ses propriétés psychométriques."
+    },
+    {
+      "question": "Quelle procédure méthodologique spécifique permet d'assurer la qualité d'un test traduit de l'anglais vers le français ?",
+      "options": [
+        "Un bilingue traduit vers le français, puis un autre bilingue retraduit vers l'anglais afin de comparer les deux versions anglaises.",
+        "Un traducteur adapte librement les items sans jamais consulter la version d'origine.",
+        "Le test est administré en anglais à des francophones bilingues pour conserver l'étalonnage américain.",
+        "Un seul bilingue traduit le test puis demande à un panel de patients s'ils comprennent les consignes."
+      ],
+      "hint": "Cette technique repose sur un aller-retour entre deux langues réalisé par deux personnes différentes.",
+      "correct_answer": "Un bilingue traduit vers le français, puis un autre bilingue retraduit vers l'anglais afin de comparer les deux versions anglaises."
+    },
+    {
+      "question": "Lors de l'adaptation et de la traduction d'un test étranger, qui est-il fortement conseillé d'impliquer dans le processus ?",
+      "options": [
+        "Uniquement les éditeurs commerciaux du pays cible.",
+        "Des patients ayant déjà échoué à une version précédente du test.",
+        "Des traducteurs ignorant tout du domaine de la psychologie.",
+        "Les auteurs du test d'origine."
+      ],
+      "hint": "Qui connaît le mieux l'intention exacte derrière chaque item de la version initiale ?",
+      "correct_answer": "Les auteurs du test d'origine."
+    },
+    {
+      "question": "Un clinicien obtient un score brut de 67 à un test de lecture et en déduit immédiatement un diagnostic de dyslexie sans consulter de norme. Pourquoi cette pratique s'apparente-t-elle « à du bingo » ?",
+      "options": [
+        "Un score brut isolé n'a aucun sens et ne peut être interprété comme faible ou élevé sans comparaison à un étalonnage.",
+        "Tout score inférieur à 100 indique automatiquement une déficience intellectuelle.",
+        "Un score brut doit toujours être divisé par l'âge du patient avant toute interprétation.",
+        "Le diagnostic de dyslexie repose exclusivement sur l'observation qualitative des soupirs du patient."
+      ],
+      "hint": "Comment peut-on savoir si une note chiffrée est bonne ou mauvaise sans connaître les résultats de la population de référence ?",
+      "correct_answer": "Un score brut isolé n'a aucun sens et ne peut être interprété comme faible ou élevé sans comparaison à un étalonnage."
+    },
+    {
+      "question": "Quelle forme d'étalonnage consiste à transformer un score brut pour lui donner du sens en s'appuyant sur les quantiles (par exemple : « $24\\%$ des gens font moins bien que 117 ») ?",
+      "options": [
+        "Le quantilage.",
+        "Les scores $z$.",
+        "L'échelle réduite.",
+        "Les rangs percentiles."
+      ],
+      "hint": "Croisez deux critères : une *transformation* du score (et non un classement en groupes) basée sur les *quantiles*.",
+      "correct_answer": "Les rangs percentiles."
+    },
+    {
+      "question": "Quelle forme d'étalonnage classe les participants dans des groupes (par exemple « moyens-faibles ») en s'appuyant sur les quantiles ?",
+      "options": [
+        "Les scores $z$.",
+        "Les rangs percentiles.",
+        "L'échelle réduite.",
+        "Le quantilage."
+      ],
+      "hint": "Croisez deux critères : un *classement en groupes* basé sur les *quantiles*.",
+      "correct_answer": "Le quantilage."
+    },
+    {
+      "question": "Quelle forme d'étalonnage transforme un score brut pour lui donner du sens en s'appuyant sur la moyenne et l'écart-type de l'échantillon de référence ?",
+      "options": [
+        "Les rangs percentiles.",
+        "L'échelle réduite.",
+        "Les scores $z$.",
+        "Le quantilage."
+      ],
+      "hint": "Croisez deux critères : une *transformation* du score basée sur la *moyenne et l'écart-type*.",
+      "correct_answer": "Les scores $z$."
+    },
+    {
+      "question": "Quelle forme d'étalonnage permet de classer les participants en groupes en s'appuyant sur la moyenne et l'écart-type ?",
+      "options": [
+        "L'échelle réduite.",
+        "Les scores $z$.",
+        "Les rangs percentiles.",
+        "Le quantilage."
+      ],
+      "hint": "Croisez deux critères : un *classement en groupes* basé sur la *moyenne et l'écart-type*.",
+      "correct_answer": "L'échelle réduite."
+    },
+    {
+      "question": "Pourquoi est-il problématique de poser un diagnostic de déficience intellectuelle sur la seule base d'un score ponctuel obtenu un jour donné (par exemple 70) ?",
+      "options": [
+        "Les tests d'intelligence ne disposent jamais d'un étalonnage valide au seuil de 70.",
+        "Un score de 70 est un score brut qui ne peut pas être comparé à une norme.",
+        "Le score observé comporte une incertitude et pourrait varier légèrement si le test était repassé un autre jour.",
+        "La fidélité d'un test interdit de faire passer l'épreuve plus d'une fois dans une vie."
+      ],
+      "hint": "Demandons-nous s'il est logique qu'un diagnostic clinique fluctue d'un jour à l'autre autour d'une valeur seuil.",
+      "correct_answer": "Le score observé comporte une incertitude et pourrait varier légèrement si le test était repassé un autre jour."
+    },
+    {
+      "question": "Un patient obtient un score de 69 avec un intervalle de confiance à $95\\%$ égal à $[66 ; 72]$. Quelle interprétation exacte le clinicien doit-il en faire ?",
+      "options": [
+        "$95\\%$ des personnes de l'échantillon de référence obtiennent un score compris entre 66 et 72.",
+        "Le patient a répondu correctement à $95\\%$ des items de difficulté moyenne.",
+        "Il peut avoir confiance à $95\\%$ dans le fait que le score vrai du patient se situe entre 66 et 72.",
+        "Il y a $95\\%$ de chances que le patient obtienne exactement 69 lors de sa prochaine passation."
+      ],
+      "hint": "Cet intervalle vise à encadrer une valeur théorique propre au patient qui reste masquée par l'erreur de mesure.",
+      "correct_answer": "Il peut avoir confiance à $95\\%$ dans le fait que le score vrai du patient se situe entre 66 et 72."
+    },
+    {
+      "question": "Au regard des règles déontologiques de sélection des tests, pourquoi l'utilisation d'une batterie de tests standardisée identique pour tous les patients est-elle découragée ?",
+      "options": [
+        "Les patients refusent généralement de passer plus d'un test par séance.",
+        "Une batterie standardisée empêche le clinicien de calculer les scores $z$.",
+        "Chaque évaluation doit être ciblée pour répondre à la question spécifique posée par la demande.",
+        "L'utilisation de plusieurs tests simultanés annule la validité empirique de chacun d'eux."
+      ],
+      "hint": "Rappelez-vous la règle n°1 qui guide le clinicien au moment de sélectionner ses outils.",
+      "correct_answer": "Chaque évaluation doit être ciblée pour répondre à la question spécifique posée par la demande."
+    },
+    {
+      "question": "Lors d'une passation, un patient obtient un score très faible tout en présentant des signes visibles de déconcentration et d'agacement. Pourquoi est-il impératif de consigner ces observations pendant l'épreuve ?",
+      "options": [
+        "Elles garantissent la validité faciale du test auprès des parents du patient.",
+        "Elles remplacent la nécessité de réaliser un compte-rendu oral interactif.",
+        "Les scores quantitatifs s'interprètent toujours à la lumière de ces éléments qualitatifs, impossibles à reconstituer a posteriori.",
+        "Ces observations permettent de modifier mathématiquement l'étalonnage du manuel après la séance."
+      ],
+      "hint": "Peut-on deviner pourquoi un score est bas en ne regardant que le chiffre final quelques jours plus tard ?",
+      "correct_answer": "Les scores quantitatifs s'interprètent toujours à la lumière de ces éléments qualitatifs, impossibles à reconstituer a posteriori."
+    },
+    {
+      "question": "D'après les recherches de McDermott et collaborateurs sur l'administration du WISC-IV, quelle part approximative de la variance des scores aux tests d'intelligence peut dépendre de la personne qui fait passer le test lorsque la standardisation est mal respectée ?",
+      "options": [
+        "Exactement $50\\%$.",
+        "Moins de $1\\%$.",
+        "Environ $12,5\\%$.",
+        "Environ $95\\%$."
+      ],
+      "hint": "C'est une proportion non négligeable, supérieure à un dixième mais inférieure à un quart de la variance.",
+      "correct_answer": "Environ $12,5\\%$."
+    },
+    {
+      "question": "Pourquoi la standardisation d'une passation de test ne peut-elle jamais être absolument parfaite en situation clinique réelle ?",
+      "options": [
+        "Les manuels de tests ne précisent jamais les consignes exactes ni les limites de temps.",
+        "Chaque patient doit obligatoirement passer le test dans une langue différente.",
+        "Les calculs de scores $z$ varient selon le niveau de fatigue de l'examinateur.",
+        "On ne peut pas standardiser la façon dont le patient aborde le test ni lire les consignes comme un robot."
+      ],
+      "hint": "Pensez à la fois à l'état psychologique de la personne évaluée et au naturel de l'interaction humaine.",
+      "correct_answer": "On ne peut pas standardiser la façon dont le patient aborde le test ni lire les consignes comme un robot."
+    },
+    {
+      "question": "Lors d'une passation, un clinicien doit légèrement ajuster une condition de passation sans que cela n'affecte la nature de ce que le test mesure. Comment qualifie-t-on cet écart et quelle règle s'applique ?",
+      "options": [
+        "Une accommodation : il faut la mentionner dans le compte-rendu et pondérer les conclusions.",
+        "Une contre-validation : il faut recalculer l'intervalle de confiance à $95\\%$.",
+        "Une adaptation : il faut impérativement renoncer à utiliser l'étalonnage du test.",
+        "Une projection : le test devient automatiquement un test projectif."
+      ],
+      "hint": "Distinguez l'ajustement mineur qui préserve la nature du test de la modification majeure qui invalide la norme.",
+      "correct_answer": "Une accommodation : il faut la mentionner dans le compte-rendu et pondérer les conclusions."
+    },
+    {
+      "question": "Un clinicien modifie substantiellement les modalités de passation d'un test (par exemple en accordant un temps illimité à une épreuve chronométrée), ce qui affecte sérieusement le score. Quelle conséquence s'impose ?",
+      "options": [
+        "Le score reste pleinement valide tant que le patient a compris la consigne.",
+        "Il s'agit d'une adaptation et l'étalonnage du test ne doit pas être utilisé.",
+        "Il faut multiplier le score obtenu par $12,5\\%$ pour compenser le biais.",
+        "Il s'agit d'une accommodation et il suffit de convertir le score brut en quantilage."
+      ],
+      "hint": "Que devient la légitimité d'une norme statistique quand les règles du jeu ont été sérieusement changées ?",
+      "correct_answer": "Il s'agit d'une adaptation et l'étalonnage du test ne doit pas être utilisé."
+    },
+    {
+      "question": "Un psychologue est sollicité pour évaluer si un enfant présente un haut potentiel intellectuel (HPI). Les résultats montrent que ce n'est pas le cas et que les scores sont plutôt bas. Quelle règle déontologique doit guider sa réponse ?",
+      "options": [
+        "Répondre uniquement à la question posée sans porter de jugement de valeur ni tirer de conclusion générale hors demande.",
+        "Éviter de donner le moindre retour aux parents pour ne pas les inquiéter.",
+        "Annoncer d'emblée un diagnostic de déficience intellectuelle même si ce n'était pas l'objet de la demande.",
+        "Remettre uniquement les scores bruts et l'intervalle de confiance à $95\\%$ sans explication."
+      ],
+      "hint": "Rappelez-vous la règle n°1 de l'interprétation et l'interdiction des jugements de valeur.",
+      "correct_answer": "Répondre uniquement à la question posée sans porter de jugement de valeur ni tirer de conclusion générale hors demande."
+    },
+    {
+      "question": "Quel est le double intérêt clinique d'interpréter les différences de performance entre les différents subtests passés par un même individu ?",
+      "options": [
+        "Remplacer l'étalonnage en scores $z$ par une évaluation purement qualitative.",
+        "Établir un tableau des forces et faiblesses pour cibler les recommandations, et repérer le point commun des échecs pour diagnostiquer un trouble spécifique.",
+        "Recalculer la fidélité interne du test et vérifier sa validité faciale.",
+        "Éviter d'avoir à réaliser une restitution orale à la fin du bilan."
+      ],
+      "hint": "Pensez à ce que révèle la comparaison entre ce qui est réussi et ce qui est échoué, tant pour l'aide à proposer que pour le diagnostic.",
+      "correct_answer": "Établir un tableau des forces et faiblesses pour cibler les recommandations, et repérer le point commun des échecs pour diagnostiquer un trouble spécifique."
+    },
+    {
+      "question": "Pourquoi est-il obligatoire de fournir un retour à la personne qui a passé un test, même s'il s'agit d'un jeune enfant ?",
+      "options": [
+        "Pour valider rétrospectivement la traduction des consignes du test.",
+        "Pour éviter qu'elle ne tire ses propres conclusions erronées et pour recueillir des informations complémentaires utiles au diagnostic.",
+        "Pour lui permettre de vérifier l'exactitude des calculs d'écart-type effectués par le clinicien.",
+        "Pour transformer l'accommodation de passation en adaptation normative."
+      ],
+      "hint": "Pensez aux deux raisons principales : ce que le patient risque d'imaginer en silence et ce qu'il peut apporter en échange.",
+      "correct_answer": "Pour éviter qu'elle ne tire ses propres conclusions erronées et pour recueillir des informations complémentaires utiles au diagnostic."
+    },
+    {
+      "question": "Lors de la restitution, pourquoi est-il déconseillé de se limiter à communiquer une formule telle que « QI standard = 68, $\\text{IC}_{95\\%} = [64 ; 72]$ » ?",
+      "options": [
+        "La restitution doit uniquement se faire par écrit pour éviter toute interaction émotionnelle.",
+        "Un score de 68 indique une erreur de cotation qui invalide l'ensemble du bilan.",
+        "Le patient n'a pas de formation en psychométrie : le compte-rendu oral interactif doit expliquer, nuancer et interpréter de façon compréhensible.",
+        "La déontologie interdit formellement d'utiliser des intervalles de confiance à $95\\%$ dans les tests d'intelligence."
+      ],
+      "hint": "Mettez-vous à la place d'un patient qui n'a jamais étudié les statistiques psychométriques.",
+      "correct_answer": "Le patient n'a pas de formation en psychométrie : le compte-rendu oral interactif doit expliquer, nuancer et interpréter de façon compréhensible."
+    },
+    {
+      "question": "Dans la structure typique d'un compte-rendu écrit d'évaluation psychologique, à quel moment doivent apparaître les observations comportementales et l'analyse par items ?",
+      "options": [
+        "En toute fin de document, après les recommandations et les pistes d'accompagnement.",
+        "Elles ne doivent figurer que dans les notes personnelles du clinicien et jamais dans le compte-rendu.",
+        "Avant l'exposé de la demande et le résumé des éléments d'anamnèse.",
+        "En accompagnement des scores à chaque test, après la liste des tests administrés et avant les hypothèses diagnostiques."
+      ],
+      "hint": "Suivez la progression logique : contexte initial, présentation des épreuves et résultats contextualisés, puis interprétation et conclusion.",
+      "correct_answer": "En accompagnement des scores à chaque test, après la liste des tests administrés et avant les hypothèses diagnostiques."
+    }
+  ]
+}
