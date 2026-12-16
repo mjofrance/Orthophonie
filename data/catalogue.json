@@ -437,6 +437,16 @@
           "title": "Psycholinguistique - QCM Royal",
           "href": "2a_psycholinguistique/2a_psycholinguistique_QCM_ROYAL.html",
           "type": "html"
+        },
+        {
+          "title": "Psycholinguistique Flashcards",
+          "href": "./data/Psycholinguistique/Psycholinguistique-Flashcards.json",
+          "type": "flashcards"
+        },
+        {
+          "title": "Psycholinguistique Quiz",
+          "href": "./data/Psycholinguistique/Psycholinguistique-Quiz.json",
+          "type": "quiz"
         }
       ]
     },

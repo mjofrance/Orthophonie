@@ -1,0 +1,490 @@
+{
+  "title": "Psycholinguistique Quiz",
+  "type": "quiz",
+  "questions": [
+    {
+      "question": "Un enfant sourd de naissance n'a pas accès au langage oral, mais développe précocement une langue des signes structurée au sein de sa famille. Quel principe fondamental du fonctionnement langagier cette situation illustre-t-elle ?",
+      "options": [
+        "L'activité symbolique du langage ne peut émerger qu'à partir du moment où l'unité de sens correspond à un mot écrit.",
+        "La fonction de représentation de la pensée est subordonnée à la maîtrise préalable de la communication orale.",
+        "Le développement d'une langue visuo-gestuelle empêche ultérieurement l'accès à la lecture et à la production écrite.",
+        "Le langage oral précède généralement les autres modalités, mais il n'en constitue pas une condition nécessaire."
+      ],
+      "hint": "Réfléchissez au lien entre la modalité orale et les autres formes de manifestation du langage comme les signes ou l'écrit.",
+      "correct_answer": "Le langage oral précède généralement les autres modalités, mais il n'en constitue pas une condition nécessaire."
+    },
+    {
+      "question": "Lors d'une consultation orthophonique pour un retard de langage chez un jeune enfant, quelles conséquences majeures les parents redoutent-ils généralement ?",
+      "options": [
+        "Une incapacité définitive à développer des habiletés motrices fines et une latéralisation tardive.",
+        "La perte irréversible des capacités d'imitation gestuelle entre pairs dès la troisième année.",
+        "Des répercussions sur les interactions sociales, le développement de l'intelligence, le développement global et le parcours scolaire.",
+        "L'impossibilité pour l'enfant d'acquérir la permanence de l'objet avant l'âge de huit ans."
+      ],
+      "hint": "Pensez aux quatre grands domaines de la vie de l'enfant affectés lorsque ce pilier des premières années présente un retard.",
+      "correct_answer": "Des répercussions sur les interactions sociales, le développement de l'intelligence, le développement global et le parcours scolaire."
+    },
+    {
+      "question": "Dans l'étude interdisciplinaire de l'acquisition du langage, comment se répartissent respectivement les rôles des psychologues et des linguistes ?",
+      "options": [
+        "Les psychologues conçoivent des méthodes expérimentales pour étudier la perception, la compréhension et la production, tandis que les linguistes fournissent des outils d'analyse des structures.",
+        "Les psychologues analysent exclusivement les troubles acquis liés aux lésions cérébrales, tandis que les linguistes évaluent les compétences pré-linguistiques des nourrissons.",
+        "Les psychologues se limitent à l'étude de la langue écrite, tandis que les linguistes se consacrent uniquement à la dimension pragmatique des échanges oraux.",
+        "Les linguistes élaborent des protocoles cliniques d'observation en milieu naturel, tandis que les psychologues modélisent les règles phonologiques et orthographiques des langues."
+      ],
+      "hint": "Distinguez l'étude des processus mentaux par l'expérimentation de l'analyse formelle de la structure des langues.",
+      "correct_answer": "Les psychologues conçoivent des méthodes expérimentales pour étudier la perception, la compréhension et la production, tandis que les linguistes fournissent des outils d'analyse des structures."
+    },
+    {
+      "question": "Quelle critique principale est adressée aux toutes premières recherches en psycholinguistique, fortement inspirées par la théorie de l'information ?",
+      "options": [
+        "Elles rejetaient toute idée de processus cognitifs impliqués dans la compréhension et la production des messages verbaux.",
+        "Elles confondaient l'étude du développement métalinguistique avec l'analyse des langues sifflées et visuo-gestuelles.",
+        "Elles accordaient une importance excessive aux interactions sociales précoces au détriment de l'analyse des mécanismes cognitifs.",
+        "Elles proposaient une vision désincarnée de la langue comme simple code d'encodage et de décodage, négligeant l'acquisition et le contexte."
+      ],
+      "hint": "Songez aux limites d'une comparaison directe entre le langage humain et un système technique de transmission de signaux.",
+      "correct_answer": "Elles proposaient une vision désincarnée de la langue comme simple code d'encodage et de décodage, négligeant l'acquisition et le contexte."
+    },
+    {
+      "question": "Un enfant de 6 ans explique à sa mère : « Dans le mot \"chapeau\", il y a le son \"ch\" au début, mais dans \"bateau\", il n'y est pas ». Quel domaine spécifique de l'acquisition du langage cet énoncé illustre-t-il ?",
+      "options": [
+        "L'encodage pragmatique, car l'enfant adapte son registre de discours à la compréhension de son interlocutrice.",
+        "Le développement métalinguistique, car l'enfant prend le langage lui-même comme objet de réflexion.",
+        "L'étayage segmentaire, car l'enfant utilise des diminutifs pour faciliter la reconnaissance lexicale.",
+        "La syntaxe, car l'enfant combine des morphèmes pour produire une phrase déclarative complexe."
+      ],
+      "hint": "Le préfixe « méta- » désigne le fait de porter une réflexion sur un objet ou une activité.",
+      "correct_answer": "Le développement métalinguistique, car l'enfant prend le langage lui-même comme objet de réflexion."
+    },
+    {
+      "question": "Pourquoi les chercheurs en acquisition du langage doivent-ils recourir à des tâches adaptées (mimes, choix d'images, récits de films) ou à l'observation en situation naturelle ou contrainte ?",
+      "options": [
+        "Parce que les opérations mentales impliquées dans la compréhension et la production ne sont pas directement accessibles à la simple observation.",
+        "Parce que les tâches expérimentales permettent d'observer directement la maturation des zones neuro-anatomiques sans imagerie.",
+        "Parce que les enfants de moins de 5 ans refusent systématiquement de participer aux enregistrements audio et vidéo longitudinaux.",
+        "Parce que la linguistique interdit l'utilisation de transcriptions orthographiques lors des études transversales."
+      ],
+      "hint": "Posez-vous la question de la visibilité des processus cognitifs lors du traitement du langage.",
+      "correct_answer": "Parce que les opérations mentales impliquées dans la compréhension et la production ne sont pas directement accessibles à la simple observation."
+    },
+    {
+      "question": "Quel apport spécifique l'introduction des enregistrements vidéo, à la suite des progrès techniques des années 1960, a-t-elle permis dans les études longitudinales ?",
+      "options": [
+        "L'élimination complète du temps de travail consacré au recueil et à la transcription des corpus.",
+        "La suppression de tout niveau d'interprétation lors du passage à la transcription orthographique.",
+        "La découverte que l'intonation des adultes n'exerce aucune influence sur les vocalisations des nourrissons.",
+        "La prise en compte du comportement non verbal et du contexte général dans lequel le langage est produit."
+      ],
+      "hint": "Comparez ce que l'image ajoute par rapport à un simple enregistrement sonore.",
+      "correct_answer": "La prise en compte du comportement non verbal et du contexte général dans lequel le langage est produit."
+    },
+    {
+      "question": "Quelle limite méthodologique majeure caractérise l'utilisation de transcriptions orthographiques dans l'analyse des corpus longitudinaux d'enfants ?",
+      "options": [
+        "La transcription orthographique empêche totalement de repérer l'ordre des mots dans les phrases déclaratives.",
+        "Le passage à l'orthographe standard introduit déjà un certain niveau d'interprétation des productions de l'enfant.",
+        "Les enregistrements audio ne permettent pas de noter l'intonation avant le passage à l'écrit.",
+        "Elle ne peut s'appliquer qu'aux études transversales réalisées en laboratoire de type Babylab."
+      ],
+      "hint": "Réfléchissez au biais introduit lorsqu'un adulte écrit avec les règles de l'orthographe ce qu'un très jeune enfant prononce approximativement.",
+      "correct_answer": "Le passage à l'orthographe standard introduit déjà un certain niveau d'interprétation des productions de l'enfant."
+    },
+    {
+      "question": "Parmi les affirmations suivantes sur le développement précoce du langage issues des recherches en laboratoire sur les nourrissons, laquelle est scientifiquement exacte ?",
+      "options": [
+        "L'apprentissage simultané de deux langues entraîne systématiquement un retard de langage durant les deux premières années.",
+        "La reconnaissance du prénom n'apparaît qu'après l'émergence de la fonction sémiotique vers 18 mois.",
+        "Tous les bébés du monde produisent un babillage acoustiquement identique jusqu'à l'apparition des premiers mots vers 12 mois.",
+        "À 5 mois, le bébé sait déjà reconnaître son prénom, et les bébés babillent différemment selon leurs langues maternelles."
+      ],
+      "hint": "Écartez les idées reçues concernant le bilinguisme et l'universalité absolue du babillage.",
+      "correct_answer": "À 5 mois, le bébé sait déjà reconnaître son prénom, et les bébés babillent différemment selon leurs langues maternelles."
+    },
+    {
+      "question": "Que montrent les recherches récentes concernant les enfants sourds bénéficiant d'un appareillage auditif ?",
+      "options": [
+        "Ils développent systématiquement un trouble développemental du langage indépendant de leur audition.",
+        "Ils doivent attendre l'âge de 5 ans pour commencer l'apprentissage statistique de la parole.",
+        "Ils ne peuvent acquérir que le lexique concret, sans jamais accéder à la syntaxe.",
+        "Ils peuvent développer un bon niveau de langage."
+      ],
+      "hint": "Pensez au potentiel de développement langagier offert par une prise en charge auditive adaptée.",
+      "correct_answer": "Ils peuvent développer un bon niveau de langage."
+    },
+    {
+      "question": "Un projet de recherche teste des nourrissons de 10 mois exposés à une parole acoustiquement dégradée (projet TP-VOC). Quel mécanisme fondamental cette étude vise-t-elle à explorer ?",
+      "options": [
+        "La capacité des nourrissons à produire des phrases déclaratives simples par imitation de voix synthétiques.",
+        "L'organisation thématique et taxonomique des mots apparentés (cognats) dans le cerveau bilingue.",
+        "L'impact du toucher au sein de la famille nucléaire sur l'émergence des proto-conversations.",
+        "L'apprentissage statistique et la détection des régularités dans le langage à partir des informations acoustiques."
+      ],
+      "hint": "Demandez-vous ce que le cerveau du bébé cherche à repérer dans le flux sonore même lorsque le signal est appauvri.",
+      "correct_answer": "L'apprentissage statistique et la détection des régularités dans le langage à partir des informations acoustiques."
+    },
+    {
+      "question": "Selon le courant béhavioriste défendu par B.F. Skinner dans les années 1950, par quel mécanisme principal l'enfant acquiert-il le langage ?",
+      "options": [
+        "Par imitation, conditionnement et renforcements (stimulus-réponse) provenant de son environnement.",
+        "Par l'étayage affectif au sein de formats de routines partagées dans la zone proximale de développement.",
+        "Par la construction active d'hypothèses linguistiques issues des structures de l'intelligence sensorimotrice.",
+        "Par l'activation d'un dispositif biologique inné contenant les principes d'une grammaire universelle."
+      ],
+      "hint": "Associez Skinner aux lois générales de l'apprentissage par association et récompense.",
+      "correct_answer": "Par imitation, conditionnement et renforcements (stimulus-réponse) provenant de son environnement."
+    },
+    {
+      "question": "Dans la théorie innéiste de Noam Chomsky, quel rôle joue le « Dispositif d'Acquisition du Langage » (LAD) ?",
+      "options": [
+        "Il représente la capacité générale de représentation symbolique qui apparaît à la fin de la période sensorimotrice.",
+        "Il constitue une capacité biologique innée dotée de principes universels partagés par l'espèce humaine.",
+        "Il correspond aux routines de jeu partagées qui permettent à l'enfant de prendre son tour de parole.",
+        "Il désigne l'ensemble des adaptations vocales et syntaxiques que l'adulte utilise lorsqu'il s'adresse à un bébé."
+      ],
+      "hint": "Rappelez-vous le postulat biologique et universel du modèle générativiste.",
+      "correct_answer": "Il constitue une capacité biologique innée dotée de principes universels partagés par l'espèce humaine."
+    },
+    {
+      "question": "Un enfant de 3 ans produit l'énoncé « les chevaux ils ont couru vite », une forme qu'il n'a jamais entendue exactement ainsi ni apprise par renforcement. Quel argument chomskyen ce type d'observation illustre-t-il ?",
+      "options": [
+        "La zone proximale de développement.",
+        "La continuité fonctionnelle pré-linguistique.",
+        "La pauvreté du stimulus.",
+        "L'accommodation sensorimotrice."
+      ],
+      "hint": "Cet argument met en évidence l'écart entre ce que l'enfant entend autour de lui et la richesse des structures qu'il produit.",
+      "correct_answer": "La pauvreté du stimulus."
+    },
+    {
+      "question": "Quelle limite clinique et développementale majeure est reprochée à l'approche innéiste de Chomsky ?",
+      "options": [
+        "Elle postule à tort que le langage se développe uniquement grâce aux renforcements positifs de la mère.",
+        "Elle affirme que les prérequis cognitifs comme la permanence de l'objet sont indispensables avant le premier mot.",
+        "Elle surestime l'influence de l'allongement des voyelles finales dans l'acquisition des règles syntaxiques.",
+        "Elle minimise le rôle des interactions sociales et de la variabilité culturelle dans l'émergence des premiers énoncés."
+      ],
+      "hint": "Interrogez-vous sur ce que le modèle de la grammaire universelle laisse de côté concernant l'entourage de l'enfant.",
+      "correct_answer": "Elle minimise le rôle des interactions sociales et de la variabilité culturelle dans l'émergence des premiers énoncés."
+    },
+    {
+      "question": "Comment l'approche constructiviste de Jean Piaget conçoit-elle le rapport entre le langage et le développement cognitif ?",
+      "options": [
+        "Le langage est d'abord un outil purement social qui crée de toutes pièces la pensée symbolique grâce au tutorat adulte.",
+        "Le langage constitue un module autonome inné qui gouverne ensuite l'apparition de l'intelligence sensorimotrice.",
+        "Les mots apparaissent dès la naissance par imitation vocale et permettent ensuite l'émergence des jeux symboliques.",
+        "Le langage n'est pas un module indépendant ; il émerge des structures de l'intelligence sensorimotrice et la fonction sémiotique précède le mot."
+      ],
+      "hint": "Chez Piaget, qui précède l'autre : le symbole ou le mot ?",
+      "correct_answer": "Le langage n'est pas un module indépendant ; il émerge des structures de l'intelligence sensorimotrice et la fonction sémiotique précède le mot."
+    },
+    {
+      "question": "Dans le modèle piagétien, par quels mécanismes fondamentaux l'enfant construit-il les connaissances nécessaires à l'émergence du langage ?",
+      "options": [
+        "Par le conditionnement opérant et la répétition systématique des énoncés parentaux.",
+        "Par le pointage impératif et l'attention conjointe guidée par l'adulte.",
+        "Par l'induction statistique des régularités syntaxiques à partir des conversations familiales.",
+        "Par l'action sur son environnement, l'assimilation et l'accommodation."
+      ],
+      "hint": "Pensez aux deux processus d'adaptation biologique et cognitive décrits par Piaget.",
+      "correct_answer": "Par l'action sur son environnement, l'assimilation et l'accommodation."
+    },
+    {
+      "question": "Lors d'un bilan orthophonique inspiré de l'approche constructiviste de Jean Piaget, quels prérequis cognitifs est-il particulièrement pertinent d'évaluer chez un jeune enfant qui ne parle pas encore ?",
+      "options": [
+        "La maîtrise des phrases déclaratives simples et la reconnaissance du propre prénom.",
+        "La permanence de l'objet, les jeux symboliques et la compréhension de la causalité.",
+        "L'étendue du vocabulaire passif dans deux langues distinctes et la connaissance des cognats.",
+        "La capacité à corriger volontairement les erreurs grammaticales dans des énoncés entendus."
+      ],
+      "hint": "Recherchez les trois compétences issues de l'intelligence sensorimotrice et de la fonction sémiotique.",
+      "correct_answer": "La permanence de l'objet, les jeux symboliques et la compréhension de la causalité."
+    },
+    {
+      "question": "Quel postulat central unit les approches interactionnistes et socio-discursives représentées par Bruner, Vygotsky et Salazar-Orvig ?",
+      "options": [
+        "Seule l'exposition passive à un grand volume de mots permet l'acquisition du système linguistique.",
+        "L'enfant doit maîtriser l'ensemble des règles morphosyntaxiques avant de pouvoir participer à un dialogue.",
+        "Le langage est d'abord une compétence biologique individuelle qui s'adapte secondairement à la vie en société.",
+        "On apprend à parler en parlant ; le langage est d'abord social avant de devenir individuel."
+      ],
+      "hint": "Pensez à la direction du développement chez Vygotsky et Bruner : du collectif vers l'individuel, ou l'inverse ?",
+      "correct_answer": "On apprend à parler en parlant ; le langage est d'abord social avant de devenir individuel."
+    },
+    {
+      "question": "Une mère répond systématiquement aux gazouillis de son bébé de 4 mois comme s'il lui posait une question, en lui laissant ensuite un temps de silence pour qu'il réponde à son tour. Quel concept brunerien cette attitude illustre-t-elle ?",
+      "options": [
+        "Le tutorat (ou étayage / scaffolding) au sein de routines partagées.",
+        "L'évaluation des prérequis de permanence de l'objet.",
+        "L'apprentissage statistique sur parole acoustiquement dégradée.",
+        "L'argument de la pauvreté du stimulus."
+      ],
+      "hint": "Comment nomme-t-on le soutien structurant apporté par l'adulte pour valoriser les premières tentatives communicatives du bébé ?",
+      "correct_answer": "Le tutorat (ou étayage / scaffolding) au sein de routines partagées."
+    },
+    {
+      "question": "Que met en évidence l'analyse des interactions quotidiennes adulte-enfant selon la perspective dialogique ?",
+      "options": [
+        "Que l'énoncé de l'enfant est co-construit dans le dialogue, révélant la véritable dynamique des acquisitions morphosyntaxiques et pragmatiques.",
+        "Que l'adulte doit éviter de reprendre ou d'interpréter les gestes de l'enfant pour ne pas freiner sa grammaire innée.",
+        "Que les enfants apprennent uniquement la morphosyntaxe lorsqu'ils jouent seuls avec des poupées sans intervention adulte.",
+        "Que les productions de l'enfant sont totalement indépendantes des relances verbales de l'adulte."
+      ],
+      "hint": "Pensez au terme « co-construction » appliqué à l'énoncé enfantin.",
+      "correct_answer": "Que l'énoncé de l'enfant est co-construit dans le dialogue, révélant la véritable dynamique des acquisitions morphosyntaxiques et pragmatiques."
+    },
+    {
+      "question": "Quelle hypothèse fondamentale caractérise les approches sociopragmatiques (Halliday, Bates, Karmiloff-Smith, Bruner) par rapport aux approches purement formalistes ?",
+      "options": [
+        "Le développement du langage est envisagé avant tout comme la mise en place d'un système de communication, et non seulement d'un système grammatical.",
+        "La dimension pragmatique n'apparaît qu'après l'âge de 6 ans, une fois la syntaxe complexe entièrement stabilisée.",
+        "Les règles syntaxiques sont exclusivement déterminées par la maturation musculaire de l'appareil phonatoire.",
+        "Le système grammatical s'acquiert indépendamment de toute intention de communiquer avec autrui."
+      ],
+      "hint": "Quelle fonction première du langage les chercheurs en pragmatique développementale mettent-ils en avant ?",
+      "correct_answer": "Le développement du langage est envisagé avant tout comme la mise en place d'un système de communication, et non seulement d'un système grammatical."
+    },
+    {
+      "question": "Dans le modèle théorique interactionniste, quel statut exact est attribué à l'input linguistique fourni par l'entourage ?",
+      "options": [
+        "Il sert uniquement à activer des paramètres préprogrammés dans un dispositif biologique inné.",
+        "Il joue un rôle secondaire par rapport à l'exploration solitaire des objets physiques.",
+        "Il doit être évité durant les six premiers mois afin de laisser maturer le babillage universel.",
+        "Il est la source indispensable de la construction des savoirs linguistiques par induction, et non un simple déclencheur."
+      ],
+      "hint": "Opposer le rôle de « simple déclencheur » à celui de « source indispensable ».",
+      "correct_answer": "Il est la source indispensable de la construction des savoirs linguistiques par induction, et non un simple déclencheur."
+    },
+    {
+      "question": "Quelle était l'ambition spécifique de Jerome Bruner dans son analyse du passage de la communication au langage ?",
+      "options": [
+        "Prouver qu'il existe une rupture totale entre les gestes préverbaux du nourrisson et l'apparition des premiers mots.",
+        "Démontrer que l'ordre des mots dans les phrases déclaratives simples est génétiquement inscrit dans le cortex auditif.",
+        "Établir que l'apprentissage d'une langue repose sur la mémorisation de listes de mots isolés avant toute combinaison.",
+        "Montrer que l'enfant infère la structure grammaticale (ordre des mots, agent, objet, bénéficiaire) par analogie avec la manière dont les partenaires sociaux interagissent avec lui."
+      ],
+      "hint": "Pensez à la question « qui fait quoi, à qui et comment » et à son lien avec l'ordre des mots.",
+      "correct_answer": "Montrer que l'enfant infère la structure grammaticale (ordre des mots, agent, objet, bénéficiaire) par analogie avec la manière dont les partenaires sociaux interagissent avec lui."
+    },
+    {
+      "question": "Selon l'hypothèse de continuité fonctionnelle formulée par Bruner, quels comportements pré-linguistiques préparent directement l'accès aux formes linguistiques de communication ?",
+      "options": [
+        "La permanence de l'objet, la sériation numérique et la conservation des liquides.",
+        "Le conditionnement opérant, l'écholalie passive et la répétition de syllabes isolées.",
+        "L'attention conjointe, le tour de parole (turn-taking) et le pointage impératif et déclaratif.",
+        "La lecture globale, l'écriture spontanée et la conscience phonologique explicite."
+      ],
+      "hint": "Identifiez les trois comportements communicatifs non verbaux du bébé (regard, alternance, geste du doigt).",
+      "correct_answer": "L'attention conjointe, le tour de parole (turn-taking) et le pointage impératif et déclaratif."
+    },
+    {
+      "question": "Comment Bruner définit-il un « format d'interaction » dans les échanges précoces entre l'adulte et le jeune enfant ?",
+      "options": [
+        "La durée maximale en secondes pendant laquelle un nourrisson peut maintenir son regard sur un jouet.",
+        "Une règle universelle de grammaire générative régissant la place du verbe dans les phrases déclaratives.",
+        "La structure de base d'un échange prototypique et répétitif, comme les jeux de « coucou » ou le rituel de « dire au revoir ».",
+        "Un test standardisé administré par les orthophonistes pour mesurer l'étendue du vocabulaire réceptif à 2 ans."
+      ],
+      "hint": "Pensez aux petits jeux sociaux routiniers et prévisibles pratiqués avec les bébés.",
+      "correct_answer": "La structure de base d'un échange prototypique et répétitif, comme les jeux de « coucou » ou le rituel de « dire au revoir »."
+    },
+    {
+      "question": "Dans la perspective pragmatique développementale (notamment chez Veneziano, 1999), quel est le statut de la conversation dans l'acquisition du langage ?",
+      "options": [
+        "Elle constitue uniquement la finalité ultime atteinte vers 5 ans, une fois les règles apprises isolément.",
+        "Elle ne devient un lieu d'apprentissage que lorsque l'enfant possède un stock d'au moins 500 mots.",
+        "Elle représente un obstacle à l'acquisition lexicale chez les moins de 3 ans en raison de l'asymétrie avec l'adulte.",
+        "Elle n'est pas seulement le but de l'acquisition du langage, elle est aussi le moteur même et le site où de nouvelles acquisitions ont lieu."
+      ],
+      "hint": "La conversation est-elle uniquement un résultat, ou aussi un moyen de construction ?",
+      "correct_answer": "Elle n'est pas seulement le but de l'acquisition du langage, elle est aussi le moteur même et le site où de nouvelles acquisitions ont lieu."
+    },
+    {
+      "question": "En tant qu'héritier de Vygotsky, quels types de connaissances sociales tacites l'adulte permet-il à l'enfant d'élaborer dans la « zone proximale de développement » lors des premières interactions dyadiques ?",
+      "options": [
+        "Appliquer des algorithmes statistiques sur des voix artificielles de type machine.",
+        "Initier un échange, partager son attention sur un même objet et prendre un tour de parole.",
+        "Éviter toute imitation gestuelle afin de privilégier exclusivement la dénomination d'images.",
+        "Décoder des phonèmes isolés, réciter l'alphabet et conjuguer les verbes irréguliers."
+      ],
+      "hint": "Pensez aux règles implicites de base qui permettent à deux personnes de mener un échange.",
+      "correct_answer": "Initier un échange, partager son attention sur un même objet et prendre un tour de parole."
+    },
+    {
+      "question": "Pourquoi les épisodes d'attention conjointe sont-ils considérés comme un soubassement socio-cognitif majeur pour l'acquisition du premier vocabulaire ?",
+      "options": [
+        "Ils obligent l'enfant à détourner le regard de l'objet pour se concentrer uniquement sur l'articulation labiale de l'adulte.",
+        "Ils permettent de vérifier que l'enfant a déjà acquis le principe de conservation des quantités.",
+        "Ils suppriment la nécessité pour l'adulte d'adapter son registre vocal ou sa syntaxe.",
+        "Ils aident l'enfant à identifier le référent de la production langagière de l'adulte en maximisant la correspondance entre les mots entendus et l'objet ciblé."
+      ],
+      "hint": "Comment le bébé sait-il de quel objet précis l'adulte est en train de parler ?",
+      "correct_answer": "Ils aident l'enfant à identifier le référent de la production langagière de l'adulte en maximisant la correspondance entre les mots entendus et l'objet ciblé."
+    },
+    {
+      "question": "Que montrent les travaux de Tomasello et Todd (1983) ainsi que les observations sur l'orientation précoce de l'attention entre 2 et 5 mois ?",
+      "options": [
+        "Le niveau d'attention conjointe maternelle n'a d'impact que sur l'apprentissage d'une seconde langue à l'école maternelle.",
+        "Attirer l'attention d'un bébé inattentif avant 6 mois perturbe son développement moteur et réduit son vocabulaire expressif à 2 ans.",
+        "Seules les sessions de jeu hautement structurées et dirigées par des consignes strictes permettent d'augmenter le lexique du nourrisson.",
+        "Un maintien élevé de l'attention conjointe par la mère est associé à un vocabulaire plus riche, et attirer l'attention vers un objet à 2-5 mois favorise l'exploration, le vocabulaire réceptif et les jeux symboliques en 2ème année."
+      ],
+      "hint": "Reliez le soutien attentionnel précoce de l'adulte aux progrès lexicaux et symboliques observés plus tard.",
+      "correct_answer": "Un maintien élevé de l'attention conjointe par la mère est associé à un vocabulaire plus riche, et attirer l'attention vers un objet à 2-5 mois favorise l'exploration, le vocabulaire réceptif et les jeux symboliques en 2ème année."
+    },
+    {
+      "question": "Selon Bruner, quelle posture les adultes adoptent-ils spontanément face au nouveau-né avant même l'apparition des premiers mots ?",
+      "options": [
+        "Ils utilisent un langage strictement adulte et complexe pour habituer le bébé aux structures syntaxiques finales.",
+        "Ils lui parlent immédiatement, lui prêtent la capacité de comprendre et interprètent tous ses signes (grimaces, sourires, pleurs, cris) comme ceux d'un partenaire de dialogue.",
+        "Ils ignorent les pleurs et les mimiques afin de renforcer uniquement les vocalisations ressemblant à des mots.",
+        "Ils attendent l'apparition du pointage déclaratif vers 12 mois avant d'entamer de véritables dialogues avec lui."
+      ],
+      "hint": "Selon Bruner, y a-t-il communication avant le langage ?",
+      "correct_answer": "Ils lui parlent immédiatement, lui prêtent la capacité de comprendre et interprètent tous ses signes (grimaces, sourires, pleurs, cris) comme ceux d'un partenaire de dialogue."
+    },
+    {
+      "question": "Que mettent en évidence les travaux de Gratier et Devouche (2011) sur les interactions vocales entre 8 et 12 semaines ?",
+      "options": [
+        "L'imitation vocale maternelle inhibe la prise de tour de parole chez les nourrissons de moins de 4 mois.",
+        "Seule la présentation d'images contrastées permet de déclencher les premiers gazouillis du nourrisson.",
+        "Les bébés de moins de 3 mois ne produisent aucun contour intonatif identifiable avant l'âge de 6 mois.",
+        "Les contours intonatifs produits par les bébés lors des gazouillis en face-à-face sont déjà étayés par l'imitation vocale de l'adulte, souvent la mère."
+      ],
+      "hint": "Pensez à la manière dont la mère réagit vocalement aux gazouillis d'un bébé de 2 à 3 mois.",
+      "correct_answer": "Les contours intonatifs produits par les bébés lors des gazouillis en face-à-face sont déjà étayés par l'imitation vocale de l'adulte, souvent la mère."
+    },
+    {
+      "question": "D'après Florin (1995), que développent les jeunes enfants au sein des interactions avec les adultes avant même d'échanger chacun des mots de la langue ?",
+      "options": [
+        "Ils y acquièrent la capacité de mener des monologues hors situation dès l'âge de 6 mois.",
+        "Ils y développent une grammaire universelle indépendante de toute culture particulière.",
+        "Ils y mémorisent l'orthographe conventionnelle des mots fréquents de leur langue maternelle.",
+        "Ils y apprennent les usages sociaux de la parole et la compétence à échanger selon les formes conventionnelles de l'entourage."
+      ],
+      "hint": "Quel rôle de socialisation l'interaction joue-t-elle avant même la maîtrise des mots ?",
+      "correct_answer": "Ils y apprennent les usages sociaux de la parole et la compétence à échanger selon les formes conventionnelles de l'entourage."
+    },
+    {
+      "question": "Concernant le Langage Adressé à l'Enfant (LAE ou « mamanais »), quelle affirmation décrit correctement son usage et sa durée ?",
+      "options": [
+        "Il est universel, utilisé par tous les partenaires plus âgés que le bébé, remarquable la première année mais employé pendant les 5 à 6 premières années de vie.",
+        "Il consiste à parler exclusivement avec des mots inventés (« dada », « lolo ») sans jamais employer de phrases construites.",
+        "C'est une spécificité culturelle propre aux pays francophones qui nuit à l'apprentissage de la syntaxe.",
+        "Il est exclusivement employé par les mères biologiques et disparaît dès l'apparition du premier mot vers 12 mois."
+      ],
+      "hint": "Vérifiez qui utilise ce registre et jusqu'à quel âge approximatif il est maintenu.",
+      "correct_answer": "Il est universel, utilisé par tous les partenaires plus âgés que le bébé, remarquable la première année mais employé pendant les 5 à 6 premières années de vie."
+    },
+    {
+      "question": "Parmi les caractéristiques suivantes du Langage Adressé à l'Enfant (LAE), lesquelles relèvent spécifiquement du plan segmental ?",
+      "options": [
+        "Des pauses plus fréquentes et plus longues accompagnées d'une exagération des contours intonatifs.",
+        "L'utilisation exclusive de phrases subordonnées complexes prononcées à voix basse.",
+        "Une augmentation de la hauteur de la voix, un tempo ralenti et un allongement des voyelles finales.",
+        "Une articulation soignée, un vocabulaire concret (25 à 60 mots), l'emploi de diminutifs, une syntaxe simplifiée et des reformulations."
+      ],
+      "hint": "Distinguez ce qui touche aux mots et à la syntaxe (segmental) de ce qui touche à la mélodie et au rythme (suprasegmental).",
+      "correct_answer": "Une articulation soignée, un vocabulaire concret (25 à 60 mots), l'emploi de diminutifs, une syntaxe simplifiée et des reformulations."
+    },
+    {
+      "question": "Un père lit un imagier à son fils de 14 mois en adoptant une voix plus aiguë, un débit lent, des pauses marquées entre les phrases et des courbes mélodiques très expressives. À quel niveau du LAE ces ajustements correspondent-ils ?",
+      "options": [
+        "Au plan segmental.",
+        "Au plan orthographique.",
+        "Au plan suprasegmental.",
+        "Au plan métalinguistique."
+      ],
+      "hint": "Ce qui se superpose aux segments sonores (mélodie, hauteur, rythme, pauses) porte un préfixe spécifique.",
+      "correct_answer": "Au plan suprasegmental."
+    },
+    {
+      "question": "Pourquoi l'affirmation « Le langage se développe uniquement grâce à la maturation du cerveau » est-elle scientifiquement fausse ?",
+      "options": [
+        "Parce que l'enfant naît sans aucun matériel génétique prédisposant à l'acquisition d'une langue.",
+        "Parce que la maturation cérébrale ne permet d'acquérir qu'une seule langue prédéterminée génétiquement.",
+        "Bien que le matériel génétique et un développement physiologique et moteur soient nécessaires, sa mise en œuvre dépend étroitement des relations avec l'entourage.",
+        "Parce que le développement physiologique, moteur et musculaire n'exerce aucune influence sur l'apprentissage de la parole."
+      ],
+      "hint": "Articulez le rôle des prédispositions biologiques avec celui de l'environnement social.",
+      "correct_answer": "Bien que le matériel génétique et un développement physiologique et moteur soient nécessaires, sa mise en œuvre dépend étroitement des relations avec l'entourage."
+    },
+    {
+      "question": "Lors d'un bilan, des parents s'inquiètent car leur enfant de 22 mois produit moins de mots que son cousin au même âge. Que montre l'étude de la progression langagière chez les jeunes enfants ?",
+      "options": [
+        "Les différences individuelles ne s'observent que pour le lexique, car la syntaxe se développe au même rythme chez tous.",
+        "Tous les enfants suivent exactement la même progression chronologique, faisant de l'âge le seul critère pertinent.",
+        "Le temps pour atteindre une étape charnière est variable selon les enfants, et les différences individuelles sont particulièrement marquées pour la syntaxe.",
+        "Des événements extérieurs comme la naissance d'un cadet ou l'acquisition de la propreté n'ont jamais d'incidence sur l'évolution du langage."
+      ],
+      "hint": "Pensez à la variabilité des rythmes d'acquisition et au domaine linguistique où les écarts sont les plus forts.",
+      "correct_answer": "Le temps pour atteindre une étape charnière est variable selon les enfants, et les différences individuelles sont particulièrement marquées pour la syntaxe."
+    },
+    {
+      "question": "Un enfant répète fidèlement un nouveau mot juste après l'avoir entendu de la bouche de sa tante. Pourquoi ne peut-on pas en conclure qu'il a appris et intégré ce mot ?",
+      "options": [
+        "Parce que la répétition immédiate prouve que l'enfant souffre d'un trouble développemental du langage.",
+        "Parce que l'enfant n'apprend les mots nouveaux qu'en les mémorisant dans des listes isolées sans contexte.",
+        "Parce que la compréhension d'un mot ne peut se faire que par conditionnement stimulus-réponse.",
+        "Parce que l'apprentissage est un travail actif d'hypothèses : pour être appris, un mot doit être entendu dans des contextes différents et utilisé à bon escient."
+      ],
+      "hint": "Distinguez la reproduction sonore immédiate de l'appropriation du sens et de l'usage.",
+      "correct_answer": "Parce que l'apprentissage est un travail actif d'hypothèses : pour être appris, un mot doit être entendu dans des contextes différents et utilisé à bon escient."
+    },
+    {
+      "question": "Un adulte s'adresse à un enfant de 2 ans en disant : « Tu le mets là, allez c'est toi qui fait ça » ou en utilisant uniquement des mots comme « pas bobo, va faire joujou ». Pourquoi ces deux attitudes ne favorisent-elles pas l'acquisition du langage ?",
+      "options": [
+        "L'adulte doit éviter de parler à l'enfant de moins de 3 ans tant que celui-ci ne produit pas de phrases complètes.",
+        "Un langage trop implicite manque de dénomination précise, et un langage trop « bébé » n'offre pas de modèle construit permettant à l'enfant de formuler des hypothèses.",
+        "L'adulte devrait plutôt utiliser des phrases très longues et abstraites très éloignées du niveau de compréhension de l'enfant.",
+        "Parler avec des pronoms implicites (« ça », « là ») accélère trop l'apprentissage de la syntaxe au détriment du lexique."
+      ],
+      "hint": "Rappelez-vous les conditions nécessaires pour que l'enfant puisse faire des hypothèses linguistiques dans sa zone proximale de développement.",
+      "correct_answer": "Un langage trop implicite manque de dénomination précise, et un langage trop « bébé » n'offre pas de modèle construit permettant à l'enfant de formuler des hypothèses."
+    },
+    {
+      "question": "Selon Laurence Lentin (1978/1998), quelle distinction essentielle faut-il établir entre un enfant qui « parle beaucoup » et un enfant qui « sait parler » ?",
+      "options": [
+        "Un enfant qui parle beaucoup maîtrise déjà nécessairement la syntaxe explicite, même si son discours reste inintelligible.",
+        "Un enfant qui parle beaucoup sait communiquer activement (avec regards, gestes, mimiques), mais il « sait parler » lorsqu'il maîtrise la syntaxe pour énoncer explicitement une pensée par le seul langage verbal.",
+        "Un enfant ne « sait parler » que s'il utilise simultanément les gestes et les mimiques pour remplacer les verbes.",
+        "La capacité à poser des questions-réponses simples en situation suffit à prouver la maîtrise complète du fonctionnement syntaxique."
+      ],
+      "hint": "Distinguez « savoir communiquer » (avec l'appui du contexte) de « savoir parler » (par le seul langage verbal).",
+      "correct_answer": "Un enfant qui parle beaucoup sait communiquer activement (avec regards, gestes, mimiques), mais il « sait parler » lorsqu'il maîtrise la syntaxe pour énoncer explicitement une pensée par le seul langage verbal."
+    },
+    {
+      "question": "Pourquoi posséder un stock de mots important ne suffit-il pas pour affirmer qu'un enfant sait parler ?",
+      "options": [
+        "Parce que la taille du lexique diminue naturellement lorsque l'enfant commence à construire des phrases.",
+        "Parce que les enfants n'acquièrent aucun mot avant d'avoir maîtrisé l'ensemble des règles de la grammaire.",
+        "Parce que la dénomination d'objets empêche le développement de la mémoire à long terme.",
+        "Parce que la langue n'est pas un catalogue de mots isolés et que dénommer des objets ne permet pas à soi seul de combiner des mots pour former des phrases."
+      ],
+      "hint": "Quelle différence y a-t-il entre un « catalogue » et une langue fonctionnelle ?",
+      "correct_answer": "Parce que la langue n'est pas un catalogue de mots isolés et que dénommer des objets ne permet pas à soi seul de combiner des mots pour former des phrases."
+    },
+    {
+      "question": "Lorsque deux enfants de moins de 3 ans (« deux novices ») interagissent ensemble sans la médiation d'un adulte expert, quel moyen privilégient-ils pour communiquer selon les travaux de Nadel ?",
+      "options": [
+        "L'absence totale d'interaction, car ils ne peuvent communiquer qu'en situation asymétrique avec un adulte.",
+        "L'utilisation de l'écrit et du pointage orthographique.",
+        "L'imitation, qui permet environ 60 % des interactions au cours de la troisième année.",
+        "La production de phrases déclaratives longues et explicites hors situation."
+      ],
+      "hint": "Pensez au mécanisme comportemental non verbal chiffré à 60 % des échanges entre pairs durant la 3ème année.",
+      "correct_answer": "L'imitation, qui permet environ 60 % des interactions au cours de la troisième année."
+    },
+    {
+      "question": "Concernant le diagnostic du Trouble Développemental du Langage (TDL), quel critère fondamental guide la décision clinique selon les recommandations actuelles (notamment D. Bishop, 2017) ?",
+      "options": [
+        "La conclusion de TDL dépend de la clarté du profil plutôt que d'un âge minimal strict, bien qu'elle soit difficile à justifier avant 3 ans sauf difficultés importantes de compréhension.",
+        "Un diagnostic de TDL repose obligatoirement sur un test génétique positif et ne peut jamais être posé avant l'âge de 8 ans.",
+        "La présence d'un trouble du spectre de l'autisme ou d'une déficience intellectuelle est indispensable pour confirmer un diagnostic de TDL.",
+        "Les difficultés langagières présentes avant 3 ans disparaissent toujours spontanément après 5 ans, rendant tout diagnostic inutile."
+      ],
+      "hint": "Réfléchissez au rôle respectif de l'âge minimal, de la compréhension et de la clarté du profil clinique.",
+      "correct_answer": "La conclusion de TDL dépend de la clarté du profil plutôt que d'un âge minimal strict, bien qu'elle soit difficile à justifier avant 3 ans sauf difficultés importantes de compréhension."
+    }
+  ]
+}

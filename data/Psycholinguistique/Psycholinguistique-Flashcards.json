@@ -1,0 +1,206 @@
+{
+  "title": "Psycholinguistique Flashcards",
+  "type": "flashcards",
+  "cards": [
+    {
+      "front": "En linguistique, quelle est la différence conceptuelle entre la 'langue' et la 'parole' ?",
+      "back": "La langue est un système abstrait de règles et de signes commun à une communauté, tandis que la parole est l'utilisation individuelle et orale de ce système par un sujet parlant."
+    },
+    {
+      "front": "Comment se définit la 'communication' par rapport au 'langage' ?",
+      "back": "La communication est le processus dynamique d'échange d'informations (via le langage, les gestes, la musique, etc.), alors que le langage est le moyen spécifique basé sur une activité symbolique d'unités de sens."
+    },
+    {
+      "front": "Quelles sont les deux fonctions principales du langage oral ?",
+      "back": "1. La représentation de la pensée 2. La communication interpersonnelle"
+    },
+    {
+      "front": "Au carrefour de quelles disciplines se situe la psycholinguistique ?",
+      "back": "Elle se situe à la jonction de la psychologie cognitive (étude des opérations et mécanismes mentaux) et de la linguistique (structure des langues)."
+    },
+    {
+      "front": "Quel était le postulat fondamental de la théorie béhavioriste de Skinner (années 1950) concernant l'acquisition du langage ?",
+      "back": "L'enfant acquiert le langage par imitation, conditionnement et renforcement environnemental (schéma Stimulus-Réponse)."
+    },
+    {
+      "front": "Qu'est-ce que l'argument de la 'pauvreté du stimulus' avancé par Noam Chomsky ?",
+      "back": "C'est l'idée que l'environnement linguistique de l'enfant est trop restreint et imparfait pour expliquer la rapidité et la complexité de sa production syntaxique, prouvant selon lui l'existence de capacités innées."
+    },
+    {
+      "front": "Selon l'approche innéiste de Chomsky, quel dispositif biologique permet l'acquisition des langues ?",
+      "back": "Le Dispositif d'Acquisition du Langage (LAD - Language Acquisition Device), contenant les principes d'une Grammaire Universelle."
+    },
+    {
+      "front": "Quelle est la principale limite clinique de la théorie innéiste de Chomsky ?",
+      "back": "Elle sous-estime le rôle indispensable des interactions sociales, de l'input environnemental et des variations culturelles."
+    },
+    {
+      "front": "Selon Jean Piaget, quelle est la condition préalable à l'émergence du langage chez l'enfant ?",
+      "back": "Le développement des structures cognitives de l'intelligence sensorimotrice et de la fonction sémiotique (capacité de représentation)."
+    },
+    {
+      "front": "Lors d'un bilan orthophonique constructiviste, quels pré-requis cognitifs piagétiens recherche-t-on chez le jeune enfant ?",
+      "back": "La permanence de l'objet, le jeu symbolique et la compréhension des relations de causalité."
+    },
+    {
+      "front": "Quel est le postulat central des approches interactionnistes et socio-discursives (Bruner, Vygotsky) ?",
+      "back": "Le langage est d'abord un outil social avant de devenir individuel ; on apprend à parler en interagissant avec l'entourage."
+    },
+    {
+      "front": "En psycholinguistique interactionniste, en quoi le rôle attribué à l'input linguistique diffère-t-il du modèle innéiste ?",
+      "back": "L'input n'est pas un simple déclencheur d'un savoir inné, mais la source indispensable permettant d'inférer par induction la structure de la langue."
+    },
+    {
+      "front": "Qu'entend Jérôme Bruner par le concept de 'tutorat' ou d' 'étayage' (scaffolding) ?",
+      "back": "L'adulte soutient et guide les productions et comportements de l'enfant au sein de routines partagées pour dépasser son niveau actuel de compétence."
+    },
+    {
+      "front": "Qu'est-ce qu'un 'format d'interaction' selon Jerome Bruner ?",
+      "back": "Une structure de base régulée et répétitive d'un échange quotidien (ex. jeux du 'coucou', 'faire au revoir') permettant d'anticiper les tours de parole et le sens."
+    },
+    {
+      "front": "Selon Bruner, comment l'enfant parvient-il à inférer l'ordre des mots et la syntaxe des phrases déclaratives simples ?",
+      "back": "En établissant des analogies entre les rôles d'interaction sociale (qui agit, sur quoi, pour qui) et les catégories syntaxiques (agent, action, objet, bénéficiaire)."
+    },
+    {
+      "front": "Quelle hypothèse sous-tend la pragmatique développementale de Bruner concernant les comportements pré-linguistiques ?",
+      "back": "L'existence d'une continuité fonctionnelle entre les formes pré-linguistiques de communication (pointage, attention conjointe) et le langage verbal ultérieur."
+    },
+    {
+      "front": "Pourquoi la conversation est-elle décrite par Veneziano (1999) comme le 'moteur' de l'acquisition du langage ?",
+      "back": "Parce qu'elle offre un cadre interactif en temps réel où de nouvelles formes linguistiques peuvent être co-construites et intégrées."
+    },
+    {
+      "front": "Comment se définit la compétence précoce d' 'attention conjointe' (joint attention) ?",
+      "back": "C'est la capacité de l'enfant et de l'adulte à partager simultanément un foyer d'attention visuelle ou d'intérêt vers un même objet ou événement externalisé."
+    },
+    {
+      "front": "Regardez la séquence visuelle ci-dessous. Quel mécanisme sociocognitif majeur est illustré par les étapes (c) et (d) de cette séquence ?",
+      "back": "L'initialisation de l'attention conjointe : le nourrisson cherche le regard de l'adulte pour partager son intérêt émotionnel et attentionnel envers l'objet."
+    },
+    {
+      "front": "Quel est le résultat principal mis en évidence par Tomasello et Todd (1983) concernant l'attention conjointe ?",
+      "back": "Les mères qui maintiennent des niveaux élevés d'attention conjointe avec leur enfant favorisent le développement d'un vocabulaire ultérieur plus étendu."
+    },
+    {
+      "front": "Pourquoi les épisodes d'attention conjointe facilitent-ils l'apprentissage lexical chez le nourrisson ?",
+      "back": "Ils maximisent la concordance visuelle et temporelle entre l'objet perçu par l'enfant et le mot prononcé par l'adulte à son sujet."
+    },
+    {
+      "front": "Qu'est-ce que le Langage Adressé à l'Enfant (LAE), également nommé 'mamanais' ou 'motherese' ?",
+      "back": "C'est un registre vocal et verbal spécifique, universellement adopté par l'entourage pour s'adapter au niveau de compréhension et de production du jeune enfant."
+    },
+    {
+      "front": "Citez trois caractéristiques segmentales typiques du Langage Adressé à l'Enfant (LAE).",
+      "back": "1. Articulation soignée et débit adapté 2. Vocabulaire spécifique et diminutifs (ex. 'dada') 3. Syntaxe simplifiée, répétitions et reformulations"
+    },
+    {
+      "front": "Quelles sont les modifications suprasegmentales (prosodiques) caractéristiques du Langage Adressé à l'Enfant (LAE) ?",
+      "back": "Une hauteur de voix plus élevée, une exagération des contours intonatifs, un allongement des voyelles finales et des pauses plus fréquentes et plus longues."
+    },
+    {
+      "front": "Dès 8 à 12 semaines de vie, comment l'adulte soutient-il les contours intonatifs des gazouillis du bébé ?",
+      "back": "Par l'imitation vocale et l'étayage lors des échanges dyadiques en face-à-face (Gratier & Devouche, 2011)."
+    },
+    {
+      "front": "Dans quelle mesure les théories de l'information des années 1950 ont-elles influencé les premiers travaux en psycholinguistique ?",
+      "back": "Elles concevaient la langue comme un code mécanique de transmission d'informations et l'activité verbale comme un pur découplage d'encodage et décodage, en ignorant le contexte social."
+    },
+    {
+      "front": "Dans le cadre du traitement du langage, quelle est la distinction entre étude expérimentale et étude sur corpus ?",
+      "back": "L'étude expérimentale contrôle des variables en laboratoire via des tâches standardisées, alors que l'étude sur corpus recueille et analyse des productions verbales en situation naturelle ou semi-contrainte."
+    },
+    {
+      "front": "Pourquoi la tâche de prononciation (lecture de mots à haute voix) présente-t-elle une difficulté méthodologique d'interprétation ?",
+      "back": "Parce qu'elle sollicite simultanément le système de reconnaissance visuelle de l'écrit et le système de production de la parole, rendant leur dissociation malaisée."
+    },
+    {
+      "front": "Observez le test psycholinguistique représenté ci-dessous. Quel est le nom et l'objectif de cette célèbre tâche expérimentale ?",
+      "back": "Le 'Wug Test' (Jean Berko Gleason). Il évalue la capacité de l'enfant à appliquer productivement des règles morphosyntaxiques (comme la marque du pluriel) sur de pseudo-mots."
+    },
+    {
+      "front": "Sur le plan cérébral et cognitif, quelles sont les différentes composantes impliquées dans le traitement du langage chez l'enfant ?",
+      "back": "Le traitement langagier mobilise de multiples aires spécialisées travaillant de concert : l'audition, la vision, l'imitation, la reconnaissance et la mémoire à long terme :"
+    },
+    {
+      "front": "Quel type d'installation expérimentale permet d'étudier la perception et la compréhension précoce du langage chez le nourrisson avant l'apparition de la parole ?",
+      "back": "Les dispositifs en Babylab basés sur le regard préférentiel et l'oculométrie (eye-tracking) :"
+    },
+    {
+      "front": "Quels sont les deux principaux objectifs des recueils de corpus naturalistes en recherche sur le développement langagier ?",
+      "back": "1. Un objectif exploratoire (émettre des hypothèses à partir d'observations libres) 2. Un objectif descriptif (quantifier et analyser la fréquence ou la qualité d'émergence d'une forme en contexte)"
+    },
+    {
+      "front": "Quelle différence majeure existe-t-il entre l'analyse de données audio et l'analyse de données vidéo dans les études de corpus ?",
+      "back": "L'audio se focalise sur les paramètres prosodiques et intonatifs, tandis que la vidéo permet d'intégrer le comportement non-verbal, le regard et le contexte matériel."
+    },
+    {
+      "front": "Quel biais fondamental réside dans la transcription orthographique des enregistrements d'enfants ?",
+      "back": "Elle implique nécessairement une part d'interprétation et de normalisation par le chercheur des productions phoniques de l'enfant."
+    },
+    {
+      "front": "Pourquoi la proposition 'Tous les enfants suivent exactement la même progression langagière au même âge' est-elle fausse ?",
+      "back": "Il existe une grande variabilité interindividuelle dans les rythmes d'acquisition (notamment en syntaxe) et l'âge n'est pas un critère normatif absolu."
+    },
+    {
+      "front": "Quels facteurs externes ou développementaux peuvent temporairement modifier la courbe d'évolution du langage d'un enfant ?",
+      "back": "Des acquisitions parallèles (motricité, propreté) ou des événements familiaux (naissance d'un cadet, déménagement)."
+    },
+    {
+      "front": "Pourquoi est-il erroné d'affirmer que l'apprentissage du langage repose uniquement sur l'imitation passive ?",
+      "back": "Parce que l'enfant ne reproduit pas passivement des calques : il construit activement des hypothèses sur le système linguistique à partir des régularités qu'il extrait."
+    },
+    {
+      "front": "Quelle condition est nécessaire pour qu'un mot nouveau soit véritablement 'intégré' au fonctionnement langagier de l'enfant ?",
+      "back": "Le mot doit être entendu dans des contextes variés et réutilisé spontanément et pertinemment par l'enfant dans de nouvelles situations."
+    },
+    {
+      "front": "Pourquoi le fait de parler à un enfant avec un langage 'trop bébé' (ex. 'va faire joujou, pas bobo') nuit-il à sa progression ?",
+      "back": "Un tel langage n'offre pas d'exemples de syntaxe élaborée ni de structures supérieures à celles que l'enfant maîtrise déjà, empêchant le travail d'inférence."
+    },
+    {
+      "front": "Quel est l'inconvénient d'un langage adulte excessivement implicite (ex. 'mets-le là, c'est toi qui fais ça') auprès des tout-petits ?",
+      "back": "Il prive l'enfant d'une dénomination précise des objets et des actions, limitant l'enrichissement de son lexique."
+    },
+    {
+      "front": "Comment s'applique le concept de 'Zone Proximale de Développement' (ZPD) à l'interaction linguistique adulte-enfant ?",
+      "back": "L'adulte doit proposer une forme linguistique légèrement supérieure aux compétences actuelles de l'enfant pour stimuler son apprentissage sans créer de surcharge."
+    },
+    {
+      "front": "Quelle nuance essentielle Laurence Lentin (1978) apporte-t-elle à l'affirmation 'un enfant qui parle beaucoup sait parler' ?",
+      "back": "Parler beaucoup indique une aisance communicative (gestes, mimiques), mais 'savoir parler' exige de maîtriser une syntaxe explicite permettant d'exprimer une pensée autonome hors situation."
+    },
+    {
+      "front": "Pourquoi la possession d'un vaste stock de mots isolés ne garantit-elle pas qu'un enfant 'sache parler' ?",
+      "back": "Parce que la langue n'est pas un catalogue de mots : la véritable compétence langagière réside dans l'assemblage syntaxique des mots en phrases porteuses de sens."
+    },
+    {
+      "front": "Pourquoi le bilinguisme précoce peut-il donner l'illusion d'un 'retard' de vocabulaire entre 2 et 3 ans ?",
+      "back": "Parce que le stock total de mots de l'enfant est réparti entre ses deux langues, ce qui divise le nombre de mots connus dans chacune d'elles sans réduire sa capacité globale."
+    },
+    {
+      "front": "À quel âge s'estompe généralement l'écart temporaire de vocabulaire monolingue/bilingue chez le jeune enfant ?",
+      "back": "Vers 3 à 4 ans, le rattrapage s'effectue naturellement et le bilinguisme devient un atout cognitif et linguistique."
+    },
+    {
+      "front": "Pourquoi la lecture de livres aux bébés est-elle bénéfique bien avant qu'ils ne sachent parler ?",
+      "back": "Elle sensibilise l'enfant aux contours intonatifs et prosodiques de la langue, développe l'attention conjointe et amorce la littératie précoce."
+    },
+    {
+      "front": "Selon les travaux de Jacqueline Nadel, quel est le vecteur principal permettant plus de 60 % des interactions entre enfants de moins de 3 ans ?",
+      "back": "L'imitation mutuelle immédiate des actions et des postures, qui sert de canal de communication non-verbale privilégié entre pairs novices."
+    },
+    {
+      "front": "Quelle est la différence fondamentale entre une communication 'asymétrique' et une communication 'symétrique' ?",
+      "back": "La communication asymétrique a lieu entre un expert (l'adulte) et un novice (l'enfant), tandis que la communication symétrique s'établit entre deux novices (deux jeunes enfants)."
+    },
+    {
+      "front": "Un environnement familial peu stimulant entraîne-t-il obligatoirement un trouble primaire du langage chez l'enfant ?",
+      "back": "Non. Un manque de stimulation peut engendrer un retard ou un vocabulaire plus restreint, mais n'est pas la cause directe d'un trouble structurel du langage."
+    },
+    {
+      "front": "Quelle est la différence entre un 'retard de langage' secondaire et un 'trouble spécifique/primaire' du langage ?",
+      "back": "Le retard est souvent lié à des facteurs environnementaux, articulatoires ou auditifs réversibles, alors que le trouble primaire touche directement les mécanismes intrinsèques d'acquisition."
+    }
+  ]
+}
