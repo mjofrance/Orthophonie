@@ -439,13 +439,33 @@
           "type": "html"
         },
         {
-          "title": "Psycholinguistique Flashcards",
-          "href": "./data/Psycholinguistique/Psycholinguistique-Flashcards.json",
+          "title": "Psycholinguistique Flashcards 1/3",
+          "href": "./data/Psycholinguistique/Psycholinguistique-Flashcards-1-3.json",
           "type": "flashcards"
         },
         {
-          "title": "Psycholinguistique Quiz",
-          "href": "./data/Psycholinguistique/Psycholinguistique-Quiz.json",
+          "title": "Psycholinguistique Flashcards 2/3",
+          "href": "./data/Psycholinguistique/Psycholinguistique-Flashcards-2-3.json",
+          "type": "flashcards"
+        },
+        {
+          "title": "Psycholinguistique Flashcards 3/3",
+          "href": "./data/Psycholinguistique/Psycholinguistique-Flashcards-3-3.json",
+          "type": "flashcards"
+        },
+        {
+          "title": "Psycholinguistique Quiz 1/3",
+          "href": "./data/Psycholinguistique/Psycholinguistique-Quiz-1-3.json",
+          "type": "quiz"
+        },
+        {
+          "title": "Psycholinguistique Quiz 2/3",
+          "href": "./data/Psycholinguistique/Psycholinguistique-Quiz-2-3.json",
+          "type": "quiz"
+        },
+        {
+          "title": "Psycholinguistique Quiz 3/3",
+          "href": "./data/Psycholinguistique/Psycholinguistique-Quiz-3-3.json",
           "type": "quiz"
         }
       ]

@@ -1,0 +1,314 @@
+{
+  "title": "Psycholinguistique Flashcards 2/3",
+  "type": "flashcards",
+  "cards": [
+    {
+      "front": "Au niveau sémantique du modèle à deux niveaux de représentation, comment sont organisés les concepts ?",
+      "back": "Ils sont organisés en réseaux de traits sémantiques (ex: [+animé, +domestique]) avec des liens catégoriels et fonctionnels (hyperonymes, hyponymes, co-hyponymes)."
+    },
+    {
+      "front": "Quelles informations sont stockées au niveau lexical dans le modèle à deux niveaux de représentation du langage ?",
+      "back": "Les formes phonologiques, les formes orthographiques, les représentations morphologiques (racine + affixes) et les spécifications grammaticales (genre, nombre)."
+    },
+    {
+      "front": "Pourquoi l'interface sémantique-lexicale constitue-t-elle la zone de compétition maximale lors de la sélection d'un mot ?",
+      "back": "Car elle assure la relation bidirectionnelle entre le sens et la forme, nécessitant la sélection d'un mot unique parmi plusieurs concepts apparentés activés."
+    },
+    {
+      "front": "Examinez ce schéma du modèle à deux niveaux de représentation : À quel niveau s'effectue le codage des spécifications grammaticales comme le genre (masculin/féminin) ?",
+      "back": "Au niveau des lemmes (niveau intermédiaire)."
+    },
+    {
+      "front": "Dans le mécanisme d'activation en cascade (spreading activation), comment varie l'activation des nœuds sémantiques voisins ?",
+      "back": "L'activation décroît en fonction de la distance sémantique par rapport au concept initialement activé."
+    },
+    {
+      "front": "Comment s'illustre la différence entre production et compréhension au regard du seuil d'activation lexical ?",
+      "back": "La production exige le dépassement du seuil de sélection par un item, tandis que la compréhension repose sur la reconnaissance du pattern d'activation."
+    },
+    {
+      "front": "Quel est l'effet de la fréquence lexicale sur le seuil d'activation d'un mot ?",
+      "back": "Les mots fréquents possèdent un seuil de sélection plus bas, ce qui facilite leur accès et leur sélection."
+    },
+    {
+      "front": "Quel facteur d'activation lexicale explique que les mots appris plus tôt dans la vie soient plus facilement réactivés ?",
+      "back": "L'âge d'acquisition (AoA - Age of Acquisition)."
+    },
+    {
+      "front": "Que se passerait-il lors du traitement du langage en l'absence totale de mécanismes d'inhibition ?",
+      "back": "Un chaos lexical caractérisé par la production simultanée de plusieurs mots, des confusions sémantiques permanentes et des intrusions phonologiques."
+    },
+    {
+      "front": "Quelles sont les trois grandes étapes de la production de la parole dans le modèle de Levelt (1989, 1999) ?",
+      "back": "1. Conceptualisation (message préverbal) 2. Formulation (sélection du lemme puis encodage phonologique/lexème) 3. Articulation"
+    },
+    {
+      "front": "En vous appuyant sur le modèle d'architecture de la parole de Levelt présenté ci-dessous : Quel composant traite le message préverbal pour produire une structure de surface et un plan phonétique ?",
+      "back": "Le Formulateur (via l'encodage grammatical et l'encodage phonologique)."
+    },
+    {
+      "front": "Quelle est la caractéristique principale de l'étape de Conceptualisation chez Levelt ?",
+      "back": "Elle consiste à élaborer le message préverbal et à sélectionner les concepts sans recourir encore à aucune forme linguistique."
+    },
+    {
+      "front": "Dans le modèle de Levelt, que représente la sélection du lemme lors de la formulation ?",
+      "back": "La sélection de la représentation syntaxico-sémantique d'un mot le plus activé pour résoudre la compétition entre mots reliés."
+    },
+    {
+      "front": "Quelles opérations sont réalisées lors de l'encodage phonologique (sélection du lexème) chez Levelt ?",
+      "back": "L'activation de la forme phonologique, l'assemblage des phonèmes, la syllabification et l'application des règles phonologiques."
+    },
+    {
+      "front": "Selon le modèle de Levelt, à quel niveau du système de production s'exerce l'inhibition ?",
+      "back": "L'inhibition (latérale) s'exerce au niveau des lemmes, mais il n'y a pas d'inhibition au niveau phonologique."
+    },
+    {
+      "front": "Quel est le principe fondamental du modèle d'activation interactive de Dell (1986) concernant la direction du traitement ?",
+      "back": "L'activation est bidirectionnelle (top-down de la sémantique vers la phonologie, et bottom-up de la phonologie vers la sémantique)."
+    },
+    {
+      "front": "Quels sont les trois niveaux de traitement dans le modèle d'activation interactive de Dell (1986) ?",
+      "back": "1. Niveau sémantique (traits sémantiques) 2. Niveau lexical (mots) 3. Niveau phonologique (phonèmes)"
+    },
+    {
+      "front": "Observez la représentation du modèle de Humphreys (1988) : Quels types de liens connectent les unités au sein et entre les trois niveaux de ce modèle ?",
+      "back": "Des liens excitateurs (flèches pleines) et des liens inhibiteurs (lignes pointillées)."
+    },
+    {
+      "front": "Quelle particularité temporelle distingue le modèle de Humphreys des modèles strictement sériels ?",
+      "back": "Un niveau supérieur peut être activé alors que le niveau précédent n'a pas encore achevé son propre niveau d'activation."
+    },
+    {
+      "front": "Quels sont les trois niveaux où une rupture d'inhibition lexicale peut se produire en clinique ?",
+      "back": "1. Niveau sémantique (sélection conceptuelle) 2. Niveau lemme (sélection lexicale) 3. Niveau lexème (encodage phonologique)"
+    },
+    {
+      "front": "Comment s'évalue l'interférence sémantique dans le cadre d'un bilan clinique de l'inhibition lexicale ?",
+      "back": "En mesurant la sensibilité aux distracteurs sémantiques et le temps de récupération après inhibition (ex: dénomination d'images avec distracteurs ou dénomination en blocs sémantiques)."
+    },
+    {
+      "front": "Comment se calcule la pente d'interférence lors d'une épreuve de dénomination en blocs sémantiques ?",
+      "back": "$\\frac{TR_{cycle3} - TR_{cycle1}}{TR_{cycle1}}$"
+    },
+    {
+      "front": "En quoi consiste l'épreuve de Stroop sémantique adapté en évaluation de l'inhibition lexicale ?",
+      "back": "À présenter des images d'animaux associées à des noms d'animaux écrits contradictoires, obligeant le sujet à inhiber le mot écrit pour dénommer l'image."
+    },
+    {
+      "front": "Citez deux stratégies compensatoires rééducatives visant à réduire la compétition lexicale en cas de trouble de l'inhibition.",
+      "back": "La verbalisation des changements de catégorie (\"attention, je change de catégorie\"), les pauses entre items d'une même catégorie et le recours à des supports visuels."
+    },
+    {
+      "front": "En psycholinguistique, que soutient l'hypothèse de l'innéisme et de l'autonomie de la syntaxe proposée par Chomsky ?",
+      "back": "Que le cerveau possède des règles structurelles pré-câblées (Dispositif d'Acquisition du Langage) indépendantes du sens, réfutant une acquisition uniquement basée sur l'imitation."
+    },
+    {
+      "front": "Quel est le postulat de base de la chronométrie mentale dans les méthodes comportementales en psycholinguistique ?",
+      "back": "Plus un traitement cognitif est complexe ou coûteux pour le cerveau, plus le temps de réponse est long et le taux d'erreur élevé."
+    },
+    {
+      "front": "En quoi consiste une tâche de décision lexicale ?",
+      "back": "Le sujet perçoit une suite de lettres ou de sons et doit décider le plus rapidement possible s'il s'agit d'un mot réel de la langue ou d'un pseudo-mot."
+    },
+    {
+      "front": "Qu'est-ce que l'effet d'amorçage sémantique (semantic priming) ?",
+      "back": "Le traitement d'un mot cible (ex: \"CHAT\") est plus rapide lorsqu'il est précédé d'un mot amorce relié sémantiquement (ex: \"CHIEN\") plutôt que non relié (ex: \"TABLE\")."
+    },
+    {
+      "front": "Quel outil est utilisé lors des tâches de dénomination (naming) pour mesurer la latence avant la production orale ?",
+      "back": "La clé vocale (Voice Key)."
+    },
+    {
+      "front": "En oculométrie (eye-tracking), que mesurent les saccades de régression en lecture ?",
+      "back": "Les mouvements du regard en arrière, indiquant un surcoût de traitement ou la résolution d'une ambiguïté syntaxique/sémantique dans le texte."
+    },
+    {
+      "front": "En quoi consiste le Paradigme du Monde Visuel (Visual World Paradigm) en oculométrie ?",
+      "back": "Le sujet écoute une phrase tout en regardant une scène visuelle ; on mesure la direction et la rapidité du regard pour évaluer l'anticipation syntaxique et sémantique en temps réel."
+    },
+    {
+      "front": "Que permet d'inférer l'analyse qualitative des lapsus (slips of the tongue) dans la production du langage ?",
+      "back": "Elle révèle la structure sous-jacente et l'indépendance des étapes de traitement (ex: échanger deux phonèmes prouve que l'assemblage phonologique est distinct de la sélection du mot)."
+    },
+    {
+      "front": "Quelle onde en électroencéphalographie (EEG) est spécifiquement associée à une violation sémantique ?",
+      "back": "L'onde N400."
+    },
+    {
+      "front": "Quelle onde en électroencéphalographie (EEG) est spécifiquement déclenchée par une erreur ou violation syntaxique ?",
+      "back": "L'onde P600."
+    },
+    {
+      "front": "Quel est le compromis méthodologique entre l'expérimentation et l'observation en psycholinguistique ?",
+      "back": "L'expérimentation donne des données plus précises mais moins représentatives de l'usage naturel ; l'observation donne des données plus naturelles mais moins informatives."
+    },
+    {
+      "front": "Dans la taxinomie des tâches en psycholinguistique, quelle est la différence entre une activité primaire et une activité secondaire ?",
+      "back": "L'activité primaire concerne l'usage naturel (comprendre, produire, lire, écrire), tandis que la secondaire ajoute un traitement métalinguistique (décision lexicale, détection de cible, categorisation)."
+    },
+    {
+      "front": "Examinez ce modèle d'adaptation du traitement du message verbal : Quelles étapes constituent spécifiquement le versant de la Production après la planification motrice ?",
+      "back": "L'exécution motrice."
+    },
+    {
+      "front": "Quelles sont les trois composantes fondamentales du langage oral ?",
+      "back": "1. La Forme (syntaxe, morphologie, phonologie) 2. Le Contenu (sémantique) 3. L'Utilisation (pragmatique)"
+    },
+    {
+      "front": "Quels éléments constituent le système « paralinguistique » du langage oral ?",
+      "back": "L'intonation, les pauses et le débit de la parole."
+    },
+    {
+      "front": "Consultez cette frise du développement précoce de la parole de 0 à 12 mois : Vers quel âge apparaît le babillage canonique chez le nourrisson ?",
+      "back": "Entre 5 et 7 mois (généralement étendu de 5 à 10 mois)."
+    },
+    {
+      "front": "Comment évolue la capacité de discrimination phonétique des nourrissons entre les premiers mois et la fin de la première année ?",
+      "back": "Jusqu'à 6 mois, les bébés discriminent les contrastes de toutes les langues ; entre 6 et 12 mois, ils se spécialisent dans la perception des sons de leur langue maternelle."
+    },
+    {
+      "front": "Comment les nourrissons utilisent-ils la saillance accentuelle pour segmenter la chaîne parlée ?",
+      "back": "Ils calculent le ratio entre les pics vocaliques et les périodes de bruit consonantique pour dégager la structure rythmique de leur langue."
+    },
+    {
+      "front": "À quel âge un nourrisson commence-t-il généralement à reconnaître des mots familiers en contexte, comme son prénom ?",
+      "back": "Autour de 8 mois."
+    },
+    {
+      "front": "Qu'est-ce que le babillage canonique (5 à 10 mois) ?",
+      "back": "La production répétitive d'une alternance ouverture/fermeture de la bouche formant des syllabes de type Consonne-Voyelle (ex: /bababa/)."
+    },
+    {
+      "front": "Quelle est la différence entre le babillage réduit et le babillage diversifié ?",
+      "back": "Le babillage réduit (rédupliqué) répète la même syllabe (ex: /mamama/), tandis que le babillage diversifié enchaîne des syllabes différentes (ex: /tokaba/)."
+    },
+    {
+      "front": "Observez ce graphique de l'évolution du score de vocabulaire total (DLPF Bassano) : Que traduit l'écart important entre la courbe supérieure (Moyenne + 1 é.-t.) et la courbe inférieure (Moyenne - 1 é.-t.) ?",
+      "back": "Une très grande variabilité inter-individuelle normale dans la vitesse d'accroissement du vocabulaire chez l'enfant."
+    },
+    {
+      "front": "Selon les données du DLPF, quel est le seuil critique de production verbale à 2 ans indiquant un risque de retard ou trouble du langage ?",
+      "back": "Une production de moins de 50 mots à l'âge de 24 mois."
+    },
+    {
+      "front": "Examinez le graphique de distribution des catégories lexicales du DLPF : Quelle catégorie lexicale chute drastiquement en pourcentage lorsque le vocabulaire passe de 0-50 mots à 200-300 mots ?",
+      "back": "Les items para-lexicaux (onomatopées, interjections, formules rudimentaires)."
+    },
+    {
+      "front": "Quels types de mots constituent la catégorie des items « para-lexicaux » selon Bassano ?",
+      "back": "Les éléments de communication rudimentaires ou non analysés, tels que les interjections, les onomatopées et les formules sociales."
+    },
+    {
+      "front": "Comment évolue la proportion des « Noms » chez l'enfant dès lors que son vocabulaire atteint 100 à 300 mots ?",
+      "back": "Elle augmente massivement jusqu'à représenter le pic dominant (environ 60 % du vocabulaire total)."
+    },
+    {
+      "front": "Quels types de mots entrent dans la catégorie des « Prédicats » selon la classification du DLPF ?",
+      "back": "Les verbes et les adjectifs."
+    },
+    {
+      "front": "Quelles sont les trois caractéristiques fondamentales du Trouble Développemental du Langage (TDL) ?",
+      "back": "Le trouble est de nature sévère, durable et spécifique."
+    },
+    {
+      "front": "Comment se situe le niveau d'intelligence non verbale chez un enfant présentant un TDL ?",
+      "back": "L'intelligence non verbale est normale."
+    },
+    {
+      "front": "Quel écart-type par rapport aux normes standardisées de l'âge marque habituellement le seuil de la pathologie dans le TDL ?",
+      "back": "Un score s'abaissant en deçà de -2 écarts-types."
+    },
+    {
+      "front": "Pourquoi qualifie-t-on le langage d'un enfant TDL de « déviant » ?",
+      "back": "Parce que son développement langagier ne suit pas la séquence d'étapes habituelles de l'enfant tout-venant, faute de modèle « interne » fonctionnel."
+    },
+    {
+      "front": "Sur le plan clinique, quel élément évolutif confirme le diagnostic de TDL ?",
+      "back": "La résistance persistance des déficits langagiers au temps, à l'étayage et à la rééducation."
+    },
+    {
+      "front": "Quel versant du langage écrit est quasi constamment perturbé chez les sujets TDL ?",
+      "back": "Les troubles du langage écrit (lecture et écriture) sont quasi constants."
+    },
+    {
+      "front": "Quelle prévalence selon le genre observe-t-on dans le TDL ?",
+      "back": "Les garçons sont plus fréquemment touchés que les filles."
+    },
+    {
+      "front": "Comment la rééducation orthophonique doit-elle s'adapter à la nature durable du TDL ?",
+      "back": "En cherchant à contourner continuellement les obstacles structurels tout en respectant la dynamique propre à chaque âge de la vie."
+    },
+    {
+      "front": "Qu'est-ce que l'inhibition de sélection (selection inhibition) ?",
+      "back": "Le processus cognitif qui réprime les représentations lexicales concurrentes afin d'isoler et de sélectionner le lemme adéquat."
+    },
+    {
+      "front": "Quelle est la fonction essentielle de l'inhibition de mise à jour (updating inhibition) ?",
+      "back": "Supprimer les informations lexicales obsolètes ou devenues irrelevantes dans la mémoire de travail au cours du discours."
+    },
+    {
+      "front": "Dans le modèle de Dell, que signifie la rétroaction (feedback) bottom-up ?",
+      "back": "La transmission de l'activation depuis le niveau phonologique vers le niveau lexical/sémantique, pouvant expliquer certaines erreurs de production."
+    },
+    {
+      "front": "Pourquoi les mots ayant une haute imageabilité sont-ils plus faciles à activer ?",
+      "back": "Car les mots concrets disposent de représentations sémantiques enrichies et plus faciles à ancrer que les mots abstraits."
+    },
+    {
+      "front": "Quel test évalue le ralentissement et l'accumulation d'interférence en présentant 3 cycles d'images de même catégorie sémantique ?",
+      "back": "La tâche de dénomination en blocs sémantiques."
+    },
+    {
+      "front": "Que signale un taux élevé d'erreurs de catégorie sémantique lors d'une tâche de dénomination sous distracteurs ?",
+      "back": "Un déficit spécifique des mécanismes d'inhibition de la compétition lexicale."
+    },
+    {
+      "front": "Quelle différence clé existe-t-il entre un déficit de stockage et un déficit d'accès en sémantique ?",
+      "back": "Le déficit de stockage implique une perte irrémédiable des concepts, alors que le déficit d'accès reflète une difficulté à activer/sélectionner la représentation intacte."
+    },
+    {
+      "front": "Quelle méthode comportementale consiste à faire répéter oralement des mots en temps réel au sujet dès leur audition ?",
+      "back": "La tâche de shadowing (ou tâche du perroquet)."
+    },
+    {
+      "front": "En psycholinguistique, qu meure la technique du Gating (masquage/information partielle) ?",
+      "back": "La quantité minimale d'information acoustique nécessaire au sujet pour identifier correctement un mot."
+    },
+    {
+      "front": "Qu'est-ce qu'une mesure off-line en psycholinguistique ?",
+      "back": "Une mesure de réponse recueillie après la fin de la présentation du stimulus langagier (par opposition au temps réel online)."
+    },
+    {
+      "front": "À quel âge la frontière des constituants larges (phrases/propositions) est-elle perçue par le bébé ?",
+      "back": "Autour de 6 mois."
+    },
+    {
+      "front": "À quel âge le bébé parvient-il à segmenter des frontières de syntagmes dans le flux sonore ?",
+      "back": "Autour de 8 mois."
+    },
+    {
+      "front": "Quelles consonnes et voyelles apparaissent le plus précocement dans le babillage canonique du nourrisson ?",
+      "back": "Les occlusives labiales ([b], [m]) et les voyelles centrales ([a])."
+    },
+    {
+      "front": "Quelle variabilité de vocabulaire observe-t-on entre deux enfants typiques de 24 mois ?",
+      "back": "L'écart entre les extrêmes normaux peut atteindre environ 300 mots."
+    },
+    {
+      "front": "Quel est l'écart de vocabulaire observable entre les extrêmes normaux chez l'enfant à l'âge de 36 mois ?",
+      "back": "L'écart peut atteindre jusqu'à 500 mots."
+    },
+    {
+      "front": "Les enfants les plus prolixes à 18 mois produisent en moyenne plus de 130 mots. À quel âge les enfants les moins avancés atteignent-ils ce score ?",
+      "back": "Vers 26–27 mois (soit un décalage de 8 à 9 mois)."
+    },
+    {
+      "front": "Pourquoi le TDL s'exprime-t-il différemment selon les âges du développement ?",
+      "back": "Car le trouble est structurel et persistant, obligeant l'enfant à réorganiser constamment ses stratégies compensatoires au fur et à mesure des exigences cognitives de son âge."
+    },
+    {
+      "front": "Quel rôle joue le modèle connexionniste dans la rééducation orthophonique des troubles du langage ?",
+      "back": "Il s'appuie sur la plasticité cérébrale en renforçant les associations par répétition, étayage et indices sémantiques/phonologiques."
+    }
+  ]
+}

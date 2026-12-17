@@ -1,0 +1,166 @@
+{
+  "title": "Psycholinguistique Flashcards 3/3",
+  "type": "flashcards",
+  "cards": [
+    {
+      "front": "Qu'est-ce que la mémoire sémantique ?",
+      "back": "C'est un thésaurus de connaissances générales et conceptuelles (sens des mots, savoirs sur le monde) indépendant du contexte d'apprentissage."
+    },
+    {
+      "front": "En sémantique structurale, comment définit-on un sème ?",
+      "back": "Le sème est la plus petite unité de sens pertinente qui permet de composer la signification d'un mot (lexème) et d'identifier un concept."
+    },
+    {
+      "front": "Quels sont les deux axes majeurs d'étude en sémantique ?",
+      "back": "1. La sémantique lexicale (signification des unités du lexique). 2. La sémantique de la phrase (signification des phrases assemblées)."
+    },
+    {
+      "front": "Selon la théorie de François Rastier, qu'est-ce qu'un sème inhérent ?",
+      "back": "Un trait sémantique attribué par défaut à un sémème au sein de la langue, indépendamment du contexte (ex. /motorisé/ pour « voiture »)."
+    },
+    {
+      "front": "Selon la théorie de François Rastier, qu'est-ce qu'un sème afférent ?",
+      "back": "Un trait sémantique actualisé ou ajouté temporairement par le contexte d'énonciation ou par des normes culturelles (ex. « attentif » dans « le médecin examine attentivement »)."
+    },
+    {
+      "front": "Comment le contexte peut-il agir sur un sème inhérent ?",
+      "back": "Le contexte peut l'actualiser (le confirmer) ou le virtualiser/suspendre (ex. le sème /motorisé/ est virtualisé dans « voiture à pédales »)."
+    },
+    {
+      "front": "Qu'appelle-t-on sèmes virtuels ou virtuèmes ?",
+      "back": "Ce sont des traits sémantiques associés aux usages figurés de la langue, tels que les métaphores (« cet homme est un serpent ») ou les métonymies (« boire un verre »)."
+    },
+    {
+      "front": "Dans l'analyse componentielle du sens, quelle est la différence entre un trait sémantique primitif et une spécification ?",
+      "back": "Un trait primitif est une information générale élémentaire ([+matériel], [+animé]), tandis qu'une spécification vient enrichir et préciser la description ([oiseau], [palmipède])."
+    },
+    {
+      "front": "Existe-t-il une base de données de référence exhaustive des sèmes ?",
+      "back": "Non. En linguistique structuraliste, les traits sont établis manuellement selon le corpus. En psychologie cognitive, on utilise des normes de production de traits (feature production norms) basées sur des réponses agrégées."
+    },
+    {
+      "front": "Qui sont les concepteurs originaux du modèle hiérarchique de la mémoire sémantique (1968-1969) ?",
+      "back": "Allan Collins et Ross Quillian."
+    },
+    {
+      "front": "Dans un modèle de réseau sémantique, à quoi correspondent les nœuds et les arcs ?",
+      "back": "Les nœuds représentent les concepts, objets ou événements. Les arcs (ou liens) spécifient la nature de la relation entre eux (ex. « est un », « a la propriété »)."
+    },
+    {
+      "front": "Qu'est-ce que le principe d'économie cognitive dans le modèle de Collins et Quillian ?",
+      "back": "C'est la règle selon laquelle une propriété n'est stockée qu'une seule fois, au niveau du concept le plus général (superordonné), et est héritée par les sous-concepts."
+    },
+    {
+      "front": "Dans un réseau sémantique, quel est le principe de la diffusion/propagation de l'activation ?",
+      "back": "Lorsqu'un nœud est stimulé, son niveau d'activation augmente et se propage automatiquement le long des liens vers les nœuds adjacents (ex. de « rouge-gorge » vers « oiseau » puis « animal »)."
+    },
+    {
+      "front": "Comment l'effet de distance sémantique influence-t-il le temps de vérification d'une proposition ?",
+      "back": "Plus la distance hiérarchique entre deux nœuds dans le réseau est grande, plus le temps de vérification est long (ex. valider « un canari est un animal » prend plus de temps que « un canari est un oiseau »)."
+    },
+    {
+      "front": "Dans une tâche de décision lexicale, en quoi consiste l'effet d'amorçage sémantique (Meyer & Schvaneveldt, 1971) ?",
+      "back": "Le temps de réaction pour reconnaître un mot cible (ex. LION) est plus rapide lorsqu'il est précédé d'un mot amorce relié sémantiquement (ex. TIGRE) que non relié (ex. TABLE)."
+    },
+    {
+      "front": "Qu'est-ce que le phénomène d'hyperamorçage sémantique observé dans certaines pathologies cérébrales ?",
+      "back": "C'est une augmentation paradoxale de l'effet d'amorçage pour des concepts très proches, due à la perte précoce des traits distinctifs dans un réseau sémantique dégradé."
+    },
+    {
+      "front": "Lors de la détérioration progressive du réseau sémantique, quels sèmes ou attributs sont perdus en premier ?",
+      "back": "Les attributs distinctifs sont perdus en premier, suivis des attributs communs, entraînant la disparition progressive des effets d'amorçage."
+    },
+    {
+      "front": "Dans quel ordre de performance s'effectue la dénomination selon les catégories chez les sujets (jeunes et âgés) ?",
+      "back": "Animaux > Instruments de musique > Objets non associés à une action > Actions humaines > Objets associés à une action."
+    },
+    {
+      "front": "Quel est l'objectif principal des sciences cognitives dans l'étude du langage ?",
+      "back": "Étudier scientifiquement les processus de pensée et les représentations mentales sous-jacentes au traitement et à l'utilisation du langage."
+    },
+    {
+      "front": "Quels sont les cinq niveaux de traitement qui forment le noyau (« noyau dur ») de la psycholinguistique cognitive chez l'adulte sain ?",
+      "back": "Les traitements phonologique, lexical, syntaxique, sémantique et pragmatique."
+    },
+    {
+      "front": "Quels sont les trois domaines d'étude périphériques qui entourent le noyau de la psycholinguistique ?",
+      "back": "1. L'acquisition du langage (développement) 2. La pathologie du langage 3. Les fondements biologiques et neuronaux."
+    },
+    {
+      "front": "Qu'affirme l'hypothèse modulaire de Jerry Fodor (1983) en psycholinguistique ?",
+      "back": "Les processus mentaux sont décomposables en modules ou unités de traitement autonomes et spécialisés, correspondant à des structures cérébrales distinctes."
+    },
+    {
+      "front": "Comment la conception connexionniste/interactive du cerveau s'oppose-t-elle à l'hypothèse modulaire ?",
+      "back": "Elle postule que le cerveau fonctionne comme un réseau interactif et connecté où les différentes informations sont traitées en parallèle de manière globale."
+    },
+    {
+      "front": "Quelle est l'idée clé de la Grammaire Cognitive fondée par Ronald Langacker ?",
+      "back": "La grammaire n'est pas dissociée de la sémantique : syntaxe, morphologie et lexique forment un continuum d'expressions d'une même structure symbolique."
+    },
+    {
+      "front": "En chronométrie mentale, en quoi consiste la tâche de décision lexicale ?",
+      "back": "Le participant doit déterminer aussi vite et précisément que possible si une suite de lettres présentée forme un mot réel de la langue ou un pseudo-mot."
+    },
+    {
+      "front": "Qu'est-ce qu'une tâche de dénomination (Naming) en psycholinguistique expérimentale ?",
+      "back": "Une tâche où le sujet doit lire à voix haute un mot ou nommer un objet/image présenté visuellement, la mesure étant le temps d'initiation de la parole."
+    },
+    {
+      "front": "Qu'est-ce que l'oculométrie (eye-tracking) apporte à la recherche sur le traitement du langage ?",
+      "back": "Elle permet de mesurer en temps réel les fixations et saccades oculaires durant la lecture ou l'exploration visuelle pour évaluer la charge cognitive et les réinterprétations."
+    },
+    {
+      "front": "Qu'est-ce que la coarticulation lors de la formulation du plan phonétique ?",
+      "back": "C'est l'anticipation articulatoire des sons suivants par le programme moteur (ex. les lèvres s'arrondissent dès le /k/ pour « cou », alors qu'elles s'étirent pour le /k/ de « qui »)."
+    },
+    {
+      "front": "Qu'est-ce que le syllabaire mental dans la production de la parole ?",
+      "back": "C'est un répertoire stocké en mémoire contenant les gestes moteurs pré-programmés pour les syllabes fréquentes de la langue."
+    },
+    {
+      "front": "Quels paramètres prosodiques locaux sont intégrés au programme phonétique ?",
+      "back": "La durée, l'intensité et la hauteur (fréquence fondamentale) de chaque syllabe."
+    },
+    {
+      "front": "Comment définit-on une erreur mixte dans les erreurs de parole ?",
+      "back": "C'est une erreur de substitution de mot qui présente simultanément un lien sémantique et une ressemblance phonologique avec le mot cible (ex. dire « rat » au lieu de « chat »)."
+    },
+    {
+      "front": "Qu'est-ce que l'état TOT (Tip-of-the-Tongue / Mot sur le bout de la langue) ?",
+      "back": "Un phénomène où l'accès au concept et au lemme est réussi, mais l'activation de la forme phonologique complète est temporairement insuffisante."
+    },
+    {
+      "front": "Quelle est l'incidence moyenne de l'état TOT (mot sur le bout de la langue) chez un adulte sain ?",
+      "back": "L'état TOT survient en moyenne 1 à 2 fois par semaine."
+    },
+    {
+      "front": "Dans une tâche expérimentale d'analyse du lexique, comment différencie-t-on les traits du lemme des traits sémantiques ?",
+      "back": "Les traits du lemme concernent les propriétés grammaticales et syntaxiques (genre, catégorie grammaticale), tandis que les traits sémantiques concernent le sens (perceptifs, fonctionnels)."
+    },
+    {
+      "front": "En analyse sémantique, quelle est la distinction entre un trait perceptif et un trait fonctionnel ?",
+      "back": "Un trait perceptif décrit l'apparence physique (forme, couleur, taille, texture), tandis qu'un trait fonctionnel décrit l'usage, le lieu, l'action ou la catégorie."
+    },
+    {
+      "front": "Qu'est-ce que le modèle de la Cohorte (Marslen-Wilson) modélise en psycholinguistique ?",
+      "back": "Il modélise les étapes de reconnaissance auditive des mots à mesure que le signal acoustique-phonétique est perçu dans le temps."
+    },
+    {
+      "front": "Dans la phrase « Ce politicien est un vrai renard », quel sème afférent est activé par le contexte ?",
+      "back": "Le sème afférent /rusé/ (ou /ruse/)."
+    },
+    {
+      "front": "Dans la métaphore « La ville était plongée dans une nuit de velours », quel sème afférent du mot « velours » est sollicité ?",
+      "back": "Le sème afférent /doux/ (ou /douceur/)."
+    },
+    {
+      "front": "Dans l'énoncé « Elle a un cœur de pierre », quel sème afférent est attribué au mot « pierre » ?",
+      "back": "Le sème afférent /insensible/ (ou /dur/)."
+    },
+    {
+      "front": "Quelle est la principale fonction de la théorie du prototype en psychologie cognitive de la mémoire sémantique ?",
+      "back": "Organiser les catégories autour de l'exemplaire le plus représentatif (le prototype), qui possède le plus grand nombre de traits caractéristiques de la catégorie."
+    }
+  ]
+}

@@ -1,0 +1,523 @@
+{
+  "title": "Psycholinguistique Quiz 3/3",
+  "type": "quiz",
+  "questions": [
+    {
+      "question": "Comment la mémoire sémantique se distingue-t-elle fondamentalement de la mémoire épisodique dans l'organisation des connaissances ?",
+      "options": [
+        "Elle ne contient que des règles syntaxiques permettant de construire des phrases grammaticales.",
+        "Elle constitue un thésaurus de connaissances générales indépendant du contexte d'apprentissage.",
+        "Elle enregistre uniquement la forme morphologique et phonologique des mots rencontrés.",
+        "Elle dépend directement de l'expérience personnelle et du moment précis où l'information a été encodée."
+      ],
+      "hint": "Pensez au rôle du contexte spatio-temporel dans l'accès aux connaissances générales.",
+      "correct_answer": "Elle constitue un thésaurus de connaissances générales indépendant du contexte d'apprentissage."
+    },
+    {
+      "question": "En linguistique structurale, quel parallèle établit-on entre le concept de sème et celui de phonème ?",
+      "options": [
+        "Le sème est la plus petite unité de sens pertinente, tout comme le phonème est la plus petite unité sonore distinctive.",
+        "Le sème et le phonème forment tous deux des inventaires infinis qui varient à chaque énoncé.",
+        "Le sème correspond à la prononciation d'un mot, tandis que le phonème représente son orthographe.",
+        "Le sème est toujours composé de plusieurs phonèmes qui lui donnent sa signification propre."
+      ],
+      "hint": "Réfléchissez à la notion d'unité minimale distinctive dans l'analyse structurale.",
+      "correct_answer": "Le sème est la plus petite unité de sens pertinente, tout comme le phonème est la plus petite unité sonore distinctive."
+    },
+    {
+      "question": "Quels sont les deux axes principaux selon lesquels la sémantique étudie la signification en linguistique ?",
+      "options": [
+        "L'étude de la prononciation des mots et l'analyse de leur évolution historique.",
+        "L'identification des traits acoustiques élémentaires et la mémorisation des souvenirs personnels.",
+        "La classification des règles grammaticales et l'étude des troubles pathologiques du langage.",
+        "La représentation explicite du sens des unités du lexique et celle de la signification des phrases."
+      ],
+      "hint": "Distinguez le niveau du mot isolé du niveau de l'énoncé complet.",
+      "correct_answer": "La représentation explicite du sens des unités du lexique et celle de la signification des phrases."
+    },
+    {
+      "question": "Quel est l'objectif premier de l'analyse componentielle (ou sémique) lorsqu'elle décrit un ensemble de lexèmes ?",
+      "options": [
+        "Mesurer le temps de réaction d'un individu lorsqu'il lit un mot à haute voix.",
+        "Préciser la place et la valeur des termes les uns par rapport aux autres grâce à des traits oppositifs.",
+        "Rédiger une définition exhaustive de dictionnaire pour chaque mot pris isolément.",
+        "Recenser toutes les connotations culturelles et stylistiques qu'un mot peut prendre dans un poème."
+      ],
+      "hint": "L'analyse structurale repose sur une approche dite différentielle.",
+      "correct_answer": "Préciser la place et la valeur des termes les uns par rapport aux autres grâce à des traits oppositifs."
+    },
+    {
+      "question": "Dans l'analyse sémique, quelle fonction remplit un sème générique par rapport à un sème spécifique ?",
+      "options": [
+        "Le sème générique est propre à un seul mot, tandis que le sème spécifique est partagé par toute la langue.",
+        "Le sème générique s'applique uniquement aux objets concrets, tandis que le sème spécifique décrit les concepts abstraits.",
+        "Le sème générique varie selon le contexte de la phrase, tandis que le sème spécifique reste toujours invariable.",
+        "Le sème générique caractérise toute une classe sémantique, tandis que le sème spécifique distingue les mots à l'intérieur de cette classe."
+      ],
+      "hint": "Comparez le rôle d'une étiquette de famille à celui d'un critère de différenciation interne.",
+      "correct_answer": "Le sème générique caractérise toute une classe sémantique, tandis que le sème spécifique distingue les mots à l'intérieur de cette classe."
+    },
+    {
+      "question": "Dans une matrice d'analyse sémique des noms de siège (chaise, fauteuil, tabouret, canapé, pouf), que signifie la notation « +/0 » attribuée au trait « avec bras » pour le lexème « chaise » ?",
+      "options": [
+        "Ce trait indique que la chaise est le prototype le plus représentatif de la catégorie des sièges.",
+        "Ce trait est strictement obligatoire pour qu'un objet soit appelé « chaise ».",
+        "Ce trait est non pertinent pour identifier le lexème « chaise ».",
+        "Ce trait est formellement exclu de la définition du lexème « chaise »."
+      ],
+      "hint": "Distinguez ce qui est obligatoire (+) ou exclu (0) de ce qui est indifférent.",
+      "correct_answer": "Ce trait est non pertinent pour identifier le lexème « chaise »."
+    },
+    {
+      "question": "Existe-t-il une base de données universelle et normalisée de sèmes faisant référence en linguistique structurale ?",
+      "options": [
+        "Oui, les dictionnaires électroniques génèrent automatiquement tous les sèmes à partir de l'étymologie.",
+        "Oui, un inventaire international fini de 500 sèmes primitifs a été validé par tous les linguistes.",
+        "Non, les normes de traits restent manuelles et dépendent du linguiste, du champ lexical et du corpus.",
+        "Non, car la linguistique structurale interdit d'utiliser des traits sémantiques pour décrire les mots."
+      ],
+      "hint": "Opposez la démarche manuelle du linguiste aux recueils agrégés de la psychologie cognitive.",
+      "correct_answer": "Non, les normes de traits restent manuelles et dépendent du linguiste, du champ lexical et du corpus."
+    },
+    {
+      "question": "Quelle méthode utilise la psychologie cognitive pour établir des normes de traits sémantiques (« features production norms ») ?",
+      "options": [
+        "Déduire mathématiquement les sèmes minimaux par opposition binaire dans un corpus littéraire.",
+        "Demander à des participants de lister les propriétés de concepts puis agréger leurs réponses.",
+        "Enregistrer l'activité électrique des neurones lors de l'écoute de syllabes isolées.",
+        "Classer les mots uniquement selon leur fréquence d'apparition dans la langue parlée."
+      ],
+      "hint": "Pensez à la façon dont les chercheurs recueillent des « propriétés » auprès de participants.",
+      "correct_answer": "Demander à des participants de lister les propriétés de concepts puis agréger leurs réponses."
+    },
+    {
+      "question": "Selon Lakoff et Johnson (1985), quelle limite majeure rencontre la thèse de l'autonomie du sens lors du traitement sémantique ?",
+      "options": [
+        "Le traitement de la signification hors contexte ne permet pas toujours d'accéder au sens complet d'un mot ou d'une phrase.",
+        "La syntaxe d'une phrase suffit à elle seule à déterminer le sens sans analyser les mots.",
+        "Les sèmes génériques disparaissent totalement dès qu'un mot est employé à l'oral.",
+        "Les mots changent constamment de prononciation selon l'âge du locuteur."
+      ],
+      "hint": "Interrogez-vous sur la différence entre signification hors contexte et sens complet en situation.",
+      "correct_answer": "Le traitement de la signification hors contexte ne permet pas toujours d'accéder au sens complet d'un mot ou d'une phrase."
+    },
+    {
+      "question": "Dans une représentation arborescente des traits sémantiques du mot « canard », comment distingue-t-on les traits « [+matériel] » et « [+palmipède] » ?",
+      "options": [
+        "« [+matériel] » est une information sémantique primitive, tandis que « [+palmipède] » est une spécification qui précise la description.",
+        "« [+matériel] » et « [+palmipède] » sont tous deux des traits afférents purement stylistiques.",
+        "« [+matériel] » est un trait contextuel facultatif, tandis que « [+palmipède] » est un trait primitif universel.",
+        "« [+matériel] » s'applique uniquement aux oiseaux, tandis que « [+palmipède] » s'applique à tous les animaux."
+      ],
+      "hint": "Distinguez les catégories très générales des précisions encyclopédiques.",
+      "correct_answer": "« [+matériel] » est une information sémantique primitive, tandis que « [+palmipède] » est une spécification qui précise la description."
+    },
+    {
+      "question": "Dans la sémantique interprétative de Rastier (1987), quel effet le contexte peut-il exercer sur un sème inhérent tel que /blanche/ pour le mot « neige » ?",
+      "options": [
+        "Un effet positif uniquement, permettant d'activer le sème même s'il n'appartient pas au mot.",
+        "Aucun effet, car les sèmes inhérents sont impossibles à annuler quel que soit l'énoncé.",
+        "Un effet négatif uniquement, consistant à annuler ce sème si le contexte le contredit.",
+        "Une transformation automatique du sème inhérent en sème générique."
+      ],
+      "hint": "Puisqu'un sème inhérent est déjà activé par défaut, quelle est la seule action possible du contexte ?",
+      "correct_answer": "Un effet négatif uniquement, consistant à annuler ce sème si le contexte le contredit."
+    },
+    {
+      "question": "Dans l'expression « C'est un jeune loup » (pour désigner un cadre ambitieux), comment la sémantique interprétative de Rastier explique-t-elle le mécanisme à l'œuvre ?",
+      "options": [
+        "Les sèmes afférents du mot « loup » sont annulés par l'adjectif « jeune ».",
+        "Le contexte crée un nouveau sème générique qui inclut tous les mammifères dans la catégorie des employés.",
+        "Les sèmes inhérents propres à l'animal sont neutralisés au profit de l'activation d'un sème afférent socialement normé.",
+        "Le sème inhérent /quadrupède/ est renforcé positivement par le contexte professionnel."
+      ],
+      "hint": "Observez ce qu'il advient des traits objectifs de l'animal face aux traits connotatifs.",
+      "correct_answer": "Les sèmes inhérents propres à l'animal sont neutralisés au profit de l'activation d'un sème afférent socialement normé."
+    },
+    {
+      "question": "Quelle différence terminologique sépare le « sème », le « trait sémantique » (Katz & Fodor, 1963) et la « propriété » ?",
+      "options": [
+        "Le sème désigne les noms propres, le trait sémantique désigne les verbes et la propriété désigne les adjectifs.",
+        "Il s'agit de trois synonymes stricts qui désignent exactement le même objet théorique et la même méthode.",
+        "La propriété est une unité minimale oppositive, tandis que le sème est ce qu'un patient énumère spontanément.",
+        "Le sème relève de la linguistique structurale, le trait sémantique de la représentation mentale et la propriété du recueil de données auprès de participants."
+      ],
+      "hint": "Associez chaque terme à sa discipline d'origine : linguistique, modèle cognitif ou recueil expérimental.",
+      "correct_answer": "Le sème relève de la linguistique structurale, le trait sémantique de la représentation mentale et la propriété du recueil de données auprès de participants."
+    },
+    {
+      "question": "Qu'est-ce qui caractérise le « basculement psycholinguistique » dans l'étude des traits sémantiques par rapport à l'approche du linguiste ?",
+      "options": [
+        "Le psycholinguiste abandonne l'étude du cerveau pour se concentrer uniquement sur l'économie logique du dictionnaire.",
+        "Le psycholinguiste cherche la réalité psychologique de ces traits et leur traitement en temps réel (en quelques millisecondes).",
+        "Le psycholinguiste limite son analyse aux textes littéraires écrits sans s'intéresser à la parole en temps réel.",
+        "Le psycholinguiste considère que les traits sémantiques n'ont aucune existence cognitive chez le locuteur."
+      ],
+      "hint": "Comparez l'objectif de description formelle de la langue à celui du traitement cérébral en temps réel.",
+      "correct_answer": "Le psycholinguiste cherche la réalité psychologique de ces traits et leur traitement en temps réel (en quelques millisecondes)."
+    },
+    {
+      "question": "Dans l'organisation hiérarchique de la mémoire sémantique, à quel principe répond le fait de ne stocker la propriété « a des plumes » qu'une seule fois au niveau du concept « oiseau » ?",
+      "options": [
+        "La concurrence lexicale.",
+        "La dépendance contextuelle.",
+        "L'économie cognitive.",
+        "L'amorçage sémantique."
+      ],
+      "hint": "Ce principe vise à éviter la répétition inutile des mêmes informations à chaque niveau de l'arborescence.",
+      "correct_answer": "L'économie cognitive."
+    },
+    {
+      "question": "Selon les modèles hiérarchiques de mémoire sémantique fonctionnant par inférence, pourquoi le temps de vérification de « Un canari est un animal » est-il supérieur à celui de « Un canari est un oiseau » ?",
+      "options": [
+        "Parce que la mémoire sémantique stocke uniquement la morphologie des mots et non les relations catégorielles.",
+        "Parce que l'activation doit parcourir un niveau hiérarchique supplémentaire dans l'arborescence pour relier « canari » à « animal ».",
+        "Parce que le mot « animal » est beaucoup plus rare dans la langue française que le mot « oiseau ».",
+        "Parce que « canari » est un exemple atypique d'animal qui contredit les traits définitionnels."
+      ],
+      "hint": "Visualisez le chemin parcouru le long des branches de l'arbre catégoriel.",
+      "correct_answer": "Parce que l'activation doit parcourir un niveau hiérarchique supplémentaire dans l'arborescence pour relier « canari » à « animal »."
+    },
+    {
+      "question": "Comment les modèles componentiels conçoivent-ils l'organisation des champs sémantiques en mémoire ?",
+      "options": [
+        "Comme un ensemble de micro-systèmes interdépendants où la modification d'un champ a des conséquences sur les autres.",
+        "Comme une structure figée qui ne subit jamais aucun changement au cours du temps.",
+        "Comme un réseau uniquement déterminé par l'ordre alphabétique des entrées lexicales.",
+        "Comme des listes isolées de mots qui n'entretiennent aucune relation les unes avec les autres."
+      ],
+      "hint": "Pensez à l'effet domino entre des micro-systèmes reliés.",
+      "correct_answer": "Comme un ensemble de micro-systèmes interdépendants où la modification d'un champ a des conséquences sur les autres."
+    },
+    {
+      "question": "Selon les travaux sur l'effet de l'âge sur la mémoire sémantique (Belliard, 2005), quelle affirmation décrit correctement l'évolution des performances avec le vieillissement ?",
+      "options": [
+        "L'âge est l'unique facteur qui explique les performances sémantiques, sans aucune variation entre individus.",
+        "Les sujets âgés obtiennent de meilleures performances pour les objets associés à une action que pour les animaux.",
+        "Les sujets âgés perdent totalement la capacité de constituer des catégories sémantiques.",
+        "Les différences de performance entre catégories restent identiques à celles des jeunes, mais les définitions sont moins précises et les synonymes moins exacts."
+      ],
+      "hint": "Distinguez le maintien de l'ordre des catégories de la précision qualitative des définitions.",
+      "correct_answer": "Les différences de performance entre catégories restent identiques à celles des jeunes, mais les définitions sont moins précises et les synonymes moins exacts."
+    },
+    {
+      "question": "Dans la représentation de la psychologie cognitive et expérimentale du langage, quels éléments constituent le « noyau psycholinguistique » chez l'adulte sain ?",
+      "options": [
+        "L'acquisition du langage, les pathologies aphasiques et les fondements neuronaux.",
+        "Les traitements phonologique, lexical, syntaxique, sémantique et pragmatique.",
+        "Uniquement la dimension textuelle et l'analyse du discours littéraire.",
+        "Exclusivement les traitements phonologique et acoustique à l'exclusion de la pragmatique."
+      ],
+      "hint": "Listez les niveaux d'analyse linguistique chez l'adulte sain par opposition aux domaines périphériques comme l'acquisition ou la pathologie.",
+      "correct_answer": "Les traitements phonologique, lexical, syntaxique, sémantique et pragmatique."
+    },
+    {
+      "question": "Comment la grammaire cognitive de Ronald W. Langacker envisage-t-elle le rapport entre la grammaire et la sémantique ?",
+      "options": [
+        "Les mots renvoient directement à une vérité objective du monde sans passer par des représentations mentales.",
+        "La grammaire n'est pas dissociée de la sémantique : syntaxe, morphologie et lexique expriment une même structure symbolique.",
+        "La grammaire cognitive remplace les entités par des matrices binaires de sèmes inhérents.",
+        "La syntaxe constitue un module autonome totalement indépendant du sens et des capacités motrices."
+      ],
+      "hint": "Rappelez-vous si cette théorie sépare ou unifie lexique, morphologie et syntaxe.",
+      "correct_answer": "La grammaire n'est pas dissociée de la sémantique : syntaxe, morphologie et lexique expriment une même structure symbolique."
+    },
+    {
+      "question": "Dans le modèle de la Cohorte (version initiale), à quel moment débute le processus d'accès au lexique lors de l'écoute d'un mot ?",
+      "options": [
+        "Dès la perception de la dernière syllabe du mot, par un traitement rétroactif.",
+        "Seulement lorsque le contexte syntaxique et sémantique de la phrase suivante est connu.",
+        "Dès qu'un premier morceau du flux acoustique de 150 à 200 ms (soit 2 ou 3 phonèmes) a été décodé.",
+        "Uniquement après que la totalité du mot a été prononcée et isolée de la phrase."
+      ],
+      "hint": "Pensez à la durée minimale du signal acoustique nécessaire pour activer les premiers candidats.",
+      "correct_answer": "Dès qu'un premier morceau du flux acoustique de 150 à 200 ms (soit 2 ou 3 phonèmes) a été décodé."
+    },
+    {
+      "question": "Dans le modèle de la Cohorte (version I), que se passe-t-il pour une entrée lexicale dès qu'une incompatibilité avec les phonèmes reçus est détectée ?",
+      "options": [
+        "Elle est immédiatement sélectionnée comme le mot cible par défaut.",
+        "Son niveau d'activation diminue légèrement, mais elle reste dans la cohorte jusqu'à la fin du mot.",
+        "Elle revient à son état de repos et disparaît définitivement de la liste des candidats actifs.",
+        "Elle envoie un signal inhibiteur aux autres mots pour bloquer la suite du décodage acoustique."
+      ],
+      "hint": "Rappelez-vous le fonctionnement en « tout ou rien » de la première version de ce modèle.",
+      "correct_answer": "Elle revient à son état de repos et disparaît définitivement de la liste des candidats actifs."
+    },
+    {
+      "question": "Dans le modèle de la Cohorte, comment définit-on le « point d'unicité » d'un mot ?",
+      "options": [
+        "Le tout premier phonème prononcé qui déclenche l'activation de la cohorte initiale.",
+        "Le phonème final qui permet d'accorder le mot en genre et en nombre.",
+        "Le phonème à partir duquel le mot diverge de tous les autres candidats lexicaux de la cohorte.",
+        "Le moment exact où le locuteur marque une pause silencieuse après la fin du mot."
+      ],
+      "hint": "Ce moment correspond à la réduction de la cohorte à un seul et unique candidat.",
+      "correct_answer": "Le phonème à partir duquel le mot diverge de tous les autres candidats lexicaux de la cohorte."
+    },
+    {
+      "question": "Quelle prédiction le modèle de la Cohorte formule-t-il concernant un mot dont le point d'unicité apparaît très tôt (par exemple dès le 3e phonème) ?",
+      "options": [
+        "Les informations sémantiques seront bloquées jusqu'à ce que le dernier phonème soit prononcé.",
+        "Le mot est reconnu avant d'avoir été entièrement entendu et son genre peut être déduit rapidement.",
+        "Le mot ne pourra pas être reconnu s'il est suivi immédiatement par un autre mot.",
+        "Le temps de réponse sera plus long car il reste encore beaucoup de phonèmes à écouter."
+      ],
+      "hint": "Reliez la précocité du point d'unicité à la vitesse d'accès aux propriétés du mot.",
+      "correct_answer": "Le mot est reconnu avant d'avoir été entièrement entendu et son genre peut être déduit rapidement."
+    },
+    {
+      "question": "Pourquoi le mot « cerf » (/sɛʁ/) constitue-t-il une difficulté théorique pour le modèle initial de la Cohorte ?",
+      "options": [
+        "Parce qu'il s'agit d'un mot rare qui n'entre jamais dans aucune cohorte initiale.",
+        "Parce qu'il possède plusieurs homophones qui activent des sèmes afférents contradictoires.",
+        "Parce qu'il commence par une consonne fricative impossible à décoder en 200 ms.",
+        "Parce qu'il est enchâssé dans d'autres mots plus longs (« serpe », « serpent ») et ne possède donc pas de point d'unicité avant sa fin."
+      ],
+      "hint": "Comparez la suite phonémique de « cerf » à celle de « serpe » et « serpent ».",
+      "correct_answer": "Parce qu'il est enchâssé dans d'autres mots plus longs (« serpe », « serpent ») et ne possède donc pas de point d'unicité avant sa fin."
+    },
+    {
+      "question": "Quelle limite expérimentale du modèle initial de la Cohorte est illustrée par la non-reconnaissance d'un mot mal prononcé au début, comme « shigarette » au lieu de « cigarette » ?",
+      "options": [
+        "Le mot cible reste trop longtemps activé et empêche la reconnaissance de la phrase suivante.",
+        "Le système confond immédiatement le mot avec un synonyme sémantique.",
+        "Le mot cible est exclu dès le départ et ne fait pas partie de la cohorte initiale.",
+        "Le point d'unicité se déplace artificiellement vers la première syllabe."
+      ],
+      "hint": "Que se passe-t-il si la première entrée phonémique ne correspond pas exactement à la forme du mot cible ?",
+      "correct_answer": "Le mot cible est exclu dès le départ et ne fait pas partie de la cohorte initiale."
+    },
+    {
+      "question": "Quelle modification principale Marslen-Wilson (1987) apporte-t-il dans la version II du modèle de la Cohorte pour résoudre le problème des déviations minimales ?",
+      "options": [
+        "La concordance phonémique devient graduelle : une déviation mineure diminue l'activation du candidat sans l'exclure de la cohorte.",
+        "Les candidats lexicaux sont désormais sélectionnés uniquement grâce à des indices visuels.",
+        "Le système attend systématiquement la fin de la phrase avant d'activer le moindre candidat lexical.",
+        "Une couche de traits sémantiques est ajoutée avant le décodage des premiers phonèmes."
+      ],
+      "hint": "Opposez la notion de gradation d'activation à celle d'exclusion binaire (tout ou rien).",
+      "correct_answer": "La concordance phonémique devient graduelle : une déviation mineure diminue l'activation du candidat sans l'exclure de la cohorte."
+    },
+    {
+      "question": "Quel inconvénient majeur découle de la modification introduite dans le modèle de la Cohorte version II ?",
+      "options": [
+        "La notion de point d'unicité perd son sens car des candidats présentant une discordance tardive peuvent rester activés.",
+        "Aucun mot mal prononcé ne peut plus jamais être reconnu par l'auditeur.",
+        "Le modèle ne s'applique plus qu'à la lecture de mots écrits et non à la parole.",
+        "La cohorte initiale ne peut plus contenir plus de deux candidats simultanément."
+      ],
+      "hint": "Réfléchissez à ce qu'il advient du critère permettant d'isoler un seul candidat lorsque les mots ne sont plus éliminés.",
+      "correct_answer": "La notion de point d'unicité perd son sens car des candidats présentant une discordance tardive peuvent rester activés."
+    },
+    {
+      "question": "Quelle est l'organisation hiérarchique des trois couches d'unités dans le modèle informatique TRACE (McClelland & Elman, 1986) ?",
+      "options": [
+        "Détecteurs de phonèmes, puis détecteurs de mots, puis couche des sèmes afférents.",
+        "Syllabes globales, puis morphèmes lexicaux, puis traits articulatoires.",
+        "Traits élémentaires, puis détecteurs de phonèmes, puis détecteurs de mots.",
+        "Traits sémantiques, puis syntaxe de la phrase, puis forme phonologique des mots."
+      ],
+      "hint": "Partez de l'unité acoustique la plus petite pour remonter jusqu'à l'unité lexicale.",
+      "correct_answer": "Traits élémentaires, puis détecteurs de phonèmes, puis détecteurs de mots."
+    },
+    {
+      "question": "Dans le modèle TRACE, comment un détecteur de mot réagit-il lorsqu'il reçoit un signal provenant d'un phonème qui ne fait pas partie de sa forme phonologique ?",
+      "options": [
+        "Ce signal exerce un effet inhibiteur qui diminue le niveau d'activation du détecteur de mot.",
+        "Ce signal supprime définitivement le détecteur de mot de la mémoire à long terme.",
+        "Ce signal est ignoré et laisse le niveau d'activation du mot strictement inchangé.",
+        "Ce signal active automatiquement un synonyme sémantique proche du mot attendu."
+      ],
+      "hint": "Rappelez-vous les deux types de connexions d'inspiration neuronale dans ce modèle.",
+      "correct_answer": "Ce signal exerce un effet inhibiteur qui diminue le niveau d'activation du détecteur de mot."
+    },
+    {
+      "question": "Qu'est-ce que l'« interactivité » (ou feedback) dans le modèle TRACE ?",
+      "options": [
+        "La compétition entre deux mots qui commencent par la même syllabe.",
+        "La capacité du modèle à dialoguer oralement avec un interlocuteur humain.",
+        "L'influence en retour du niveau lexical (mots) sur le niveau pré-lexical (phonèmes).",
+        "Le transfert d'activation entre la mémoire épisodique et la mémoire sémantique."
+      ],
+      "hint": "Pensez au sens descendant (« top-down ») de la circulation de l'activation entre deux couches.",
+      "correct_answer": "L'influence en retour du niveau lexical (mots) sur le niveau pré-lexical (phonèmes)."
+    },
+    {
+      "question": "Quelle limite importante caractérise le modèle TRACE vis-à-vis de la compréhension du langage ?",
+      "options": [
+        "Il ne fonctionne que si les mots sont isolés et jamais en parole continue.",
+        "Il est incapable de traiter les relations de compétition entre mots.",
+        "Il ne comporte pas de niveau sémantique.",
+        "Il interdit toute influence des connaissances lexicales sur la détection des phonèmes."
+      ],
+      "hint": "Vérifiez si la couche la plus haute de TRACE atteint le niveau du sens.",
+      "correct_answer": "Il ne comporte pas de niveau sémantique."
+    },
+    {
+      "question": "Dans l'expérience du « monde visuel » d'Allopenna et al. (1998), pourquoi associe-t-on à la cible « beaker » (flacon) les distracteurs « beetle » (scarabée), « speaker » (baffle) et « carriage » (poussette) ?",
+      "options": [
+        "Pour tester la concurrence lexicale à la fois sur les premiers phonèmes (cohorte) et sur les derniers phonèmes (rime).",
+        "Pour provoquer un effet d'amorçage sémantique entre des objets appartenant au même champ lexical.",
+        "Pour vérifier si les participants âgés nomment les animaux plus vite que les objets.",
+        "Pour mesurer l'effet de typicalité entre des objets naturels et des objets manufacturés."
+      ],
+      "hint": "Observez les ressemblances sonores entre « beaker », « beetle » et « speaker ».",
+      "correct_answer": "Pour tester la concurrence lexicale à la fois sur les premiers phonèmes (cohorte) et sur les derniers phonèmes (rime)."
+    },
+    {
+      "question": "Sur le plan expérimental, quel résultat sur les temps de réaction (TR) remet en cause le modèle classique des traits nécessaires et suffisants pour la catégorie OISEAU ?",
+      "options": [
+        "L'autruche est validée plus rapidement que le rouge-gorge ou le moineau.",
+        "Tous les oiseaux, qu'ils volent ou non, obtiennent exactement le même temps de validation.",
+        "Le TR pour valider « Un moineau est un oiseau » est plus court que pour « Une autruche est un oiseau », et « Une chauve-souris est un oiseau » génère un TR très long avec des erreurs.",
+        "Le TR pour rejeter « Une chauve-souris est un oiseau » est instantané et sans aucune erreur."
+      ],
+      "hint": "Comparez la vitesse de validation d'un exemplaire typique à celle d'un exemplaire atypique.",
+      "correct_answer": "Le TR pour valider « Un moineau est un oiseau » est plus court que pour « Une autruche est un oiseau », et « Une chauve-souris est un oiseau » génère un TR très long avec des erreurs."
+    },
+    {
+      "question": "Dans le modèle de comparaison de traits de Smith, Shoben et Rips (1974), quelle distinction fondamentale sépare les traits définitionnels des traits caractéristiques ?",
+      "options": [
+        "Les traits définitionnels varient selon la culture, tandis que les traits caractéristiques sont universels.",
+        "Les traits définitionnels sont perçus uniquement à l'étape 1, alors que les traits caractéristiques ne sont vérifiés qu'à l'étape 2.",
+        "Les traits définitionnels sont indispensables pour appartenir à la catégorie, alors que les traits caractéristiques sont fréquents mais non obligatoires.",
+        "Les traits définitionnels ne s'appliquent qu'aux objets fabriqués et les traits caractéristiques qu'aux animaux."
+      ],
+      "hint": "Pensez à la différence entre ce qui est obligatoire et ce qui est simplement typique.",
+      "correct_answer": "Les traits définitionnels sont indispensables pour appartenir à la catégorie, alors que les traits caractéristiques sont fréquents mais non obligatoires."
+    },
+    {
+      "question": "Dans le modèle de comparaison de traits, pourquoi la validation de « Une pomme est un fruit » ou le rejet de « Un marteau est un fruit » sont-ils très rapides ?",
+      "options": [
+        "Parce que ni la pomme ni le marteau ne possèdent de traits définitionnels en mémoire.",
+        "Parce que la similitude globale à l'étape 1 est très élevée ou très faible, ce qui rend l'étape 2 inutile.",
+        "Parce que le marteau et la pomme partagent de nombreux traits caractéristiques communs.",
+        "Parce que le système saute directement à l'étape 2 sans passer par la comparaison globale."
+      ],
+      "hint": "Examinez les deux seuils de décision à l'issue de l'étape 1.",
+      "correct_answer": "Parce que la similitude globale à l'étape 1 est très élevée ou très faible, ce qui rend l'étape 2 inutile."
+    },
+    {
+      "question": "Dans le modèle de comparaison de traits, dans quelle situation le système doit-il obligatoirement passer à l'étape 2 (comparaison restreinte) ?",
+      "options": [
+        "Chaque fois que l'exemplaire cumule un maximum de traits caractéristiques de la catégorie.",
+        "Uniquement lorsque la phrase proposée est manifestement fausse, comme « Une chaise est un oiseau ».",
+        "Lorsque la similitude globale à l'étape 1 est intermédiaire, comme pour « Une tomate est un fruit » ou « Une carotte est un fruit ».",
+        "Uniquement lorsque le participant ne connaît pas le sens du mot sujet."
+      ],
+      "hint": "Pensez aux cas où les traits caractéristiques trompent ou manquent à l'appel.",
+      "correct_answer": "Lorsque la similitude globale à l'étape 1 est intermédiaire, comme pour « Une tomate est un fruit » ou « Une carotte est un fruit »."
+    },
+    {
+      "question": "Quelle est la principale limite théorique reprochée au modèle de comparaison de traits de Smith, Shoben et Rips ?",
+      "options": [
+        "Le fait qu'il ne comporte qu'une seule étape de traitement pour toutes les phrases.",
+        "Le fait qu'il prédit que « Une tomate est un fruit » sera rejeté comme faux.",
+        "Son incapacité à expliquer pourquoi un membre typique est validé plus vite qu'un membre atypique.",
+        "L'impossibilité d'établir une frontière stricte et empiriquement incontestable entre traits définitionnels et traits caractéristiques."
+      ],
+      "hint": "Interrogez-vous sur la solidité de la frontière entre les deux catégories de traits du modèle.",
+      "correct_answer": "L'impossibilité d'établir une frontière stricte et empiriquement incontestable entre traits définitionnels et traits caractéristiques."
+    },
+    {
+      "question": "En quoi le modèle de réseau en diffusion de l'activation de Collins et Loftus (1975) se distingue-t-il des premiers modèles en réseaux hiérarchiques ?",
+      "options": [
+        "Il supprime totalement les nœuds représentant les concepts pour ne garder que des phonèmes.",
+        "Il abandonne l'organisation strictement hiérarchique au profit d'une organisation associative pondérée par la distance sémantique.",
+        "Il impose un temps de parcours identique quelle que soit la distance entre deux nœuds.",
+        "Il interdit toute propagation de l'activation d'un concept vers ses propriétés."
+      ],
+      "hint": "Observez le rôle de la « distance sémantique » par rapport à la hiérarchie stricte.",
+      "correct_answer": "Il abandonne l'organisation strictement hiérarchique au profit d'une organisation associative pondérée par la distance sémantique."
+    },
+    {
+      "question": "Parmi les relations suivantes intégrées au réseau de Collins et Loftus (1975), laquelle illustre une « relation négative occasionnelle » ?",
+      "options": [
+        "« Un animal a de la peau. »",
+        "« La baleine n'est pas un poisson. »",
+        "« Le golden retriever est un chien. »",
+        "« Un chien ne peut pas voler. »"
+      ],
+      "hint": "Distinguez l'exclusion d'une catégorie trompeuse d'une simple incapacité physique.",
+      "correct_answer": "« La baleine n'est pas un poisson. »"
+    },
+    {
+      "question": "Dans le modèle de Collins et Loftus (1975), quel mécanisme permet de vérifier si deux concepts présentés dans une phrase entretiennent une relation ?",
+      "options": [
+        "Le système compare deux listes de traits définitionnels sans jamais activer les concepts voisins.",
+        "L'activation se diffuse simultanément à partir des deux nœuds à travers le réseau jusqu'à leur mise en relation.",
+        "L'activation part toujours du sommet le plus abstrait de la hiérarchie pour descendre vers le concept spécifique.",
+        "Le premier concept inhibe totalement le second jusqu'à ce qu'un phonème de contrôle soit entendu."
+      ],
+      "hint": "Imaginez deux ondes qui se propagent l'une vers l'autre dans un réseau.",
+      "correct_answer": "L'activation se diffuse simultanément à partir des deux nœuds à travers le réseau jusqu'à leur mise en relation."
+    },
+    {
+      "question": "Dans une tâche de décision lexicale testant l'amorçage sémantique, pourquoi la cible « beurre » est-elle reconnue en environ 600 ms après « pain », contre environ 900 ms après « docteur » ?",
+      "options": [
+        "Le mot « pain » est plus court que le mot « docteur », ce qui laisse plus de temps pour lire le mot suivant.",
+        "Le mot « docteur » partage trop de phonèmes avec le non-mot « beunne », ce qui crée une confusion auditive.",
+        "Les participants doivent épeler « docteur » à voix haute avant de pouvoir lire « beurre ».",
+        "L'amorce « pain » est liée sémantiquement à « beurre » et pré-active son nœud par diffusion de l'activation."
+      ],
+      "hint": "Reliez la facilitation temporelle à la proximité des concepts dans le réseau sémantique.",
+      "correct_answer": "L'amorce « pain » est liée sémantiquement à « beurre » et pré-active son nœud par diffusion de l'activation."
+    },
+    {
+      "question": "Selon le modèle prototypique de Rosch (1978), selon quels deux principes fondamentaux les catégories naturelles sont-elles organisées ?",
+      "options": [
+        "Les sèmes inhérents et les sèmes afférents.",
+        "L'économie cognitive et l'inhibition latérale.",
+        "La typicalité et le niveau d'abstraction.",
+        "Le point d'unicité et la concordance graduelle."
+      ],
+      "hint": "Pensez à la représentativité d'un exemplaire et à la hauteur dans la hiérarchie conceptuelle.",
+      "correct_answer": "La typicalité et le niveau d'abstraction."
+    },
+    {
+      "question": "Dans la théorie du prototype (Rosch), quelle propriété caractérise un item perçu comme très typique de sa catégorie ?",
+      "options": [
+        "Il partage autant d'attributs avec les catégories voisines qu'avec sa propre catégorie.",
+        "Il ne possède aucun attribut commun avec les autres membres, ce qui le rend unique.",
+        "Il possède un plus grand nombre d'attributs communs avec les autres membres de sa catégorie et moins avec ceux des autres catégories.",
+        "Il est toujours le mot le plus abstrait de la hiérarchie conceptuelle."
+      ],
+      "hint": "Réfléchissez au double critère d'attributs partagés à l'intérieur et à l'extérieur de la catégorie.",
+      "correct_answer": "Il possède un plus grand nombre d'attributs communs avec les autres membres de sa catégorie et moins avec ceux des autres catégories."
+    },
+    {
+      "question": "Que prédit l'« effet de concrétude » lors de la récupération des mots en mémoire sémantique ?",
+      "options": [
+        "Les mots concrets perdent leurs traits définitionnels avec le vieillissement normal.",
+        "Les mots abstraits génèrent plus d'amorçage sémantique que les mots concrets.",
+        "Les mots abstraits sont toujours reconnus avant leur point d'unicité phonémique.",
+        "Les mots renvoyant à quelque chose de concret sont plus faciles à récupérer que les mots à fort critère d'abstraction."
+      ],
+      "hint": "Comparez la facilité d'accès en mémoire d'un objet tangible à celle d'une notion abstraite.",
+      "correct_answer": "Les mots renvoyant à quelque chose de concret sont plus faciles à récupérer que les mots à fort critère d'abstraction."
+    },
+    {
+      "question": "Selon la synthèse entre le modèle de comparaison de traits et le modèle de Collins et Loftus (1975), comment les traits partagés interviennent-ils dans le réseau ?",
+      "options": [
+        "Ils permettent de mesurer la proximité sémantique qui pondère les liens entre les nœuds du réseau.",
+        "Ils empêchent toute diffusion de l'activation entre deux concepts appartenant à la même catégorie.",
+        "Ils obligent le réseau à revenir à une hiérarchie stricte où aucune propriété n'est partagée.",
+        "Ils servent uniquement à éliminer les mots mal prononcés dès les 150 premières millisecondes."
+      ],
+      "hint": "Faites le lien entre le recouvrement des traits et la force des connexions entre nœuds.",
+      "correct_answer": "Ils permettent de mesurer la proximité sémantique qui pondère les liens entre les nœuds du réseau."
+    },
+    {
+      "question": "Dans la représentation d'un mot comme « canard » en traits sémantiques, comment obtient-on chaque sens spécifique d'un lexème polysémique ?",
+      "options": [
+        "Chaque sens est stocké dans la mémoire épisodique sous forme de souvenir personnel isolé.",
+        "Tous les sens d'un mot sont fusionnés en un seul sème générique indivisible.",
+        "Chaque sens est déterminé uniquement par le premier phonème du mot lors de son articulation.",
+        "Chaque sens correspond à la somme des traits qui constituent un parcours spécifique sur l'arbre sémantique."
+      ],
+      "hint": "Visualisez la manière dont on sélectionne une signification particulière en suivant des branches.",
+      "correct_answer": "Chaque sens correspond à la somme des traits qui constituent un parcours spécifique sur l'arbre sémantique."
+    }
+  ]
+}

@@ -1,0 +1,501 @@
+{
+  "title": "Psycholinguistique Quiz 2/3",
+  "type": "quiz",
+  "questions": [
+    {
+      "question": "Dans le modèle à deux niveaux de représentation lexicale, quel élément relève spécifiquement du niveau sémantique plutôt que du niveau lexical ?",
+      "options": [
+        "La séquence de phonèmes permettant la réalisation sonore du mot.",
+        "Les liens hiérarchiques d'hyperonymie et de co-hyponymie entre concepts apparentés.",
+        "La décomposition morphologique d'un mot en racine et affixes.",
+        "Les spécifications grammaticales telles que le genre et le nombre."
+      ],
+      "hint": "Distinguez ce qui relève du sens et de l'organisation conceptuelle de ce qui concerne la forme et les propriétés grammaticales du mot.",
+      "correct_answer": "Les liens hiérarchiques d'hyperonymie et de co-hyponymie entre concepts apparentés."
+    },
+    {
+      "question": "Lors d'une tâche d'accès au lexique, un patient reconnaît systématiquement plus vite des mots appris durant la petite enfance que des mots appris à l'âge adulte, à fréquence d'usage égale. Quel facteur modulant l'activation lexicale explique ce phénomène ?",
+      "options": [
+        "L'âge d'acquisition (AoA), qui confère un meilleur ancrage aux items précoces.",
+        "L'imageabilité, qui avantage les mots concrets par rapport aux mots abstraits.",
+        "La récence d'utilisation, qui abaisse temporairement le seuil d'activation.",
+        "La fréquence lexicale, qui diminue le seuil d'activation des items courants."
+      ],
+      "hint": "Pensez au paramètre temporel lié au développement de l'individu plutôt qu'à l'exposition récente ou à la nature concrète du mot.",
+      "correct_answer": "L'âge d'acquisition (AoA), qui confère un meilleur ancrage aux items précoces."
+    },
+    {
+      "question": "Que provoquerait une défaillance totale des mécanismes d'inhibition lors de la production lexicale ?",
+      "options": [
+        "Un mutisme complet dû à l'impossibilité d'activer le moindre trait sémantique.",
+        "Une accélération du débit de parole accompagnée d'une amélioration de la précision lexicale.",
+        "Une perte exclusive des règles syntaxiques avec préservation intacte de la fluidité verbale.",
+        "Un chaos lexical marqué par l'activation simultanée de plusieurs mots, des confusions sémantiques et des intrusions phonologiques."
+      ],
+      "hint": "Imaginez ce qui se passe lorsque tous les mots apparentés restent activés au même niveau au moment de parler.",
+      "correct_answer": "Un chaos lexical marqué par l'activation simultanée de plusieurs mots, des confusions sémantiques et des intrusions phonologiques."
+    },
+    {
+      "question": "Un locuteur souhaite nommer l'image d'un chien et doit activement « faire taire » les représentations co-activées de « chat » et « loup » pendant le processus de choix du mot. Quel type d'inhibition et quel mécanisme sont à l'œuvre ?",
+      "options": [
+        "L'inhibition proactive, agissant par amorçage négatif après la production.",
+        "L'inhibition résiduelle, empêchant l'activation initiale des traits sémantiques.",
+        "L'inhibition rétroactive, qui supprime les phonèmes avant l'encodage grammatical.",
+        "L'inhibition de sélection, opérant par inhibition latérale entre candidats."
+      ],
+      "hint": "Concentrez-vous sur le moment exact où le mécanisme intervient : pendant la compétition entre candidats.",
+      "correct_answer": "L'inhibition de sélection, opérant par inhibition latérale entre candidats."
+    },
+    {
+      "question": "Pourquoi observe-t-on un effet d'interférence sémantique lorsqu'un individu doit dénommer successivement plusieurs items appartenant à la même catégorie ?",
+      "options": [
+        "À cause de l'absence totale d'activation au niveau des traits sémantiques lors du premier essai.",
+        "En raison d'une facilitation phonologique excessive entre les mots de la même catégorie.",
+        "Parce que l'inhibition proactive bloque définitivement l'accès à la catégorie entière.",
+        "À cause de l'inhibition résiduelle qui maintient les concurrents inhibés après une sélection précédente."
+      ],
+      "hint": "Réfléchissez à ce qu'il advient des mots concurrents une fois qu'une première cible a été sélectionnée.",
+      "correct_answer": "À cause de l'inhibition résiduelle qui maintient les concurrents inhibés après une sélection précédente."
+    },
+    {
+      "question": "Quelle fonction remplit l'inhibition proactive dans le traitement lexical ?",
+      "options": [
+        "Elle convertit le message pré-verbal en structure de surface grammaticale.",
+        "Elle renforce l'activation des co-hyponymes afin d'enrichir le champ lexical.",
+        "Elle efface la trace phonologique d'un mot juste après son articulation.",
+        "Elle assure un filtrage attentionnel en amont pour prévenir l'activation d'informations non pertinentes."
+      ],
+      "hint": "Le terme « proactive » indique une action préventive avant l'étape critique de compétition.",
+      "correct_answer": "Elle assure un filtrage attentionnel en amont pour prévenir l'activation d'informations non pertinentes."
+    },
+    {
+      "question": "Dans le modèle de production de la parole de Levelt, comment s'articule le rôle de l'inhibition entre le niveau des lemmes et le niveau phonologique ?",
+      "options": [
+        "L'inhibition latérale est absente au niveau des lemmes et opère exclusivement entre les phonèmes.",
+        "L'inhibition s'applique uniquement dans le conceptualisateur avant la création du message pré-verbal.",
+        "Une inhibition latérale existe au niveau des lemmes, mais il n'y a pas d'inhibition au niveau phonologique en raison d'une activation en cascade.",
+        "Une inhibition bidirectionnelle forte bloque toute activation en cascade vers le lexème."
+      ],
+      "hint": "Comparez le fonctionnement du niveau des lemmes et celui de l'encodage phonologique dans cette architecture.",
+      "correct_answer": "Une inhibition latérale existe au niveau des lemmes, mais il n'y a pas d'inhibition au niveau phonologique en raison d'une activation en cascade."
+    },
+    {
+      "question": "Dans le modèle d'activation interactive de Dell (1986), comment s'explique le fait qu'un lapsus produise un mot réel plutôt qu'un non-mot (biais lexical) ?",
+      "options": [
+        "Par l'inhibition des nœuds situés à des niveaux différents du réseau.",
+        "Par l'absence totale de connexions entre les niveaux sémantique, lexical et phonologique.",
+        "Par l'activation bidirectionnelle qui permet un retour (feedback) du niveau phonologique vers le niveau lexical.",
+        "Par une règle strictement discrète qui interdit au niveau phonologique de s'activer avant la sélection du lemme."
+      ],
+      "hint": "Pensez à la direction dans laquelle circule l'activation entre les phonèmes et les mots dans un modèle interactif.",
+      "correct_answer": "Par l'activation bidirectionnelle qui permet un retour (feedback) du niveau phonologique vers le niveau lexical."
+    },
+    {
+      "question": "Dans le modèle de Dell (1986), quelle est la règle régissant les liens excitateurs et inhibiteurs au sein du réseau ?",
+      "options": [
+        "L'auto-inhibition intervient avant la sélection pour bloquer l'activation des traits sémantiques.",
+        "Tous les liens sont exclusivement excitateurs, y compris après la sélection d'un mot cible.",
+        "La facilitation s'opère entre niveaux différents et l'inhibition s'exerce entre nœuds du même niveau, complétée par une auto-inhibition après sélection.",
+        "L'inhibition s'exerce entre niveaux différents et la facilitation uniquement entre nœuds du même niveau."
+      ],
+      "hint": "Distinguez les interactions verticales (entre étages) des interactions horizontales (au sein d'un même étage).",
+      "correct_answer": "La facilitation s'opère entre niveaux différents et l'inhibition s'exerce entre nœuds du même niveau, complétée par une auto-inhibition après sélection."
+    },
+    {
+      "question": "Quelle caractéristique distingue particulièrement le modèle computationnel WEAVER++ (Roelofs, 1997) des modèles interactifs ?",
+      "options": [
+        "Une activation en cascade continue accompagnée d'une forte rétroaction phonologique vers les concepts.",
+        "L'absence de niveau des morphèmes entre les lemmes et les phonèmes.",
+        "Une inhibition latérale massive entre tous les niveaux de traitement, y compris les programmes moteurs.",
+        "Une sélection en deux étapes strictement discrètes avec une inhibition minimale."
+      ],
+      "hint": "Rappelez-vous l'aspect le plus controversé de ce modèle concernant le rôle de l'inhibition et le découpage des étapes.",
+      "correct_answer": "Une sélection en deux étapes strictement discrètes avec une inhibition minimale."
+    },
+    {
+      "question": "Selon les prédictions testables du modèle WEAVER++, dans quelle condition observe-t-on une facilitation phonologique lors de la dénomination d'images ?",
+      "options": [
+        "Dès qu'un seul phonème est partagé en position finale, indépendamment de la longueur du mot.",
+        "Systématiquement lorsque les deux mots appartiennent à la même catégorie sémantique.",
+        "Jamais, car le modèle interdit tout effet de fréquence ou de similarité formelle.",
+        "Uniquement lorsque le chevauchement phonologique entre la cible et le distracteur est important."
+      ],
+      "hint": "Ce modèle pose une condition quantitative sur la ressemblance sonore nécessaire pour observer une aide à la dénomination.",
+      "correct_answer": "Uniquement lorsque le chevauchement phonologique entre la cible et le distracteur est important."
+    },
+    {
+      "question": "Dans le modèle de Humphreys (1988), quelle propriété caractérise le passage de l'information entre les niveaux structural, sémantique et phonologique ?",
+      "options": [
+        "Chaque niveau doit atteindre 100 % d'activation et être totalement sélectionné avant d'activer le suivant.",
+        "Les représentations phonologiques renvoient en permanence des rétroactions vers la description structurale.",
+        "Un niveau peut commencer à être activé avant que le niveau précédent ne soit complètement activé, sans rétroaction prévue.",
+        "Seuls des liens excitateurs relient la description structurale et les représentations sémantiques."
+      ],
+      "hint": "Vérifiez deux points clés de ce modèle : le caractère continu (en cascade) de l'activation et l'absence de retour en arrière.",
+      "correct_answer": "Un niveau peut commencer à être activé avant que le niveau précédent ne soit complètement activé, sans rétroaction prévue."
+    },
+    {
+      "question": "Lors d'une épreuve de blocking cyclique en dénomination, un patient présente des temps de réponse (TR) globalement augmentés mais un patron d'interférence sémantique normal entre blocs homogènes et hétérogènes. Quelle atteinte est la plus probable ?",
+      "options": [
+        "Une anomie d'origine sémantique.",
+        "Une aphasie dynamique avec persévérations catégorielles sévères.",
+        "Un déficit de l'inhibition proactive en mémoire épisodique.",
+        "Une anomie d'origine phonologique."
+      ],
+      "hint": "Comparez le profil d'une atteinte du sens (sensible à l'homogénéité catégorielle) à celui d'une atteinte de la forme sonore.",
+      "correct_answer": "Une anomie d'origine phonologique."
+    },
+    {
+      "question": "Quel profil clinique associe spécifiquement des persévérations catégorielles à un trouble de l'inhibition lexicale ?",
+      "options": [
+        "Le bégaiement développemental isolé.",
+        "L'apraxie bucco-faciale isolée.",
+        "L'aphasie dynamique.",
+        "La dyslexie phonologique pure sans trouble oral."
+      ],
+      "hint": "Parmi les pathologies neurologiques du langage associées aux troubles de l'inhibition, identifiez celle marquée par la répétition de catégories.",
+      "correct_answer": "L'aphasie dynamique."
+    },
+    {
+      "question": "Quelle stratégie compensatoire permet à un patient présentant un déficit d'inhibition lexicale de réduire la compétition entre items d'une même catégorie ?",
+      "options": [
+        "Accélérer au maximum le rythme de dénomination pour devancer l'activation des distracteurs.",
+        "Supprimer tout support visuel afin de forcer le traitement purement sémantique.",
+        "Regrouper tous les mots de la même catégorie sans aucune pause ni transition.",
+        "Introduire des pauses entre les items de même catégorie et verbaliser les changements de catégorie."
+      ],
+      "hint": "Pensez aux moyens de laisser retomber l'activation des concurrents ou d'expliciter le cadre attentionnel.",
+      "correct_answer": "Introduire des pauses entre les items de même catégorie et verbaliser les changements de catégorie."
+    },
+    {
+      "question": "Dans une batterie d'évaluation de l'inhibition lexicale, quel est le principal objectif de l'identification du niveau de rupture ?",
+      "options": [
+        "Vérifier l'intégrité de l'audition tonale avant tout bilan orthophonique.",
+        "Déterminer si le dysfonctionnement se situe au niveau sémantique, au niveau du lemme ou au niveau du lexème.",
+        "Mesurer uniquement la vitesse d'exécution motrice de l'articulateur périphérique.",
+        "Évaluer la capacité du patient à réciter l'alphabet sans tenir compte du sens."
+      ],
+      "hint": "Reprenez les trois étages classiques du traitement lexical : le sens, le mot abstrait et la forme sonore.",
+      "correct_answer": "Déterminer si le dysfonctionnement se situe au niveau sémantique, au niveau du lemme ou au niveau du lexème."
+    },
+    {
+      "question": "Lors d'un test de fluence verbale alternée (animaux / fruits pendant 2 minutes), quel indicateur de cotation signale le plus directement un déficit d'inhibition ?",
+      "options": [
+        "La longueur syllabique moyenne des noms de fruits produits.",
+        "L'ordre alphabétique des mots énoncés au sein de chaque catégorie.",
+        "Le pourcentage d'erreurs de catégorie (intrusions catégorielles) et le nombre de persévérations.",
+        "La hauteur fondamentale de la voix du patient durant les deux minutes."
+      ],
+      "hint": "Quelles erreurs surviennent lorsqu'on échoue à bloquer la catégorie qu'on vient d'utiliser ou un mot déjà dit ?",
+      "correct_answer": "Le pourcentage d'erreurs de catégorie (intrusions catégorielles) et le nombre de persévérations."
+    },
+    {
+      "question": "Dans le test de dénomination en blocs sémantiques (3 catégories $\\times$ 6 items sur 3 cycles), comment calcule-t-on la pente d'interférence ?",
+      "options": [
+        "$\\frac{\\text{TR}_{\\text{cycle 1}} - \\text{TR}_{\\text{cycle 3}}}{\\text{TR}_{\\text{cycle 3}}}$",
+        "$\\text{TR}_{\\text{cycle 1}} + \\text{TR}_{\\text{cycle 2}} + \\text{TR}_{\\text{cycle 3}}$",
+        "$\\frac{\\text{Nombre d'erreurs}_{\\text{cycle 3}}}{\\text{TR}_{\\text{cycle 2}}}$",
+        "$\\frac{\\text{TR}_{\\text{cycle 3}} - \\text{TR}_{\\text{cycle 1}}}{\\text{TR}_{\\text{cycle 1}}}$"
+      ],
+      "hint": "Il s'agit d'un taux d'évolution relatif entre le dernier cycle et le premier cycle, divisé par le temps de départ.",
+      "correct_answer": "$\\frac{\\text{TR}_{\\text{cycle 3}} - \\text{TR}_{\\text{cycle 1}}}{\\text{TR}_{\\text{cycle 1}}}$"
+    },
+    {
+      "question": "Quel est le principe de la condition incongruente dans le test du Stroop sémantique adapté ?",
+      "options": [
+        "Le sujet doit associer l'image d'un animal avec le nom exact de ce même animal écrit en dessous.",
+        "Le sujet doit compter le nombre de syllabes du mot écrit sans regarder l'image.",
+        "Le sujet doit nommer l'image d'un animal tout en ignorant le nom écrit d'un autre animal.",
+        "Le sujet doit lire à voix haute le mot écrit sur une carte de couleur différente."
+      ],
+      "hint": "Adaptez le conflit entre deux informations (visuelle et écrite) au domaine des animaux.",
+      "correct_answer": "Le sujet doit nommer l'image d'un animal tout en ignorant le nom écrit d'un autre animal."
+    },
+    {
+      "question": "Quelle tâche expérimentale classique évalue spécifiquement la résistance à l'interférence proactive ?",
+      "options": [
+        "La copie d'une figure géométrique complexe en temps libre.",
+        "La répétition immédiate d'une liste de non-mots sans lien sémantique.",
+        "Le rappel successif de listes de mots apprises présentant une similarité sémantique.",
+        "La détection d'un signal sonore pur sur un fond silencieux."
+      ],
+      "hint": "Pensez à une épreuve de mémoire dans laquelle des apprentissages anciens viennent gêner un rappel plus récent.",
+      "correct_answer": "Le rappel successif de listes de mots apprises présentant une similarité sémantique."
+    },
+    {
+      "question": "Selon la conceptualisation du contrôle inhibiteur par Diamond (2013), quelle affirmation est exacte ?",
+      "options": [
+        "C'est un processus coûteux (« effortful ») lié à la mémoire de travail (updating) qui comprend le contrôle de l'interférence et le contrôle des réponses comportementales.",
+        "Il se limite exclusivement au contrôle moteur des réponses comportementales sans lien avec les émotions ou les souvenirs.",
+        "Il empêche toute mise à jour de la mémoire de travail afin de figer l'information initiale.",
+        "C'est un réflexe automatique et sans coût cognitif qui fonctionne indépendamment de la mémoire de travail."
+      ],
+      "hint": "Rappelez-vous les deux grands volets de ce contrôle et son lien fonctionnel avec le maintien du but.",
+      "correct_answer": "C'est un processus coûteux (« effortful ») lié à la mémoire de travail (updating) qui comprend le contrôle de l'interférence et le contrôle des réponses comportementales."
+    },
+    {
+      "question": "Que montrent les travaux d'Engle, Conway, Tuholski et Shisler (1995) lorsque des sujets doivent retenir un nombre croissant de mots durant une tâche d'amorçage négatif ?",
+      "options": [
+        "Les performances restent strictement identiques quel que soit le nombre de mots mémorisés.",
+        "Les performances d'inhibition diminuent à mesure que la charge en mémoire de travail augmente.",
+        "Seule la mémoire motrice est affectée, sans aucun impact sur l'amorçage négatif.",
+        "L'effet d'amorçage négatif s'amplifie linéairement grâce à la surcharge cognitive."
+      ],
+      "hint": "Si l'inhibition est un processus coûteux, que se passe-t-il lorsqu'on occupe simultanément la mémoire de travail ?",
+      "correct_answer": "Les performances d'inhibition diminuent à mesure que la charge en mémoire de travail augmente."
+    },
+    {
+      "question": "Selon la classification de l'inhibition proposée par Harnishfelger (1995), quelles sont les trois dimensions permettant de catégoriser un processus inhibiteur ?",
+      "options": [
+        "La modalité visuelle, la modalité auditive et la modalité tactile.",
+        "L'intentionnalité, l'implication motrice versus cognitive, et l'entrée ou non en mémoire de travail.",
+        "Le niveau structural, le niveau sémantique et le niveau phonologique.",
+        "La fréquence lexicale, l'âge d'acquisition et la valence émotionnelle."
+      ],
+      "hint": "Pensez au degré de conscience/volonté, au domaine d'action (corps vs pensée) et au rapport avec l'espace de travail mnésique.",
+      "correct_answer": "L'intentionnalité, l'implication motrice versus cognitive, et l'entrée ou non en mémoire de travail."
+    },
+    {
+      "question": "Quel est l'objet central de la psycholinguistique cognitive lorsqu'elle étudie le langage ?",
+      "options": [
+        "Établir des normes prescriptives de bonne rédaction littéraire.",
+        "Étudier le langage sous l'angle des processus mentaux, en relation avec d'autres capacités cognitives comme la perception visuelle et le contrôle moteur.",
+        "Décrire exclusivement l'évolution historique des langues mortes sans référence au cerveau.",
+        "Prouver que la capacité de langage est totalement indépendante de toute autre activité humaine."
+      ],
+      "hint": "Reliez les faits linguistiques au fonctionnement psychique général et aux autres fonctions cognitives.",
+      "correct_answer": "Étudier le langage sous l'angle des processus mentaux, en relation avec d'autres capacités cognitives comme la perception visuelle et le contrôle moteur."
+    },
+    {
+      "question": "Que révèle l'étude de la mémoire des phrases entendues sur la distinction entre forme et contenu ?",
+      "options": [
+        "La formulation littérale exacte d'une phrase est rapidement oubliée, tandis que son sens est conservé durablement.",
+        "Ni la forme littérale ni le sens ne peuvent être retenus au-delà de l'empan auditif immédiat.",
+        "La suite exacte des mots est conservée pendant des années alors que le sens disparaît en quelques secondes.",
+        "Seules les phrases grammaticalement incorrectes voient leur sens conservé en mémoire."
+      ],
+      "hint": "Comparez la durée de rétention des mots exacts à celle de l'idée générale d'un énoncé.",
+      "correct_answer": "La formulation littérale exacte d'une phrase est rapidement oubliée, tandis que son sens est conservé durablement."
+    },
+    {
+      "question": "En orthophonie, quel est l'intérêt clinique de tester la récursivité syntaxique (par exemple en allongeant une phrase sans simples énumérations) ?",
+      "options": [
+        "Évaluer la capacité du patient à imiter des bruits environnementaux par conditionnement.",
+        "Mesurer uniquement la capacité pulmonaire nécessaire pour lire un texte long à voix haute.",
+        "Tester la reconnaissance visuelle des visages en l'absence de tout support verbal.",
+        "Vérifier si le patient a perdu le sens des mots (sémantique) ou l'accès aux règles structurelles (syntaxe)."
+      ],
+      "hint": "Appuyez-vous sur le concept d'autonomie de la syntaxe par rapport au sens lexical.",
+      "correct_answer": "Vérifier si le patient a perdu le sens des mots (sémantique) ou l'accès aux règles structurelles (syntaxe)."
+    },
+    {
+      "question": "Comment le courant béhavioriste (Watson, Skinner) concevait-il l'acquisition du langage ?",
+      "options": [
+        "Comme un phénomène purement biologique indépendant de toute interaction avec l'entourage.",
+        "Comme un système modulaire informatique composé de mémoires tampons et de lemmes.",
+        "Comme un comportement observable acquis par imitation, conditionnement et renforcement positif, en considérant le cerveau comme une « boîte noire ».",
+        "Comme le déploiement d'un Dispositif d'Acquisition du Langage inné et pré-câblé."
+      ],
+      "hint": "Rappelez-vous la métaphore utilisée par ce courant pour désigner le cerveau et les mécanismes d'apprentissage externes.",
+      "correct_answer": "Comme un comportement observable acquis par imitation, conditionnement et renforcement positif, en considérant le cerveau comme une « boîte noire »."
+    },
+    {
+      "question": "Quelle analogie fondamentale fonde le courant cognitiviste en psycholinguistique (Miller, Neisser, Fodor) ?",
+      "options": [
+        "Le cerveau humain est comparé à un système de traitement de l'information analogue à un ordinateur.",
+        "La pensée est réduite à une vibration acoustique périphérique des cordes vocales.",
+        "Le langage est assimilé à un réflexe salivaire conditionné sans représentation interne.",
+        "L'esprit humain fonctionne sans aucune étape de stockage ni de rétrocontrôle."
+      ],
+      "hint": "Pensez à la machine devenue la référence pour modéliser le traitement de l'information dans les années 1950-1980.",
+      "correct_answer": "Le cerveau humain est comparé à un système de traitement de l'information analogue à un ordinateur."
+    },
+    {
+      "question": "Sur quelle hypothèse repose la chronométrie mentale dans les tâches de décision lexicale ?",
+      "options": [
+        "L'effet d'amorçage sémantique ralentit la reconnaissance d'un mot lorsqu'il est précédé d'un mot de sens proche.",
+        "Plus un traitement cognitif est complexe ou coûteux pour le cerveau, plus le temps de réponse est long et le taux d'erreur élevé.",
+        "Un traitement cognitif complexe produit des réponses plus rapides car il mobilise davantage de neurones.",
+        "Le temps de réponse dépend uniquement de la vitesse de frappe manuelle et non de la fréquence ou de la voisinance orthographique."
+      ],
+      "hint": "Reliez le coût d'une opération mentale à la durée nécessaire pour appuyer sur le bouton de réponse.",
+      "correct_answer": "Plus un traitement cognitif est complexe ou coûteux pour le cerveau, plus le temps de réponse est long et le taux d'erreur élevé."
+    },
+    {
+      "question": "Que permet de mesurer spécifiquement le Paradigme du Monde Visuel (Visual World Paradigm) en oculométrie ?",
+      "options": [
+        "La capacité mnésique à rappeler une liste de mots trente minutes après sa présentation.",
+        "L'activité électrique globale du cortex moteur lors de la prononciation de phonèmes.",
+        "Uniquement les saccades de régression effectuées après la lecture complète d'un paragraphe.",
+        "L'anticipation syntaxique et sémantique en temps réel lors de la compréhension d'une phrase."
+      ],
+      "hint": "Pensez à ce que révèle le mouvement des yeux vers un objet avant que le locuteur n'ait fini sa phrase.",
+      "correct_answer": "L'anticipation syntaxique et sémantique en temps réel lors de la compréhension d'une phrase."
+    },
+    {
+      "question": "Que démontre l'observation d'un lapsus échangeant deux phonèmes (contrepèterie involontaire) dans l'analyse de corpus ?",
+      "options": [
+        "Que l'assemblage phonologique constitue une étape distincte dans l'architecture de production du langage.",
+        "Que le locuteur souffre nécessairement d'un déficit auditif périphérique.",
+        "Que la syntaxe et la sémantique sont fusionnées en un seul bloc indissociable.",
+        "Que les mots sont stockés uniquement sous forme d'images visuelles indivisibles."
+      ],
+      "hint": "Si une petite brique sonore peut changer de place toute seule, qu'est-ce que cela prouve sur la façon dont le mot est construit ?",
+      "correct_answer": "Que l'assemblage phonologique constitue une étape distincte dans l'architecture de production du langage."
+    },
+    {
+      "question": "Dans la taxinomie des tâches en psycholinguistique, à quoi correspondent respectivement le « gating » et le « masquage » ?",
+      "options": [
+        "Le gating est une activité primaire de lecture et le masquage une activité secondaire de shadowing.",
+        "Le gating fournit une information partielle et le masquage fournit une information déformée.",
+        "Le gating ne s'applique qu'à la modalité tactile et le masquage qu'à la modalité multimodale.",
+        "Le gating mesure l'EEG et le masquage mesure les mouvements oculaires."
+      ],
+      "hint": "Distinguez le fait de ne donner qu'un morceau d'un mot du fait de brouiller ou recouvrir ce mot.",
+      "correct_answer": "Le gating fournit une information partielle et le masquage fournit une information déformée."
+    },
+    {
+      "question": "Quel avantage spécifique l'électroencéphalographie (EEG) offre-t-elle par rapport à l'imagerie cérébrale fonctionnelle classique dans l'étude du langage ?",
+      "options": [
+        "Elle empêche le sujet de comprendre le sens des mots pendant l'enregistrement.",
+        "Elle indique uniquement la structure anatomique statique des cordes vocales.",
+        "Elle remplace totalement les tâches comportementales pour mesurer les erreurs lexicales.",
+        "Elle permet de suivre la temporalité précise et la diffusion du traitement cortical."
+      ],
+      "hint": "Pensez à la différence entre savoir « où » cela se passe et savoir « quand » et à quelle vitesse cela se propage.",
+      "correct_answer": "Elle permet de suivre la temporalité précise et la diffusion du traitement cortical."
+    },
+    {
+      "question": "Comment s'articulent la psycholinguistique et la linguistique dans la pratique orthophonique ?",
+      "options": [
+        "On évalue uniquement par des tests moteurs et on rééduque sans jamais recourir à la répétition ni à l'étayage.",
+        "On utilise la linguistique uniquement pour la rééducation et le béhaviorisme uniquement pour le diagnostic anatomique.",
+        "On évalue selon un modèle cognitif, on rééduque en s'appuyant sur la plasticité et des boucles connexionnistes/comportementales, et on conceptualise la langue via la linguistique.",
+        "On ignore les modèles cognitifs car la plasticité cérébrale rend inutile l'identification du maillon endommagé."
+      ],
+      "hint": "Associez chaque discipline (modèle cognitif, plasticité/boucles d'apprentissage, linguistique) à son rôle : évaluer, rééduquer ou conceptualiser.",
+      "correct_answer": "On évalue selon un modèle cognitif, on rééduque en s'appuyant sur la plasticité et des boucles connexionnistes/comportementales, et on conceptualise la langue via la linguistique."
+    },
+    {
+      "question": "Que démontre l'étude de Kitamura, Guellaï et Kim (2014) utilisant des affichages en points et lignes de visages parlants (« point-line displays ») chez le nourrisson ?",
+      "options": [
+        "Les enfants de 8 mois et même les nouveau-nés extraient des informations prosodiques de la voix et de la cinématique de la tête et du visage, même lorsque le son est filtré passe-bas à $400\\text{ Hz}$.",
+        "La séparation en mouvements rigides (tête) et non-rigides (traits du visage) améliore systématiquement la vitesse et la précision de l'appariement.",
+        "Le filtrage passe-bas à $400\\text{ Hz}$ supprime toute capacité des nourrissons à reconnaître le visage correspondant.",
+        "Les nouveau-nés sont incapables d'apparier un signal auditif et un signal visuel avant l'apparition du babillage canonique à 7 mois."
+      ],
+      "hint": "Pensez à la capacité précoce d'appariement intermodal basée sur la prosodie visuelle et acoustique.",
+      "correct_answer": "Les enfants de 8 mois et même les nouveau-nés extraient des informations prosodiques de la voix et de la cinématique de la tête et du visage, même lorsque le son est filtré passe-bas à $400\\text{ Hz}$."
+    },
+    {
+      "question": "Quel lien existe-t-il entre une bonne audition précoce et l'acquisition des règles phonotactiques de la langue ?",
+      "options": [
+        "L'audition n'intervient qu'après l'âge de 3 ans, une fois les règles phonotactiques acquises visuellement.",
+        "Le développement du langage repose sur un module auditif totalement isolé des facteurs cognitifs et environnementaux.",
+        "Les règles phonotactiques sont uniquement apprises par la lecture des lèvres sans apport du flux sonore.",
+        "Une bonne audition garantit des capacités optimales d'extraction des régularités d'événements liés au flux sonore."
+      ],
+      "hint": "Reliez la qualité de la réception sonore à la capacité statistique de repérer quelles suites de sons reviennent dans la langue.",
+      "correct_answer": "Une bonne audition garantit des capacités optimales d'extraction des régularités d'événements liés au flux sonore."
+    },
+    {
+      "question": "Dans la modélisation du langage oral en trois composantes (Forme, Contenu, Utilisation), quels domaines relèvent de la « Forme » ?",
+      "options": [
+        "La pragmatique, les règles d'échanges et les intentions de communication.",
+        "Uniquement la proxémique, les gestes et les contacts oculaires.",
+        "La syntaxe, la morphologie et la phonologie.",
+        "La sémantique, le vocabulaire et le sens des mots."
+      ],
+      "hint": "Distinguez l'enveloppe structurale des énoncés (Forme) de leur signification (Contenu) et de leur emploi en contexte (Utilisation).",
+      "correct_answer": "La syntaxe, la morphologie et la phonologie."
+    },
+    {
+      "question": "Comment évoluent respectivement la perception et la production de la parole au cours de la première année de vie (0 à 12 mois) ?",
+      "options": [
+        "Le babillage canonique apparaît dès la naissance et disparaît totalement à 6 mois avant la production de sons vocaliques.",
+        "Les enfants ne perçoivent que les sons de leur langue maternelle dès la naissance, puis apprennent à discriminer les langues étrangères vers 10 mois.",
+        "La production des premiers mots précède dès 3 mois la capacité à discriminer les contrastes phonétiques.",
+        "La perception passe d'une discrimination universelle des contrastes phonétiques à une spécialisation pour la langue spécifique vers 6 mois, tandis que la production évolue des sons non-linguistiques vers le babillage canonique puis la spécialisation vers 10 mois."
+      ],
+      "hint": "Notez le passage du « citoyen du monde » au spécialiste de la langue maternelle, d'abord en écoute puis en production.",
+      "correct_answer": "La perception passe d'une discrimination universelle des contrastes phonétiques à une spécialisation pour la langue spécifique vers 6 mois, tandis que la production évolue des sons non-linguistiques vers le babillage canonique puis la spécialisation vers 10 mois."
+    },
+    {
+      "question": "Quelle exception notable existe concernant la structure syllabique universelle du babillage canonique ?",
+      "options": [
+        "Bien que le babillage canonique soit généralement structuré en syllabes Consonne-Voyelle (CV), les bébés Yorubas produisent majoritairement des structures Voyelle-Consonne (VC).",
+        "Les bébés francophones ne produisent aucun babillage canonique avant l'apparition des énoncés à deux termes.",
+        "Les enfants atteints de troubles de la communication produisent un babillage canonique plus précoce que les enfants typiques.",
+        "Le babillage canonique est uniquement composé de groupes de trois consonnes consécutives dans les langues européennes."
+      ],
+      "hint": "Pensez à la structure syllabique habituelle (CV) et à la population de nourrissons qui inverse cet ordre.",
+      "correct_answer": "Bien que le babillage canonique soit généralement structuré en syllabes Consonne-Voyelle (CV), les bébés Yorubas produisent majoritairement des structures Voyelle-Consonne (VC)."
+    },
+    {
+      "question": "Quelle caractéristique décrit fidèlement la phase d'« explosion lexicale » chez le jeune enfant ?",
+      "options": [
+        "Elle s'accompagne d'une disparition du décalage entre la production et la compréhension.",
+        "Elle se produit obligatoirement chez 100 % des enfants exactement à l'âge de 12 mois.",
+        "Elle survient vers 18–24 mois avec une acquisition massive pouvant atteindre 1 mot par heure d'éveil, mais elle ne s'observe pas chez tous les enfants et reste rare en cas de trouble du langage.",
+        "Elle est particulièrement amplifiée et précoce chez les enfants présentant un trouble du développement du langage."
+      ],
+      "hint": "Rappelez-vous la tranche d'âge (18–24 mois) et les nuances importantes concernant son caractère non systématique.",
+      "correct_answer": "Elle survient vers 18–24 mois avec une acquisition massive pouvant atteindre 1 mot par heure d'éveil, mais elle ne s'observe pas chez tous les enfants et reste rare en cas de trouble du langage."
+    },
+    {
+      "question": "Que postule l'hypothèse de la « masse lexicale critique » (Bassano ; Bates et al.) concernant les relations entre lexique et grammaire ?",
+      "options": [
+        "Le lexique et la grammaire évoluent de façon strictement synchrone sans aucun décalage temporel.",
+        "Il existe des moments critiques dans l'accroissement de la production lexicale qui précèdent, avec un décalage temporel, l'essor du processus de grammaticalisation.",
+        "Une fois le seuil de 50 mots atteint, l'enfant cesse d'acquérir de nouveaux noms pour se consacrer uniquement aux verbes.",
+        "La grammaticalisation apparaît avant les premiers mots et déclenche ensuite l'acquisition du vocabulaire."
+      ],
+      "hint": "Réfléchissez à l'ordre chronologique entre l'accumulation de mots et le démarrage de la syntaxe/grammaire.",
+      "correct_answer": "Il existe des moments critiques dans l'accroissement de la production lexicale qui précèdent, avec un décalage temporel, l'essor du processus de grammaticalisation."
+    },
+    {
+      "question": "Comment compte-t-on le nombre de morphèmes et le nombre de mots pour l'énoncé enfantin « Font dodo » (Camille, 2 ans 4 mois) dans le calcul de la Longueur Moyenne d'Énoncé (LME) ?",
+      "options": [
+        "2 morphèmes et 3 mots.",
+        "2 morphèmes et 2 mots, car la terminaison verbale ne compte jamais comme morphème.",
+        "4 morphèmes et 4 mots.",
+        "3 morphèmes (/verbe/ + /ont 3e personne pluriel/ + /dodo/) et 2 mots."
+      ],
+      "hint": "Décomposez le verbe conjugué en son radical et sa marque grammaticale de personne/nombre.",
+      "correct_answer": "3 morphèmes (/verbe/ + /ont 3e personne pluriel/ + /dodo/) et 2 mots."
+    },
+    {
+      "question": "Jusqu'à quel âge environ la Longueur Moyenne d'Énoncé (LME) présente-t-elle une bonne corrélation avec l'âge chronologique de l'enfant ?",
+      "options": [
+        "Uniquement entre 6 et 12 mois, pendant la période préverbale.",
+        "Elle n'est jamais corrélée à l'âge et sert uniquement chez l'adulte aphasique.",
+        "Jusqu'à l'âge de 18 ans de manière parfaitement linéaire sans variabilité interindividuelle.",
+        "Jusqu'à environ 4 ans, malgré une grande variabilité interindividuelle."
+      ],
+      "hint": "C'est un indicateur privilégié de la petite enfance qui perd de sa sensibilité autour de l'âge préscolaire moyen.",
+      "correct_answer": "Jusqu'à environ 4 ans, malgré une grande variabilité interindividuelle."
+    },
+    {
+      "question": "Quel est le statut linguistique d'un « filler » (ou remplisseur) dans une production enfantine telle que « amezɔ̃ » pour « la maison » ?",
+      "options": [
+        "C'est un trouble articulatoire systématique nécessitant une prise en charge pour apraxie.",
+        "Il s'agit d'un morphème adulte pleinement fléchi en genre et en nombre.",
+        "C'est une erreur lexicale pure indiquant que l'enfant ignore le sens du nom « maison ».",
+        "Il occupe la place d'un mot grammatical (ici un déterminant-filler) sans encore posséder toutes les caractéristiques du mot qu'il remplace."
+      ],
+      "hint": "Voyez le filler comme un « bouche-trou » syntaxique qui prépare l'arrivée des vrais mots-outils.",
+      "correct_answer": "Il occupe la place d'un mot grammatical (ici un déterminant-filler) sans encore posséder toutes les caractéristiques du mot qu'il remplace."
+    },
+    {
+      "question": "Que traduisent les premières combinaisons de deux termes produites vers 18–20 mois (telles que « tombé poupée » ou « bobo da » pour « soldats blessés ») ?",
+      "options": [
+        "Une maîtrise définitive et sans fluctuation de toutes les catégories syntaxiques adultes.",
+        "L'incapacité de l'enfant à combiner des mots avant l'apparition complète des auxiliaires.",
+        "Une simple juxtaposition hasardeuse de mots sans aucun lien sémantique ni intentionnel.",
+        "Une sensibilité précoce aux relations sémantico-syntaxiques de la langue adulte à partir des termes déjà acquis, bien que sujettes à fluctuation."
+      ],
+      "hint": "Observez le lien de sens entre les deux mots assemblés et leur caractère encore variable.",
+      "correct_answer": "Une sensibilité précoce aux relations sémantico-syntaxiques de la langue adulte à partir des termes déjà acquis, bien que sujettes à fluctuation."
+    }
+  ]
+}
