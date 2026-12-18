@@ -1,0 +1,501 @@
+{
+  "title": "Neuropsychologie Quiz 2/3",
+  "type": "quiz",
+  "questions": [
+    {
+      "question": "Lors d'une expérience sur la mémoire épisodique, un participant identifie correctement la majorité des mots étudiés, mais valide également un grand nombre de mots distracteurs. Quel indicateur permet d'évaluer sa performance réelle en tenant compte de ce biais de réponse ?",
+      "options": [
+        "Le pourcentage d'économie au réapprentissage",
+        "L'effet de récence mesuré en rappel libre",
+        "La reconnaissance corrigée (corrected recognition)",
+        "Le taux brut de reconnaissance correcte"
+      ],
+      "hint": "Pensez à la mesure qui soustrait ou intègre les erreurs commises sur les distracteurs aux bonnes réponses sur les cibles.",
+      "correct_answer": "La reconnaissance corrigée (corrected recognition)"
+    },
+    {
+      "question": "Dans l'étude de l'influence de la valence et de l'intensité émotionnelle sur l'encodage en mémoire épisodique, quelle asymétrie caractérise la reconnaissance des items émotionnels par rapport aux items neutres ?",
+      "options": [
+        "Les items négatifs de faible intensité subissent un refoulement qui réduit leur taux de reconnaissance sous celui des items neutres.",
+        "Les items positifs sont mieux reconnus quelle que soit leur intensité, alors que les items négatifs exigent une forte intensité pour être mémorisés.",
+        "Les items négatifs sont mieux reconnus qu'ils soient intenses ou non, tandis que les items positifs ne sont mieux reconnus que s'ils sont intenses.",
+        "Seuls les items très intenses, qu'ils soient positifs ou négatifs, sont mieux reconnus que les items neutres."
+      ],
+      "hint": "Comparez l'exigence d'intensité émotionnelle pour les stimuli agréables par rapport aux stimuli désagréables.",
+      "correct_answer": "Les items négatifs sont mieux reconnus qu'ils soient intenses ou non, tandis que les items positifs ne sont mieux reconnus que s'ils sont intenses."
+    },
+    {
+      "question": "D'après les travaux de Steinmetz et Kensinger (2009) sur les corrélats neuroanatomiques de l'encodage émotionnel réussi (comparé à l'encodage neutre), quel ensemble de structures est particulièrement impliqué ?",
+      "options": [
+        "Uniquement le gyrus fusiforme gauche et le cortex pariétal droit, chargés du traitement neutre des visages",
+        "Exclusivement l'amygdale droite et l'hippocampe gauche, le cortex occipital restant inactif face au matériel émotionnel",
+        "Des structures limbiques (amygdale gauche, hippocampe droit, insula droite) associées à des régions frontales, temporales, occipitales, au striatum et au cervelet",
+        "Uniquement le cortex préfrontal médial bilatéral et le lobe pariétal supérieur gauche, sans participation des structures sous-corticales"
+      ],
+      "hint": "Associez les régions limbiques classiques du traitement émotionnel et mnésique aux aires perceptives et motrices.",
+      "correct_answer": "Des structures limbiques (amygdale gauche, hippocampe droit, insula droite) associées à des régions frontales, temporales, occipitales, au striatum et au cervelet"
+    },
+    {
+      "question": "En observant cette courbe issue des travaux d'Ebbinghaus (1913), quelle caractéristique décrit le mieux la dynamique temporelle de l'oubli mesurée par la méthode d'économie ?",
+      "options": [
+        "La rétention reste stable durant les $24$ premières heures avant de s'effondrer brutalement entre $6$ et $30$ jours.",
+        "À $30$ jours, le pourcentage d'économie atteint $0\\%$, traduisant un effacement total de la trace mnésique.",
+        "La perte d'information est extrêmement rapide durant la première heure, puis la courbe s'aplatit et l'oubli ralentit fortement sur plusieurs jours.",
+        "L'oubli progresse de façon strictement linéaire et constante entre $20$ minutes et $30$ jours."
+      ],
+      "hint": "Comparez la pente de la courbe entre 20 minutes et 1 heure avec celle observée entre 1 heure et 30 jours.",
+      "correct_answer": "La perte d'information est extrêmement rapide durant la première heure, puis la courbe s'aplatit et l'oubli ralentit fortement sur plusieurs jours."
+    },
+    {
+      "question": "Un étudiant qui a appris l'espagnol pendant cinq ans commence à apprendre l'italien. Lorsqu'il essaie de mémoriser du nouveau vocabulaire italien, les mots espagnols lui reviennent sans cesse et freinent son apprentissage. Quel phénomène illustre cette situation ?",
+      "options": [
+        "Le déclin de la trace",
+        "L'effet de primauté",
+        "L'interférence rétroactive",
+        "L'interférence proactive"
+      ],
+      "hint": "Faites attention à la direction temporelle de la perturbation : du passé vers le présent/futur.",
+      "correct_answer": "L'interférence proactive"
+    },
+    {
+      "question": "Un patient apprend une liste de courses le matin, puis mémorise une seconde liste différente l'après-midi. Le soir, lorsqu'on lui demande de rappeler la liste du matin, il n'y parvient presque plus à cause de la seconde liste. Quel mécanisme explique cette difficulté ?",
+      "options": [
+        "La fausse reconnaissance",
+        "L'interférence proactive",
+        "L'interférence rétroactive",
+        "La saturation de la boucle phonologique"
+      ],
+      "hint": "L'apprentissage le plus récent agit « en arrière » sur le souvenir plus ancien.",
+      "correct_answer": "L'interférence rétroactive"
+    },
+    {
+      "question": "Dans l'expérience de Bahrick et Wittlinger (1975) évaluant la rétention des noms et visages d'anciens camarades de lycée jusqu'à 48 ans après l'obtention du diplôme, quel constat majeur ressort de la comparaison des formats de test ?",
+      "options": [
+        "Le rappel libre et la reconnaissance suivent exactement la même courbe de chute, atteignant tous deux moins de 10 % après 48 ans.",
+        "Le rappel libre des noms est très faible dès 3 mois (15 %) et décline jusqu'à 7 %, tandis que la reconnaissance des noms et des photos reste très élevée même après 48 ans (70 %).",
+        "La reconnaissance des noms chute à 20 % après 48 ans, alors que le rappel indicé reste stable à 70 %.",
+        "Le rappel indicé avec photos est plus performant que la reconnaissance des photos à 15 ans et 35 ans."
+      ],
+      "hint": "Distinguez la disponibilité du souvenir (testée par la reconnaissance) de sa facilité d'accès spontanée (rappel libre).",
+      "correct_answer": "Le rappel libre des noms est très faible dès 3 mois (15 %) et décline jusqu'à 7 %, tandis que la reconnaissance des noms et des photos reste très élevée même après 48 ans (70 %)."
+    },
+    {
+      "question": "Pourquoi le rappel indicé et la reconnaissance donnent-ils généralement des scores supérieurs au rappel libre dans l'évaluation de la mémoire épisodique ?",
+      "options": [
+        "Ils éliminent tout risque de fausse reconnaissance ou d'erreur de commission.",
+        "Ils sollicitent uniquement la mémoire sensorielle, dont la capacité est illimitée.",
+        "Ils permettent de contourner totalement l'encodage en créant de nouvelles traces lors du test.",
+        "Ils fournissent des indices ou l'item cible lui-même, réduisant l'effort de recherche autonome en mémoire à long terme."
+      ],
+      "hint": "Réfléchissez au rôle des indices externes dans le processus de récupération.",
+      "correct_answer": "Ils fournissent des indices ou l'item cible lui-même, réduisant l'effort de recherche autonome en mémoire à long terme."
+    },
+    {
+      "question": "Lors d'un test de reconnaissance, un sujet répond « Oui, je l'ai vu » face à un mot distracteur qui ne figurait pas dans la liste d'apprentissage. Comment qualifie-t-on cette réponse ?",
+      "options": [
+        "Une fausse reconnaissance",
+        "Un rejet correct",
+        "Un rejet incorrect",
+        "Une reconnaissance correcte"
+      ],
+      "hint": "Croisez la nature de l'item présenté (distracteur) avec la réponse donnée (reconnu).",
+      "correct_answer": "Une fausse reconnaissance"
+    },
+    {
+      "question": "Dans une tâche de reconnaissance, quelle combinaison correspond à un « rejet incorrect » ?",
+      "options": [
+        "Un item cible est présenté et le participant répond qu'il le reconnaît.",
+        "Un distracteur est présenté et le participant répond qu'il le reconnaît.",
+        "Un distracteur est présenté et le participant répond qu'il ne le reconnaît pas.",
+        "Un item cible est présenté et le participant répond qu'il ne le reconnaît pas."
+      ],
+      "hint": "Le terme « rejet » signifie que le participant répond « non reconnu » ; pour qu'il soit incorrect, que doit être l'item ?",
+      "correct_answer": "Un item cible est présenté et le participant répond qu'il ne le reconnaît pas."
+    },
+    {
+      "question": "Pourquoi l'effet de faux souvenirs mis en évidence par le paradigme DRM est-il considéré comme un mécanisme cognitif quasi universel du fonctionnement mnésique ?",
+      "options": [
+        "Il apparaît exclusivement lors d'un rappel immédiat et s'efface totalement après un intervalle de rétention de quelques heures.",
+        "Il dépend uniquement de la langue française et disparaît lorsque les listes sont traduites dans d'autres langues.",
+        "Il ne se produit que chez les patients présentant une lésion du lobe temporal interne et disparaît chez le sujet sain.",
+        "Il est observé dans des conditions d'encodage, de délais et de tests variés, ainsi que chez des sujets jeunes, âgés, cérébrolésés et dans diverses langues et cultures."
+      ],
+      "hint": "Pensez à la diversité des populations et des conditions expérimentales dans lesquelles cet effet est répliqué.",
+      "correct_answer": "Il est observé dans des conditions d'encodage, de délais et de tests variés, ainsi que chez des sujets jeunes, âgés, cérébrolésés et dans diverses langues et cultures."
+    },
+    {
+      "question": "Selon l'hypothèse multi-processus de Roediger et al. (2001) expliquant le paradigme DRM, quels deux mécanismes expliquent la production ou l'évitement des faux souvenirs ?",
+      "options": [
+        "Un déclin de la trace phonologique et une interférence rétroactive immédiate",
+        "Une saturation du calepin visuo-spatial et un déficit d'inhibition motrice",
+        "Une activation implicite lors de l'encodage et un contrôle de la source en phase de post-récupération",
+        "Une consolidation hippocampique accélérée et un rejet automatique des distracteurs"
+      ],
+      "hint": "Distinguez ce qui génère le faux souvenir (de façon automatique) de ce qui permet de le vérifier.",
+      "correct_answer": "Une activation implicite lors de l'encodage et un contrôle de la source en phase de post-récupération"
+    },
+    {
+      "question": "Lors d'un test de reconnaissance, comment s'opère concrètement le mécanisme de « contrôle de la source » pour éviter les fausses reconnaissances ?",
+      "options": [
+        "En bloquant toute activation des connaissances sémantiques en mémoire à long terme",
+        "En répétant subvocalement l'item présenté pendant plus de deux secondes dans la boucle phonologique",
+        "En rassemblant un maximum de caractéristiques factuelles et spatio-temporelles liées à l'apprentissage pour les comparer à l'item présenté",
+        "En s'appuyant uniquement sur le sentiment de familiarité globale sans vérifier le contexte"
+      ],
+      "hint": "La « source » renvoie au contexte dans lequel l'information a été vécue.",
+      "correct_answer": "En rassemblant un maximum de caractéristiques factuelles et spatio-temporelles liées à l'apprentissage pour les comparer à l'item présenté"
+    },
+    {
+      "question": "Quelle idée fondamentale Jean-Martin Charcot et Théodule Ribot ont-ils introduite au XIXe siècle concernant l'architecture de la mémoire ?",
+      "options": [
+        "La mémoire fonctionne comme un bloc unique entièrement localisé dans le lobe occipital.",
+        "La mémoire à court terme est composée de trois sous-systèmes incluant un buffer épisodique.",
+        "L'oubli en mémoire à long terme est uniquement dû à la disparition de la trace après deux secondes.",
+        "La mémoire est composite, certaines formes de mémoire pouvant être altérées tandis que d'autres restent préservées."
+      ],
+      "hint": "Pensez au contraste entre « mémoire préservée » et « mémoire altérée » chez un même patient.",
+      "correct_answer": "La mémoire est composite, certaines formes de mémoire pouvant être altérées tandis que d'autres restent préservées."
+    },
+    {
+      "question": "Quel apport majeur la théorie du traitement de l'information (cognitivisme des années 1950-1960) a-t-elle formalisé dans l'étude de la mémoire ?",
+      "options": [
+        "L'abandon de toute distinction entre stockage temporaire et connaissances permanentes au profit d'une approche purement behavioriste",
+        "La preuve que la phrénologie permet de mesurer l'empan mnésique par palpation crânienne",
+        "La conception du système cognitif en sous-systèmes distincts, notamment la séparation entre mémoire à court terme (MCT) et mémoire à long terme (MLT)",
+        "L'idée que le cerveau traite l'information de manière strictement globale sans aucune spécialisation"
+      ],
+      "hint": "Ce courant compare l'esprit à un système composé de plusieurs modules de traitement.",
+      "correct_answer": "La conception du système cognitif en sous-systèmes distincts, notamment la séparation entre mémoire à court terme (MCT) et mémoire à long terme (MLT)"
+    },
+    {
+      "question": "Sur ce graphique de Glanzer et Cunitz (1966) présentant le rappel d'une liste de 15 mots selon un délai de 0, 10 ou 30 secondes, qu'observe-t-on à propos des effets de position sérielle ?",
+      "options": [
+        "L'allongement du délai fait disparaître l'effet de récence tout en laissant l'effet de primauté intact.",
+        "L'effet de récence est déjà totalement absent à 0 seconde de délai.",
+        "Un délai de 30 secondes supprime l'effet de primauté mais renforce l'effet de récence.",
+        "Les délais de 10 et 30 secondes réduisent uniformément le rappel sur l'ensemble des 15 positions."
+      ],
+      "hint": "Comparez le comportement des courbes aux positions 1-3 et aux positions 13-15 lorsque le délai passe de 0 à 30 secondes.",
+      "correct_answer": "L'allongement du délai fait disparaître l'effet de récence tout en laissant l'effet de primauté intact."
+    },
+    {
+      "question": "Lorsque l'on compare les courbes de position sérielle pour des listes allant de 10 à 40 mots, quel impact l'augmentation de la longueur de la liste a-t-elle sur le rappel ?",
+      "options": [
+        "L'effet de récence disparaît complètement dès que la liste dépasse 20 mots.",
+        "La probabilité de rappel des items du milieu diminue nettement, tandis que les derniers items conservent une probabilité de rappel très élevée.",
+        "L'effet de primauté augmente proportionnellement à la longueur de la liste pour atteindre 100 % sur les listes de 40 mots.",
+        "La courbe devient totalement plate, sans aucun avantage ni au début ni à la fin de la liste."
+      ],
+      "hint": "Observez comment évolue le « creux » central de la courbe en U par rapport à son extrémité droite.",
+      "correct_answer": "La probabilité de rappel des items du milieu diminue nettement, tandis que les derniers items conservent une probabilité de rappel très élevée."
+    },
+    {
+      "question": "Dans ce schéma du modèle des deux mémoires d'Atkinson et Shiffrin (1968), quel est le rôle spécifique des « processus de contrôle » ?",
+      "options": [
+        "Ils reçoivent directement les stimuli physiques de l'environnement pendant moins d'une seconde.",
+        "Ils stockent de façon permanente les connaissances sémantiques et les souvenirs autobiographiques.",
+        "Ils assurent l'autorépétition, la gestion du flux d'informations, les stratégies de récupération en MLT et les décisions de réponses.",
+        "Ils remplacent la mémoire à court terme chez les patients capables d'apprendre une liste de mots."
+      ],
+      "hint": "Regardez les fonctions listées dans le bloc situé sous les trois compartiments de mémoire.",
+      "correct_answer": "Ils assurent l'autorépétition, la gestion du flux d'informations, les stratégies de récupération en MLT et les décisions de réponses."
+    },
+    {
+      "question": "Comment le modèle d'Atkinson et Shiffrin (1968) explique-t-il l'effet de primauté dans une tâche de rappel libre immédiat ?",
+      "options": [
+        "Les premiers mots sont les derniers entendus et sont donc directement disponibles en MCT lors du rappel.",
+        "Les premiers mots restent actifs dans le registre sensoriel jusqu'à la fin de la présentation de la liste.",
+        "Les premiers mots contournent la MCT pour entrer directement dans le buffer épisodique.",
+        "Les premiers mots de la liste bénéficient de davantage d'autorépétitions en MCT, ce qui favorise leur transfert et leur encodage en MLT."
+      ],
+      "hint": "Pensez au temps et à l'espace disponibles au tout début de la liste pour le système d'autorépétition.",
+      "correct_answer": "Les premiers mots de la liste bénéficient de davantage d'autorépétitions en MCT, ce qui favorise leur transfert et leur encodage en MLT."
+    },
+    {
+      "question": "Dans le cadre du modèle d'Atkinson et Shiffrin (1968), pourquoi les derniers mots d'une liste sont-ils particulièrement bien restitués en rappel libre immédiat (effet de récence) ?",
+      "options": [
+        "Ils ont été répétés plus souvent que les mots du début et transférés en priorité en MLT.",
+        "Ils bénéficient d'une activation émotionnelle automatique dans l'amygdale gauche.",
+        "Ils sont protégés contre toute interférence par la mémoire sensorielle visuelle.",
+        "Ils se trouvent encore présents dans la mémoire à court terme au moment où le sujet commence le rappel."
+      ],
+      "hint": "Quel compartiment contient les informations les plus récentes juste avant la restitution ?",
+      "correct_answer": "Ils se trouvent encore présents dans la mémoire à court terme au moment où le sujet commence le rappel."
+    },
+    {
+      "question": "Quelle évolution conceptuelle majeure marque le passage du modèle d'Atkinson et Shiffrin (1968) à celui de Baddeley et Hitch (1974) ?",
+      "options": [
+        "L'unification complète de la mémoire à court terme et de la mémoire à long terme en un seul réseau sans sous-systèmes",
+        "Le passage d'une mémoire à court terme conçue surtout comme un stockage transitoire à une mémoire de travail multi-composants dédiée au stockage et au traitement actif",
+        "La suppression totale du rôle de l'attention et du contrôle exécutif dans le maintien de l'information",
+        "La réduction de la mémoire de travail à une seule composante verbale, excluant l'information visuo-spatiale"
+      ],
+      "hint": "Comparez le simple maintien passif d'informations à leur manipulation simultanée.",
+      "correct_answer": "Le passage d'une mémoire à court terme conçue surtout comme un stockage transitoire à une mémoire de travail multi-composants dédiée au stockage et au traitement actif"
+    },
+    {
+      "question": "Parmi les tâches suivantes portant sur la suite de chiffres « 5-7-3-9-3 », laquelle sollicite spécifiquement la mémoire de travail (MT) plutôt que la seule mémoire à court terme (MCT) ?",
+      "options": [
+        "Reconnaître le chiffre 5 parmi des lettres dans une liste apprise il y a un mois",
+        "Répéter immédiatement la suite « 5-7-3-9-3 » dans le même ordre",
+        "Identifier si la suite vient d'être présentée visuellement ou auditivement durant la dernière demi-seconde",
+        "Calculer mentalement la somme de ces chiffres puis énoncer le résultat"
+      ],
+      "hint": "Cherchez la tâche qui exige une transformation ou une opération sur les données maintenues.",
+      "correct_answer": "Calculer mentalement la somme de ces chiffres puis énoncer le résultat"
+    },
+    {
+      "question": "Dans l'expérience princeps de Brooks (1968), quel était l'objectif de demander aux participants de juger les mots d'une phrase mémorisée (substantif ou non) soit en répondant oralement, soit en pointant des « Y » et « N » sur une feuille ?",
+      "options": [
+        "Évaluer la capacité de patients cérébrolésés à inhiber une lecture automatique de mots de couleur",
+        "Comparer la vitesse d'apprentissage d'une liste de mots en rappel libre et en rappel indicé",
+        "Mesurer la durée maximale du déclin de la trace dans le stock phonologique sans répétition subvocale",
+        "Tester si une tâche cognitive verbale interfère davantage avec une modalité de réponse verbale qu'avec une modalité de réponse visuo-spatiale"
+      ],
+      "hint": "Pensez au croisement entre le format du matériel traité et le format de la réponse motrice ou vocale.",
+      "correct_answer": "Tester si une tâche cognitive verbale interfère davantage avec une modalité de réponse verbale qu'avec une modalité de réponse visuo-spatiale"
+    },
+    {
+      "question": "Dans les résultats de Brooks (1968), la tâche verbale est réalisée en 13,8 s avec réponse verbale contre 9,8 s avec pointage, tandis que la tâche visuo-spatiale prend 28,2 s avec pointage contre 11,4 s avec réponse verbale. Que démontre cette dissociation ?",
+      "options": [
+        "La supériorité générale du pointage sur la verbalisation pour n'importe quel type de tâche cognitive",
+        "L'absence totale d'interférence entre la mémorisation d'une image mentale et le guidage visuo-moteur de la main",
+        "L'existence d'un réservoir unique et indifférencié gérant indifféremment les mots et les images",
+        "L'existence de deux sous-systèmes spécialisés en mémoire de travail : un dédié au traitement verbal et un dédié au traitement visuo-spatial"
+      ],
+      "hint": "Analysez pourquoi les deux tâches ne sont pas ralenties par la même modalité de réponse.",
+      "correct_answer": "L'existence de deux sous-systèmes spécialisés en mémoire de travail : un dédié au traitement verbal et un dédié au traitement visuo-spatial"
+    },
+    {
+      "question": "Quelle composante majeure Baddeley a-t-il ajoutée en 2000 à son modèle de la mémoire de travail initialement proposé en 1974 et révisé en 1986 ?",
+      "options": [
+        "Le registre sensoriel tactile",
+        "Le buffer épisodique",
+        "Le focus attentionnel unique de Cowan",
+        "La récapitulation articulatoire"
+      ],
+      "hint": "Ce composant permet d'expliquer comment on encode un « épisode » combinant plusieurs modalités.",
+      "correct_answer": "Le buffer épisodique"
+    },
+    {
+      "question": "Selon Baddeley, Lewis et Vallar (1984), lorsque la boucle phonologique est saturée par une tâche interférente, l'empan de chiffres des participants reste néanmoins autour de 3 ou 4. Quelle implication théorique majeure cette exception a-t-elle eue ?",
+      "options": [
+        "Elle a démontré que la boucle phonologique a une capacité illimitée et ne peut jamais être saturée.",
+        "Elle a contribué à justifier l'ajout du buffer épisodique en 2000 comme capacité de stockage supplémentaire indépendante de la boucle phonologique.",
+        "Elle a conduit Baddeley à abandonner l'administrateur central au profit du modèle de Cowan.",
+        "Elle a prouvé que les chiffres sont exclusivement stockés dans le calepin visuo-spatial chez tous les individus."
+      ],
+      "hint": "Demandez-vous quel composant permet encore de retenir 3 ou 4 chiffres quand la boucle phonologique est bloquée.",
+      "correct_answer": "Elle a contribué à justifier l'ajout du buffer épisodique en 2000 comme capacité de stockage supplémentaire indépendante de la boucle phonologique."
+    },
+    {
+      "question": "Comment le modèle de Baddeley (2000) explique-t-il que nous puissions encoder simultanément les informations visuelles et verbales d'une situation vécue à l'instant présent ?",
+      "options": [
+        "En transférant l'information visuelle directement dans l'émetteur de réponses sans passer par la MT",
+        "Par l'intermédiaire des registres sensoriels, qui conservent l'épisode complet pendant plusieurs minutes",
+        "Grâce au buffer épisodique, qui intègre des informations de modalités différentes (visuelles, verbales) dans un épisode cohérent en mémoire de travail",
+        "Parce que le stock phonologique convertit automatiquement toutes les scènes visuelles en répétition subvocale en moins de 1,5 seconde"
+      ],
+      "hint": "Quel composant ajouté en 2000 fait le lien entre les différents codes sensoriels et la notion d'épisode ?",
+      "correct_answer": "Grâce au buffer épisodique, qui intègre des informations de modalités différentes (visuelles, verbales) dans un épisode cohérent en mémoire de travail"
+    },
+    {
+      "question": "Dans le modèle de Cowan (1988), quelle est la relation structurelle entre la mémoire à long terme (MLT) et la mémoire à court terme (MCT) ?",
+      "options": [
+        "La MCT et la MLT ne communiquent jamais, sauf lors du sommeil paradoxal.",
+        "Elles forment un seul et même système avec des niveaux d'activation variables : la MCT correspond à la partie activée de la MLT.",
+        "La MLT est un sous-ensemble contenu à l'intérieur du focus attentionnel de la MCT.",
+        "Elles constituent deux boîtes anatomiquement séparées reliées uniquement par un système d'autorépétition linéaire."
+      ],
+      "hint": "Pensez à des poupées russes ou à des niveaux d'activation au sein d'un système unique.",
+      "correct_answer": "Elles forment un seul et même système avec des niveaux d'activation variables : la MCT correspond à la partie activée de la MLT."
+    },
+    {
+      "question": "Selon le modèle de Cowan (1988), par quelles deux voies des éléments de la mémoire à long terme peuvent-ils être activés pour entrer en mémoire à court terme ?",
+      "options": [
+        "Par l'inhibition motrice de l'administrateur central et le déclin de la trace",
+        "Exclusivement par les stimuli visuels, les informations auditives restant confinées à la mémoire sensorielle",
+        "À partir des stimuli sensoriels externes ou à partir de l'engagement attentionnel volontaire du sujet",
+        "Uniquement par la répétition subvocale dans la boucle phonologique ou par le pointage spatial"
+      ],
+      "hint": "Pensez aux deux exemples du modèle : entendre une chanson vs se rappeler volontairement son petit-déjeuner.",
+      "correct_answer": "À partir des stimuli sensoriels externes ou à partir de l'engagement attentionnel volontaire du sujet"
+    },
+    {
+      "question": "Sur ce schéma du modèle de Cowan (1988), quelle conséquence comportementale distingue les éléments situés dans le « focus attentionnel » des éléments simplement activés en mémoire à court terme ?",
+      "options": [
+        "Les éléments dans le focus attentionnel produisent des actions automatiques, tandis que la périphérie de la MCT gère le contrôle volontaire.",
+        "Seuls les éléments hors focus peuvent recevoir des informations issues de la mémoire sensorielle.",
+        "Les éléments dans le focus attentionnel sous-tendent l'action contrôlée sous contrôle exécutif, tandis que les éléments activés hors focus mènent à l'action automatique.",
+        "Le processus exécutif n'a aucun lien avec le focus attentionnel et ne régule que la mémoire sensorielle."
+      ],
+      "hint": "Suivez les deux flèches sortant vers la droite du grand bloc central.",
+      "correct_answer": "Les éléments dans le focus attentionnel sous-tendent l'action contrôlée sous contrôle exécutif, tandis que les éléments activés hors focus mènent à l'action automatique."
+    },
+    {
+      "question": "D'après Godefroy, Jeannerod, Allain et Le Gall (2008), quel ensemble de processus caractérise les fonctions exécutives ?",
+      "options": [
+        "La réception sensorielle visuelle, auditive et tactile durant moins d'une seconde",
+        "Uniquement le maintien passif des sons pendant 1,5 à 2 secondes et la reconnaissance automatique des visages",
+        "L'activation implicite des leurres sémantiques dans le paradigme DRM sans aucun contrôle de la source",
+        "La génération d'informations (fluences verbales et non-verbales), la planification et résolution de problèmes, ainsi que la récupération et sélection de souvenirs en mémoire épisodique"
+      ],
+      "hint": "Pensez aux tâches de fluence, de résolution de problèmes et de recherche stratégique en mémoire.",
+      "correct_answer": "La génération d'informations (fluences verbales et non-verbales), la planification et résolution de problèmes, ainsi que la récupération et sélection de souvenirs en mémoire épisodique"
+    },
+    {
+      "question": "Dans le fractionnement des fonctions exécutives proposé par Miyake et al. (2000), quelle épreuve clinique ou expérimentale évalue spécifiquement la fonction de « mise à jour » (updating) ?",
+      "options": [
+        "La tâche N-Back",
+        "La tâche de pointage de Brooks",
+        "Le test de Stroop",
+        "Le Trail Making Test (TMT)"
+      ],
+      "hint": "Quelle tâche oblige à actualiser en permanence une fenêtre glissante d'items en mémoire de travail ?",
+      "correct_answer": "La tâche N-Back"
+    },
+    {
+      "question": "Selon le modèle de Miyake et al. (2000), quelle fonction exécutive est principalement sollicitée lors de la passation du Trail Making Test ?",
+      "options": [
+        "La récapitulation articulatoire",
+        "La mise à jour (updating)",
+        "L'inhibition (inhibition)",
+        "La flexibilité mentale (shifting)"
+      ],
+      "hint": "Ce test demande d'alterner rapidement entre deux registres (chiffres et lettres).",
+      "correct_answer": "La flexibilité mentale (shifting)"
+    },
+    {
+      "question": "Quel test est classiquement associé à l'évaluation de l'inhibition dans le modèle à trois fonctions exécutives de Miyake et al. (2000) ?",
+      "options": [
+        "La tâche N-Back",
+        "Le test de Stroop",
+        "Le Trail Making Test",
+        "La courbe d'oubli d'Ebbinghaus"
+      ],
+      "hint": "Il s'agit d'une épreuve où il faut bloquer un automatisme de lecture.",
+      "correct_answer": "Le test de Stroop"
+    },
+    {
+      "question": "Dans la boucle phonologique décrite par Baddeley (1986), combien de temps le stock phonologique passif peut-il maintenir une information verbale en l'absence de répétition ?",
+      "options": [
+        "Moins de $0,2$ seconde",
+        "Entre $20$ et $45$ minutes",
+        "Environ $1,5$ à $2$ secondes",
+        "De manière illimitée tant qu'aucune nouvelle information n'est encodée"
+      ],
+      "hint": "C'est une durée très brève, de l'ordre de quelques secondes seulement.",
+      "correct_answer": "Environ $1,5$ à $2$ secondes"
+    },
+    {
+      "question": "Comment la « récapitulation articulatoire » (ou processus de contrôle articulatoire) permet-elle de compenser la limite temporelle du stock phonologique dans le modèle de Baddeley (1986) ?",
+      "options": [
+        "En augmentant la durée intrinsèque du stock phonologique jusqu'à 30 jours",
+        "En réactivant la trace mnésique par une répétition subvocale active avant qu'elle ne décline",
+        "En inhibant la mémoire sensorielle auditive pour bloquer tout bruit ambiant",
+        "En convertissant le mot entendu en une image mentale stockée dans le cortex occipital"
+      ],
+      "hint": "Pensez à la « petite voix intérieure » qui répète un numéro de téléphone.",
+      "correct_answer": "En réactivant la trace mnésique par une répétition subvocale active avant qu'elle ne décline"
+    },
+    {
+      "question": "Quelle opposition résume les principales sources de l'oubli selon le système mnésique impliqué ?",
+      "options": [
+        "Le déclin de la trace en mémoire à court terme / mémoire de travail, et l'interférence en mémoire à long terme",
+        "L'interférence en mémoire à court terme, et le déclin de la trace en mémoire à long terme",
+        "La saturation du buffer épisodique en MLT et l'effet de primauté en MCT",
+        "Le déclin de la trace comme unique cause d'oubli dans tous les systèmes de mémoire"
+      ],
+      "hint": "Associez l'effacement temporel rapide au système transitoire et la compétition entre souvenirs au système durable.",
+      "correct_answer": "Le déclin de la trace en mémoire à court terme / mémoire de travail, et l'interférence en mémoire à long terme"
+    },
+    {
+      "question": "Quelle définition correspond à celle de la neuropsychologie formulée par Hécaen et Lantéri-Laura (1983) ?",
+      "options": [
+        "La discipline qui traite des fonctions mentales supérieures dans leurs rapports avec les structures cérébrales",
+        "La mesure de l'intelligence humaine uniquement à partir des bosses du crâne",
+        "L'étude chirurgicale des neurones périphériques de la moelle épinière",
+        "La science qui étudie exclusivement les maladies psychiatriques sans lien avec l'anatomie du cerveau"
+      ],
+      "hint": "Cette définition relie deux niveaux : le psychologique (fonctions mentales) et le biologique (cerveau).",
+      "correct_answer": "La discipline qui traite des fonctions mentales supérieures dans leurs rapports avec les structures cérébrales"
+    },
+    {
+      "question": "Dans l'approche diagnostique de la neuropsychologie clinique, comment le clinicien utilise-t-il les troubles cognitifs lorsque le patient souffre d'une pathologie à lésions diffuses, comme une maladie neuro-évolutive ?",
+      "options": [
+        "Il se limite à mesurer l'empan de chiffres sans examiner les autres fonctions mentales supérieures.",
+        "Il renonce à toute évaluation cognitive car la neuropsychologie ne s'applique qu'aux traumatismes crâniens focaux.",
+        "Il rassemble un faisceau d'indices en décrivant les troubles pour déterminer la pathologie dont souffre le patient.",
+        "Il conclut systématiquement à une lésion unique du cortex pariétal gauche."
+      ],
+      "hint": "Quand il n'y a pas une seule lésion bien délimitée, le clinicien croise plusieurs observations.",
+      "correct_answer": "Il rassemble un faisceau d'indices en décrivant les troubles pour déterminer la pathologie dont souffre le patient."
+    },
+    {
+      "question": "Comment la neuropsychologie contemporaine (Silasi & Murphy, 2014) a-t-elle dépassé la querelle historique entre localisationnisme et globalisme ?",
+      "options": [
+        "En validant intégralement le localisationnisme strict de la phrénologie et en rejetant toute notion de réseau",
+        "En affirmant que toutes les régions du cerveau sont strictement équivalentes et interchangeables pour n'importe quelle tâche",
+        "En alliant l'idée de centres primordiaux spécialisés dans certaines fonctions à un fonctionnement en réseau cérébral global",
+        "En attribuant les fonctions cognitives uniquement au cervelet et au tronc cérébral"
+      ],
+      "hint": "Cherchez la synthèse entre « aires spécialisées » et « réseau global ».",
+      "correct_answer": "En alliant l'idée de centres primordiaux spécialisés dans certaines fonctions à un fonctionnement en réseau cérébral global"
+    },
+    {
+      "question": "Parmi les jalons historiques suivants, lequel marque correctement l'institutionnalisation de la neuropsychologie scientifique au XXe siècle ?",
+      "options": [
+        "L'invention du terme par Broca en 1861, le premier symposium en 1913 et la revue *Neuropsychologia* en 1998",
+        "La création du terme par Charcot en 1885 et l'abandon de l'étude des patients cérébrolésés dès 1951",
+        "La publication du modèle de Baddeley en 1913 et la fondation de la revue *Neuropsychologia* en 1951",
+        "L'usage du terme par Osler en 1913, la création d'un symposium annuel en 1951 et le lancement de la revue *Neuropsychologia* en 1963"
+      ],
+      "hint": "Repérez la séquence chronologique : 1913 (le terme), 1951 (le symposium), 1963 (la revue).",
+      "correct_answer": "L'usage du terme par Osler en 1913, la création d'un symposium annuel en 1951 et le lancement de la revue *Neuropsychologia* en 1963"
+    },
+    {
+      "question": "Quel objectif distingue spécifiquement la « neuropsychologie cognitive » (Seron, 1994) de la neuropsychologie clinique classique ?",
+      "options": [
+        "Faire des inférences sur le fonctionnement normal et mettre à l'épreuve les modèles théoriques en localisant des modules de traitement de l'information plutôt que des fonctions cognitives globales",
+        "Se limiter à décrire les symptômes d'un patient à des fins purement diagnostiques sans aucun intérêt théorique",
+        "N'étudier que des sujets sains en imagerie sans jamais observer de patients cérébrolésés",
+        "Remplacer totalement les modèles de la psychologie cognitive par la cartographie crânienne de la phrénologie"
+      ],
+      "hint": "On ne cherche plus à localiser une « fonction » en bloc, mais les sous-composants d'un modèle théorique.",
+      "correct_answer": "Faire des inférences sur le fonctionnement normal et mettre à l'épreuve les modèles théoriques en localisant des modules de traitement de l'information plutôt que des fonctions cognitives globales"
+    },
+    {
+      "question": "Quel profil mnésique caractérise le patient HM (Scoville et Milner, 1957) à la suite de sa résection bilatérale du lobe temporal interne ?",
+      "options": [
+        "Un empan mnésique réduit à $2$, mais une capacité intacte à apprendre des listes de mots et à mémoriser de nouveaux événements",
+        "Une perte totale de l'effet de récence accompagnée d'une préservation parfaite de l'effet de primauté",
+        "Une amnésie portant uniquement sur les 10 ans précédant l'opération, avec un apprentissage normal après l'opération",
+        "Un empan mnésique normal ($\\approx 7$) et un effet de récence préservé, mais une incapacité à apprendre une liste de mots, une absence d'effet de primauté et une amnésie des événements post-opératoires"
+      ],
+      "hint": "Distinguez chez HM ce qui dépend de la MCT (préservé) et ce qui dépend du stockage en MLT (massivement altéré).",
+      "correct_answer": "Un empan mnésique normal ($\\approx 7$) et un effet de récence préservé, mais une incapacité à apprendre une liste de mots, une absence d'effet de primauté et une amnésie des événements post-opératoires"
+    },
+    {
+      "question": "Comment l'observation croisée des patients HM et KF (Shallice et Warrington, 1970) forme-t-elle une double dissociation remettant en cause le modèle d'Atkinson et Shiffrin (1968) ?",
+      "options": [
+        "HM et KF présentent exactement les mêmes déficits d'empan mnésique et d'apprentissage, confirmant la dépendance stricte de la MLT envers la MCT.",
+        "HM a une MCT normale mais une MLT déficitaire, tandis que KF a une MCT très altérée (empan $\\approx 2$) mais apprend normalement en MLT, prouvant que le passage par la MCT n'est pas obligatoire.",
+        "HM présente un effet de primauté intact et KF un effet de récence supérieur à la normale.",
+        "KF souffre d'une lésion bilatérale du lobe temporal interne l'empêchant de lire une histoire jusqu'au bout."
+      ],
+      "hint": "Regardez ce que le patient KF réussit à faire en MLT malgré un empan de MCT effondré à 2.",
+      "correct_answer": "HM a une MCT normale mais une MLT déficitaire, tandis que KF a une MCT très altérée (empan $\\approx 2$) mais apprend normalement en MLT, prouvant que le passage par la MCT n'est pas obligatoire."
+    },
+    {
+      "question": "Quelles sont les trois méthodologies privilégiées de la neuropsychologie moderne pour étudier les rapports entre cerveau et cognition, et quelles sont les grandes divisions anatomiques du cortex cérébral ?",
+      "options": [
+        "La phrénologie, l'introspection pure et l'hypnose clinique ; réparties sur trois hémisphères identiques",
+        "L'étude exclusive des réflexes médullaires et l'analyse de la courbe d'Ebbinghaus ; sur les lobes amygdalien et hippocampique uniquement",
+        "Uniquement la résection chirurgicale bilatérale ; sur un cortex composé exclusivement de substance blanche sans neurones",
+        "La recherche de doubles dissociations, les méthodes expérimentales et l'imagerie cérébrale ; réparties sur deux hémisphères divisés en lobes frontal, pariétal, temporal et occipital"
+      ],
+      "hint": "Rappelez-vous les 4 grands lobes visibles en vue latérale du cerveau et les 3 outils méthodologiques cités en conclusion de l'introduction à la neuropsychologie.",
+      "correct_answer": "La recherche de doubles dissociations, les méthodes expérimentales et l'imagerie cérébrale ; réparties sur deux hémisphères divisés en lobes frontal, pariétal, temporal et occipital"
+    }
+  ]
+}

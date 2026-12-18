@@ -1,0 +1,303 @@
+{
+  "title": "Neuropsychologie Quiz 3/3",
+  "type": "quiz",
+  "questions": [
+    {
+      "question": "Lors d'un examen de conduite, un conducteur garde les yeux fixés sur la route devant lui tout en surveillant mentalement un cycliste qui s'approche sur sa droite, sans tourner la tête ni déplacer son regard. Quel type d'engagement attentionnel illustre cette situation ?",
+      "options": [
+        "L'attention exogène réflexe",
+        "L'attention cachée",
+        "L'attention manifeste",
+        "L'attention soutenue"
+      ],
+      "hint": "Observez le lien entre la direction du regard du conducteur et la zone sur laquelle il porte son attention.",
+      "correct_answer": "L'attention cachée"
+    },
+    {
+      "question": "Un étudiant écoute attentivement un cours magistral tout en prenant des notes sur son ordinateur, malgré le bruit des travaux à l'extérieur de l'amphithéâtre. Quelle distinction permet d'analyser correctement les processus attentionnels qu'il mobilise ?",
+      "options": [
+        "Il mobilise uniquement l'attention cachée, car la prise de notes empêche tout déplacement manifeste du regard.",
+        "L'attention divisée lui permet d'ignorer le bruit des travaux, tandis que l'attention sélective coordonne l'écoute et la prise de notes.",
+        "Il mobilise uniquement l'attention sélective, car l'attention divisée ne s'applique qu'aux tâches motrices automatiques.",
+        "L'attention sélective lui permet d'ignorer le bruit des travaux, tandis que l'attention divisée lui permet d'écouter et de noter simultanément."
+      ],
+      "hint": "Distinguez l'action de filtrer une distraction de celle de mener deux activités en parallèle.",
+      "correct_answer": "L'attention sélective lui permet d'ignorer le bruit des travaux, tandis que l'attention divisée lui permet d'écouter et de noter simultanément."
+    },
+    {
+      "question": "Un patient ayant subi un traumatisme crânien présente un ralentissement de la vitesse de traitement de l'information. En conséquence, il ne parvient plus à gérer ses factures en ligne et a arrêté de participer aux réunions de son association de quartier. Selon le modèle de la Classification Internationale du Fonctionnement (CIF), comment classer l'incapacité à gérer ses factures ?",
+      "options": [
+        "Une limitation d'activité",
+        "Un facteur environnemental",
+        "Une déficience",
+        "Une restriction de participation"
+      ],
+      "hint": "Différenciez le symptôme cognitif brut, la tâche concrète entravée et la conséquence sur la vie sociale.",
+      "correct_answer": "Une limitation d'activité"
+    },
+    {
+      "question": "Pendant deux mois, un patient victime d'un AVC s'entraîne sur une tablette à barrer des cibles visuelles parmi des distracteurs. Son score passe de 45 % à 95 %, mais son entourage rapporte qu'il oublie toujours autant ses clés et peine à lire le journal dans un salon bruyant. Quel phénomène explique cet écart et quel levier thérapeutique manque-t-il ?",
+      "options": [
+        "Un défaut de motivation ; il manque un aménagement complet du domicile par un ergothérapeute.",
+        "Un effet d'entraînement à la tâche (practice effect) ; il manque un travail de métacognition pour favoriser le transfert.",
+        "Une plasticité maladaptative ; il manque une augmentation de l'intensité des exercices sur tablette.",
+        "Une saturation de la mémoire sémantique ; il manque une approche purement restaurative des fonctions exécutives."
+      ],
+      "hint": "Réfléchissez à la différence entre réussir un exercice isolé et généraliser une stratégie dans la vie réelle.",
+      "correct_answer": "Un effet d'entraînement à la tâche (practice effect) ; il manque un travail de métacognition pour favoriser le transfert."
+    },
+    {
+      "question": "Une bibliothécaire souffrant de fatigue cognitive et de troubles de l'attention divisée ne parvient plus à ranger les livres tout en répondant aux demandes des usagers. Parmi les propositions suivantes, lesquelles relèvent d'une stratégie de compensation ou d'un aménagement environnemental plutôt que d'une restauration directe ?",
+      "options": [
+        "Mettre en place un code couleur sur les chariots pour faciliter le tri visuel sans solliciter excessivement la mémoire de travail.",
+        "Lui apprendre à poser le livre qu'elle tient et à s'arrêter de trier dès qu'un usager s'approche pour n'effectuer qu'une tâche à la fois.",
+        "Installer un panneau indiquant un guichet dédié aux renseignements afin de limiter les interruptions pendant les plages de rangement.",
+        "Réaliser en cabinet des exercices informatisés de double tâche de difficulté croissante trois fois par semaine."
+      ],
+      "hint": "Distinguez les méthodes qui contournent la difficulté ou modifient le cadre de travail de celles qui réentraînent la fonction lésée.",
+      "correct_answer": "Mettre en place un code couleur sur les chariots pour faciliter le tri visuel sans solliciter excessivement la mémoire de travail."
+    },
+    {
+      "question": "Pour aider un patient à retenir une liste de courses de cinq articles sans l'oublier, un clinicien lui apprend à regrouper les produits par catégories (frais, entretien) et à associer une image mentale originale à chaque groupe. Sur quel principe de remédiation cette intervention repose-t-elle ?",
+      "options": [
+        "Une approche restaurative directe visant à augmenter mécaniquement l'empan mnésique par la répétition.",
+        "Une stimulation cognitive visant uniquement le maintien du lien social et le plaisir de l'activité.",
+        "Un aménagement environnemental consistant à modifier les stimulations extérieures du patient.",
+        "Une approche compensatoire indirecte s'appuyant sur des capacités préservées pour contourner le déficit."
+      ],
+      "hint": "Demandez-vous si l'on réentraîne la mémoire brute ou si l'on enseigne une astuce cognitive alternative.",
+      "correct_answer": "Une approche compensatoire indirecte s'appuyant sur des capacités préservées pour contourner le déficit."
+    },
+    {
+      "question": "À la suite d'un accident vasculaire cérébral, un patient adulte suit une rééducation intensive qui permet à des zones cérébrales intactes de prendre en charge des fonctions initialement assurées par la région lésée. De quel type de plasticité cérébrale s'agit-il ?",
+      "options": [
+        "La plasticité maladaptative",
+        "La plasticité adaptative",
+        "La plasticité développementale",
+        "La plasticité compensatoire"
+      ],
+      "hint": "Identifiez le terme qui qualifie spécifiquement la réorganisation du système nerveux en réponse à une lésion.",
+      "correct_answer": "La plasticité compensatoire"
+    },
+    {
+      "question": "Lors d'une récupération post-lésionnelle, on observe d'une part l'utilisation de circuits « de secours » habituellement réduits au silence, et d'autre part la formation de nouvelles branches axonales contactant de nouveaux neurones. Comment se répartissent ces deux phénomènes ?",
+      "options": [
+        "Le sprouting axonal relève de la plasticité fonctionnelle, tandis que la désinhibition de voies latentes relève de la plasticité structurale.",
+        "Les deux phénomènes relèvent exclusivement de la neurogenèse adulte dans l'hippocampe.",
+        "Les deux phénomènes correspondent à une dépression à long terme (DLT) des synapses.",
+        "La désinhibition de voies latentes relève de la plasticité fonctionnelle, tandis que le sprouting axonal relève de la plasticité structurale."
+      ],
+      "hint": "Distinguez ce qui modifie l'anatomie physique du neurone de ce qui modifie l'activité de circuits déjà présents.",
+      "correct_answer": "La désinhibition de voies latentes relève de la plasticité fonctionnelle, tandis que le sprouting axonal relève de la plasticité structurale."
+    },
+    {
+      "question": "Selon le principe de Hebb, comment la répétition intensive d'un exercice cognitif ciblé favorise-t-elle l'apprentissage au niveau synaptique ?",
+      "options": [
+        "L'activation répétée d'un réseau entraîne un élagage synaptique immédiat qui élimine toutes les synapses voisines.",
+        "Les neurones qui s'activent simultanément renforcent durablement leurs connexions synaptiques.",
+        "La stimulation répétitive bloque la libération des vésicules présynaptiques pour économiser l'énergie métabolique.",
+        "La répétition permet la création massive de nouveaux corps cellulaires dans l'ensemble du cortex moteur."
+      ],
+      "hint": "Pensez à la célèbre formule résumant la plasticité synaptique : « les neurones qui s'activent ensemble... »",
+      "correct_answer": "Les neurones qui s'activent simultanément renforcent durablement leurs connexions synaptiques."
+    },
+    {
+      "question": "Des études expérimentales montrent qu'après cinq jours d'entraînement d'une séquence au piano avec une seule main, la taille de la carte motrice correspondant à cette main augmente dans l'hémisphère opposé, contrairement à la main non entraînée. Que démontre ce résultat ?",
+      "options": [
+        "La plasticité adaptative ne concerne que les lésions cérébrales et non le cerveau sain.",
+        "La réorganisation corticale nécessite plusieurs années de pratique avant d'être détectable.",
+        "L'apprentissage moteur transfère automatiquement ses bénéfices anatomiques à l'hémisphère non sollicité.",
+        "La plasticité des cartes corticales est spécifique à l'expérience et dépend directement de la sollicitation fonctionnelle."
+      ],
+      "hint": "Comparez l'évolution de la main entraînée et celle de la main non entraînée.",
+      "correct_answer": "La plasticité des cartes corticales est spécifique à l'expérience et dépend directement de la sollicitation fonctionnelle."
+    },
+    {
+      "question": "Chez un patient présentant une aphasie post-AVC en phase chronique, les études en neuroimagerie indiquent que la récupération langagière optimale repose généralement sur un mécanisme précis. Lequel ?",
+      "options": [
+        "Une hyperactivité permanente du gyrus frontal inférieur droit qui inhibe totalement l'hémisphère gauche.",
+        "La neurogenèse massive de nouveaux neurones dans l'aire de Broca pour remplacer le tissu nécrosé.",
+        "La résolution de l'œdème et la reperfusion de la pénombre ischémique à plus d'un an de l'AVC.",
+        "Une réactivation des réseaux langagiers périlésionnels de l'hémisphère gauche plutôt qu'un transfert complet vers l'hémisphère droit."
+      ],
+      "hint": "Distinguer les mécanismes de la phase aiguë, les effets de la plasticité maladaptative et la récupération optimale.",
+      "correct_answer": "Une réactivation des réseaux langagiers périlésionnels de l'hémisphère gauche plutôt qu'un transfert complet vers l'hémisphère droit."
+    },
+    {
+      "question": "Parmi les facteurs suivants, lesquels sont reconnus comme des prédicteurs favorables de la récupération cognitive ou de la plasticité cérébrale après une lésion ?",
+      "options": [
+        "Une privation sensorielle prolongée permettant de mettre le cortex au repos complet.",
+        "Un contexte émotionnel positif, par opposition à un état de stress chronique.",
+        "Un niveau d'éducation élevé et le bilinguisme, qui contribuent à la réserve cognitive.",
+        "La préservation de structures anatomiques clés comme le faisceau arqué."
+      ],
+      "hint": "Examinez les facteurs liés à l'histoire du patient, à l'anatomie épargnée et au contexte psychologique.",
+      "correct_answer": "Un contexte émotionnel positif, par opposition à un état de stress chronique."
+    },
+    {
+      "question": "Lors d'une séance de remédiation cognitive, le thérapeute ajuste en permanence le niveau de complexité des tâches pour éviter que l'exercice ne soit ni trop facile ni source de découragement, tout en donnant un retour immédiat et valorisant. Quels principes fondés sur la plasticité applique-t-il ?",
+      "options": [
+        "La gradation de la difficulté dans la zone proximale de développement et l'activation du système dopaminergique par le feedback.",
+        "L'élagage synaptique massif et l'inhibition du gyrus frontal inférieur.",
+        "La désinhibition de voies latentes par privation sensorielle contrôlée.",
+        "L'approche compensatoire pure et la prévention du déconditionnement par stimulation sociale."
+      ],
+      "hint": "Associez l'ajustement du niveau de difficulté et l'effet neurobiologique du renforcement positif.",
+      "correct_answer": "La gradation de la difficulté dans la zone proximale de développement et l'activation du système dopaminergique par le feedback."
+    },
+    {
+      "question": "Parmi les techniques innovantes utilisées en complément de la remédiation cognitive, lesquelles correspondent fidèlement à leur mode d'action ?",
+      "options": [
+        "La stimulation transcrânienne (tDCS, TMS), qui module de façon non invasive l'excitabilité corticale pour potentialiser la rééducation.",
+        "La réalité virtuelle, qui offre des environnements immersifs pour une pratique intensive en contexte écologique contrôlé.",
+        "Les logiciels adaptatifs à domicile, qui remplacent intégralement le besoin de généralisation et d'alliance thérapeutique.",
+        "Le neurofeedback, qui permet au patient d'apprendre à contrôler son activité cérébrale grâce à un retour en temps réel."
+      ],
+      "hint": "Vérifiez si chaque outil technologique est décrit selon sa fonction réelle sans exagération de son autonomie.",
+      "correct_answer": "La stimulation transcrânienne (tDCS, TMS), qui module de façon non invasive l'excitabilité corticale pour potentialiser la rééducation."
+    },
+    {
+      "question": "Un centre d'accueil de jour organise des ateliers hebdomadaires en petit groupe pour des personnes âgées présentant des troubles cognitifs légers, centrés sur le plaisir, les capacités préservées et les échanges sociaux, sans protocole d'entraînement intensif. De quelle modalité d'intervention s'agit-il ?",
+      "options": [
+        "La stimulation cognitive",
+        "La psychoéducation cognitive",
+        "La thérapie par contrainte induite",
+        "La remédiation cognitive"
+      ],
+      "hint": "Comparez l'intensité, le format de groupe et l'objectif prioritaire (lien social et maintien vs récupération intensive).",
+      "correct_answer": "La stimulation cognitive"
+    },
+    {
+      "question": "Au-delà de la cognition, quels effets directs et indirects la stimulation cognitive en groupe produit-elle sur le plan psychosocial ?",
+      "options": [
+        "La valorisation de la personne et le maintien de son identité sociale en s'appuyant sur ses capacités préservées.",
+        "La lutte contre l'isolement social et la création de liens avec les pairs et les soignants.",
+        "Une amélioration indirecte des performances cognitives via la hausse de la motivation et de l'humeur.",
+        "La guérison complète des lésions neurodégénératives par restauration neuronale intensive."
+      ],
+      "hint": "Pensez aux bénéfices émotionnels, relationnels et motivationnels d'une activité de groupe.",
+      "correct_answer": "La valorisation de la personne et le maintien de son identité sociale en s'appuyant sur ses capacités préservées."
+    },
+    {
+      "question": "Une cadre commerciale présentant un « chemo brain » (brouillard mental post-chimiothérapie) tient un journal de bord de son énergie et organise son travail par blocs de concentration de 25 minutes maximum avec des alarmes programmées. Quel est l'objectif principal de cette démarche d'éducation thérapeutique ?",
+      "options": [
+        "Co-construire un plan d'adaptation de sa charge de travail (pacing) en fonction de ses pics attentionnels.",
+        "Remplacer l'ensemble de ses tâches professionnelles par des exercices de double tâche.",
+        "Éliminer la toxicité neurologique de la chimiothérapie par un surmenage cognitif contrôlé.",
+        "Évaluer de manière normée son quotient intellectuel avant la reprise du travail."
+      ],
+      "hint": "Reliez la gestion des blocs de temps et l'identification des moments où l'attention est optimale.",
+      "correct_answer": "Co-construire un plan d'adaptation de sa charge de travail (pacing) en fonction de ses pics attentionnels."
+    },
+    {
+      "question": "L'épouse d'un patient atteint de la maladie d'Alzheimer au stade léger ne comprend pas pourquoi son mari oublie ce qu'il a mangé à midi mais joue toujours du piano sans difficulté. Quelle explication neuropsychologique éclaire cette situation et oriente la prise en soin ?",
+      "options": [
+        "Le patient simule ses oublis récents par opposition, ce qui nécessite un travail sur son langage intérieur.",
+        "La mémoire procédurale est la première touchée, mais la rééducation intensive restaure le jeu de piano.",
+        "La mémoire sémantique est totalement détruite alors que la mémoire sensorielle auditive compense les oublis alimentaires.",
+        "La mémoire épisodique est précocement atteinte, tandis que la mémoire procédurale reste préservée et peut être sollicitée pour le maintien fonctionnel."
+      ],
+      "hint": "Identifiez les deux systèmes de mémoire distincts impliqués dans le rappel d'un événement récent et dans la pratique d'un instrument.",
+      "correct_answer": "La mémoire épisodique est précocement atteinte, tandis que la mémoire procédurale reste préservée et peut être sollicitée pour le maintien fonctionnel."
+    },
+    {
+      "question": "Dans l'accompagnement d'un couple dont l'un des conjoints présente une maladie d'Alzheimer débutante, quelles règles de communication facilitatrice sont recommandées à l'aidant pour sécuriser le quotidien ?",
+      "options": [
+        "Éviter de mettre le patient en situation d'échec par des questions de rappel brut (ex. « Qu'as-tu fait ce matin ? »).",
+        "Formuler des phrases courtes et privilégier des choix fermés de type « oui / non ».",
+        "S'appuyer sur un carnet de mémoire co-construit et une signalétique visuelle dans le domicile.",
+        "Corriger systématiquement chaque erreur temporelle par un interrogatoire répété pour stimuler sa mémoire."
+      ],
+      "hint": "Cherchez les attitudes qui réduisent la charge cognitive et préservent la relation sans confronter brutalement le patient à ses oublis.",
+      "correct_answer": "Éviter de mettre le patient en situation d'échec par des questions de rappel brut (ex. « Qu'as-tu fait ce matin ? »)."
+    },
+    {
+      "question": "Au cours d'un programme psychoéducatif structuré en quatre modules, un patient apprend à tenir un journal de bord pour repérer les situations difficiles de sa semaine, reconnaître ses signaux d'alerte de fatigue et faire une analyse fonctionnelle de ses difficultés. À quel module cette étape correspond-elle ?",
+      "options": [
+        "Le module 3 : Compenser",
+        "Le module 2 : Observer",
+        "Le module 4 : S'adapter socialement",
+        "Le module 1 : Comprendre"
+      ],
+      "hint": "Reliez le journal de bord et le repérage des signaux d'alerte à l'action correspondante dans la progression du programme.",
+      "correct_answer": "Le module 2 : Observer"
+    },
+    {
+      "question": "Dans la chaîne causale reliant la remédiation cognitive à la reprise de la participation sociale, quelle étape constitue la condition essentielle sans laquelle l'amélioration d'une fonction cognitive isolée reste sans effet sur la vie quotidienne ?",
+      "options": [
+        "L'isolement du patient dans un environnement sans aucune distraction pendant six mois.",
+        "La passation hebdomadaire de tests neuropsychologiques standardisés en cabinet.",
+        "Le travail explicite sur le transfert et la généralisation aux situations écologiques.",
+        "L'arrêt de toute psychoéducation auprès de l'entourage dès le début de l'entraînement intensif."
+      ],
+      "hint": "Pensez au maillon qui relie la performance obtenue en séance aux activités concrètes et variées.",
+      "correct_answer": "Le travail explicite sur le transfert et la généralisation aux situations écologiques."
+    },
+    {
+      "question": "Avant d'engager un patient dans un protocole intensif de remédiation cognitive, quels prérequis cliniques et contextuels sont nécessaires pour garantir la réussite de la prise en soin ?",
+      "options": [
+        "Une pathologie stabilisée, en dehors de la phase aiguë.",
+        "Des capacités d'apprentissage préservées et une motivation à s'engager.",
+        "L'absence totale de tout trouble cognitif objectif lors du bilan initial.",
+        "Un projet de vie clairement défini et un environnement suffisamment favorable."
+      ],
+      "hint": "Identifiez les conditions médicales, cognitives, motivationnelles et environnementales indispensables au démarrage du protocole.",
+      "correct_answer": "Une pathologie stabilisée, en dehors de la phase aiguë."
+    },
+    {
+      "question": "Au sein d'une équipe pluridisciplinaire de réhabilitation, quel professionnel est plus spécifiquement chargé d'évaluer le domicile et d'aménager l'environnement matériel (comme l'éclairage, l'assise ou l'organisation du poste) pour favoriser l'autonomie ?",
+      "options": [
+        "Le psychomotricien",
+        "Le médecin MPR (Médecine Physique et de Réadaptation)",
+        "Le neuropsychologue",
+        "L'ergothérapeute"
+      ],
+      "hint": "Distinguez le professionnel centré sur l'autonomie et l'environnement matériel de ceux centrés sur le bilan cognitif ou le pilotage médical.",
+      "correct_answer": "L'ergothérapeute"
+    },
+    {
+      "question": "Dans une approche systémique de la réhabilitation psychosociale, quels rôles l'entourage (famille, conjoint) est-il amené à jouer auprès du patient ?",
+      "options": [
+        "Participer à des groupes de parole dédiés aux aidants pour prévenir l'épuisement.",
+        "Soutenir la réalisation des exercices à domicile tout en évitant la surprotection.",
+        "Comprendre les difficultés cognitives grâce à la psychoéducation et adapter sa communication.",
+        "Décider unilatéralement des objectifs de réhabilitation à la place du patient et de l'équipe."
+      ],
+      "hint": "Pensez à l'équilibre entre soutien actif, respect de l'autonomie du patient et préservation de l'aidant.",
+      "correct_answer": "Participer à des groupes de parole dédiés aux aidants pour prévenir l'épuisement."
+    },
+    {
+      "question": "Pour évaluer l'efficacité réelle d'un programme de réhabilitation psychosociale, pourquoi les chercheurs et cliniciens associent-ils des échelles comme l'IADL, le SF-36 et l'échelle de Zarit aux tests neuropsychologiques standardisés ?",
+      "options": [
+        "Parce que l'échelle de Zarit permet de diagnostiquer avec précision les anomalies de connectivité dans la dyslexie.",
+        "Parce que l'IADL mesure uniquement la vitesse de conduction axonale après stimulation transcrânienne.",
+        "Parce que les tests cognitifs ne reflètent pas toujours le fonctionnement réel, nécessitant de mesurer aussi l'autonomie, la qualité de vie et la charge des aidants.",
+        "Parce que les tests neuropsychologiques sont interdits en phase chronique après une lésion cérébrale."
+      ],
+      "hint": "Rappelez-vous que l'objectif final de la réhabilitation n'est pas la performance à un test, mais l'impact écologique sur le patient et ses proches.",
+      "correct_answer": "Parce que les tests cognitifs ne reflètent pas toujours le fonctionnement réel, nécessitant de mesurer aussi l'autonomie, la qualité de vie et la charge des aidants."
+    },
+    {
+      "question": "Lorsqu'une personne reconnaît instantanément qu'un objet posé sur une table est une clé servant à ouvrir une porte, même si elle ne se souvient pas du moment précis où elle l'a achetée, quel système de mémoire mobilise-t-elle ?",
+      "options": [
+        "La mémoire sémantique",
+        "La mémoire sensorielle visuelle",
+        "La mémoire de l'action",
+        "La mémoire épisodique"
+      ],
+      "hint": "Identifiez le système mnésique qui stocke nos connaissances générales et donne du sens aux choses.",
+      "correct_answer": "La mémoire sémantique"
+    },
+    {
+      "question": "Chez l'adulte, la neurogenèse (production de nouveaux neurones) contribue aux mécanismes cellulaires de la plasticité, mais présente une caractéristique importante. Laquelle ?",
+      "options": [
+        "Elle constitue le mécanisme principal de l'élagage synaptique durant la phase aiguë de l'AVC.",
+        "Elle permet de remplacer intégralement n'importe quelle aire corticale détruite par un traumatisme crânien.",
+        "Elle est stimulée par un état de stress chronique qui accélère la multiplication des neurones corticaux.",
+        "Elle reste limitée chez l'adulte et se restreint principalement à certaines régions comme l'hippocampe et la zone sous-ventriculaire."
+      ],
+      "hint": "Pensez à la localisation précise et aux limites quantitatives de la production de nouveaux neurones à l'âge adulte.",
+      "correct_answer": "Elle reste limitée chez l'adulte et se restreint principalement à certaines régions comme l'hippocampe et la zone sous-ventriculaire."
+    }
+  ]
+}

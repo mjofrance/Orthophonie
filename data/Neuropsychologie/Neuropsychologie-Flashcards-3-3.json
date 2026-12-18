@@ -1,0 +1,310 @@
+{
+  "title": "Neuropsychologie Flashcards 3/3",
+  "type": "flashcards",
+  "cards": [
+    {
+      "front": "Qu'est-ce que l'attention sélective ?",
+      "back": "C'est la capacité de sélectionner et prendre en compte une information précise tout en ignorant les autres."
+    },
+    {
+      "front": "Dans quel type de situation parle-t-on d'attention divisée ?",
+      "back": "Lorsqu'on doit traiter plusieurs sources d'informations simultanément ou réaliser plusieurs tâches en même temps dans un environnement complexe."
+    },
+    {
+      "front": "Quelle est la différence principale entre l'attention manifeste et l'attention cachée ?",
+      "back": "L'attention manifeste implique un déplacement simultané des récepteurs sensoriels (ex. le regard), tandis que l'attention cachée se déplace sans mouvement du regard."
+    },
+    {
+      "front": "Quels sont les deux modes d'engagement de l'attention mis en évidence par Michael Posner ?",
+      "back": "L'attention exogène (guidée par les stimuli externes) et l'attention endogène (guidée par la volonté ou la consigne)."
+    },
+    {
+      "front": "La mémoire sémantique",
+      "back": "Système de mémoire stockant nos connaissances générales et abstraites sur le monde, permettant de donner une signification aux choses."
+    },
+    {
+      "front": "Selon la Classification Internationale du Fonctionnement (CIF), à quoi correspond une déficience ?",
+      "back": "À un dysfonctionnement organique ou cérébral brut (ex. un déficit d'attention divisée)."
+    },
+    {
+      "front": "Selon le modèle de la CIF, qu'est-ce qu'une limitation d'activité ?",
+      "back": "La difficulté ou l'impossibilité d'exécuter une tâche concrète de la vie quotidienne (ex. cuisiner tout en répondant au téléphone)."
+    },
+    {
+      "front": "Comment définit-on une restriction de participation sociale ?",
+      "back": "C'est l'impact du trouble sur le rôle de la personne dans la société, sa vie professionnelle ou sociale (ex. être isolé chez soi, ne plus travailler)."
+    },
+    {
+      "front": "Quel phénomène explique qu'un patient s'améliore sur un exercice informatique précis en séance sans amélioration dans sa vie quotidienne ?",
+      "back": "L'effet d'entraînement à la tâche (practice effect) sans transfert des compétences aux situations écologiques."
+    },
+    {
+      "front": "Quel est le rôle clé de la métacognition en remédiation cognitive ?",
+      "back": "Permettre au patient d'observer son propre fonctionnement cognitif et de transférer les stratégies apprises aux situations réelles."
+    },
+    {
+      "front": "Quels sont les trois leviers d'action face à un trouble cognitif en neuropsychologie ?",
+      "back": "1. Restaurer (stimuler la fonction lésée) 2. Compenser (utiliser une stratégie interne/ruse mentale) 3. Aménager (modifier l'environnement extérieur)"
+    },
+    {
+      "front": "En réhabilitation cognitive, en quoi consiste la compensation stratégique ?",
+      "back": "À trouver une ruse mentale ou une stratégie interne utilisant des fonctions préservées pour contourner le déficit cognitif."
+    },
+    {
+      "front": "Examinez les approches théoriques illustrées ci-dessous : Quelle est la différence fondamentale entre l'approche restaurative et compensatoire ?",
+      "back": "L'approche restaurative exerce directement la fonction fragilisée par répétition, tandis que l'approche compensatoire s'appuie sur des forces préservées ou des aides externes."
+    },
+    {
+      "front": "Quel est le socle neurobiologique commun à la restauration et à la compensation cognitive ?",
+      "back": "La plasticité cérébrale."
+    },
+    {
+      "front": "Définition de la plasticité cérébrale",
+      "back": "Capacité du système nerveux à modifier sa structure et son fonctionnement en réponse à l'expérience, à l'apprentissage ou à des lésions."
+    },
+    {
+      "front": "En vous appuyant sur cette classification de la plasticité : Quel est le mécanisme principal de la plasticité développementale ?",
+      "back": "La synaptogenèse massive suivie de l'élagage synaptique au cours de la maturation (enfance et adolescence)."
+    },
+    {
+      "front": "Qu'est-ce que la plasticité adaptative ?",
+      "back": "C'est l'ensemble des modifications cérébrales liées à l'apprentissage et à la mémorisation tout au long de la vie (ex. apprentissage de la lecture ou d'un instrument)."
+    },
+    {
+      "front": "Comment se caractérise la plasticité compensatoire après une lésion cérébrale ?",
+      "back": "Par la réorganisation des réseaux cérébraux permettant à des régions intactes de prendre en charge des fonctions perdues."
+    },
+    {
+      "front": "En quoi consiste la règle d'apprentissage de Hebb concernant la plasticité synaptique ?",
+      "back": "« Les neurones qui s'activent ensemble se connectent ensemble » (renforcement ou affaiblissement des connexions selon leur co-activation)."
+    },
+    {
+      "front": "Que désignent les sigles LTP et LTD en neurophysiologie de la plasticité ?",
+      "back": "LTP : Potentialisation à Long Terme (renforcement synaptique) LTD : Dépression à Long Terme (affaiblissement synaptique)"
+    },
+    {
+      "front": "Nommez les trois structures principales du neurone responsables de la réception, de l'intégration et de la conduction du signal.",
+      "back": "1. Dendrites (réception) 2. Corps cellulaire / Soma (intégration) 3. Axone (conduction)"
+    },
+    {
+      "front": "Qu'est-ce que le « sprouting » (bourgeonnement) axonal ?",
+      "back": "C'est la formation de nouvelles branches axonales permettant à un neurone de contacter de nouveaux neurones cibles."
+    },
+    {
+      "front": "À quoi correspond la pousse dendritique au niveau structural ?",
+      "back": "À l'apparition de nouvelles épines dendritiques augmentant la surface de réception synaptique."
+    },
+    {
+      "front": "Regardez l'évolution du réseau neuronal ci-dessous : Quel est l'effet de 2 mois de stimulation cognitive sur l'architecture neuronale ?",
+      "back": "Une densification massive des connexions et du réseau d'arborisation dendritique/axonale."
+    },
+    {
+      "front": "En plasticité fonctionnelle, que signifie la « désinhibition de voies latentes » ?",
+      "back": "L'activation et le recrutement de circuits neuronaux de secours qui étaient habituellement réduits au silence."
+    },
+    {
+      "front": "Qu'illustre l'expérience de modification de la carte corticale motrice chez le singe s'entraînant sur certains doigts ?",
+      "back": "La réorganisation des cartes corticales : l'aire motrice dédiée aux doigts entraînés s'agrandit au détriment des zones non sollicitées."
+    },
+    {
+      "front": "Quel est l'effet du stress chronique sur la plasticité cérébrale ?",
+      "back": "Le stress chronique inhibe la plasticité, alors qu'un contexte émotionnel positif la facilite."
+    },
+    {
+      "front": "En phase aiguë après un AVC (0 à 3 mois), quels processus physiologiques favorisent la récupération ?",
+      "back": "La résolution de l'œdème, la reperfusion de la zone de pénombre ischémique et la désinhibition de régions adjacentes."
+    },
+    {
+      "front": "Selon la courbe temporelle de récupération post-AVC, quel type de plasticité intervient principalement dans le premier mois ?",
+      "back": "La plasticité fonctionnelle et structurale précoce."
+    },
+    {
+      "front": "Dans la récupération de l'aphasie post-AVC, quelle réorganisation offre le meilleur pronostic ?",
+      "back": "La réactivation des réseaux langagiers préservés de l'hémisphère gauche plutôt qu'un transfert complet vers l'hémisphère droit."
+    },
+    {
+      "front": "Quels sont les facteurs pronostiques de la récupération cognitive après une lésion cérébrale ?",
+      "back": "Le volume lésionnel, la localisation de la lésion, l'âge au moment de la lésion et la réserve cognitive (niveau d'éducation, bilinguisme)."
+    },
+    {
+      "front": "Pourquoi la répétition massive et la gradation de la difficulté sont-elles essentielles en remédiation cognitive ?",
+      "back": "Elles favorisent des modifications synaptiques durables et maintiennent le patient dans sa zone proximale de développement sans découragement."
+    },
+    {
+      "front": "Quel est le rôle du feedback et de la motivation au niveau neurobiologique lors des exercices de remédiation ?",
+      "back": "Le renforcement positif active les circuits de récompense dopaminergiques, ce qui facilite la consolidation des apprentissages."
+    },
+    {
+      "front": "Qu'est-ce que la plasticité maladaptative ?",
+      "back": "Une réorganisation cérébrale inadaptée qui maintient ou aggrave le déficit (ex. l'hyperactivité de l'hémisphère droit inhibant l'hémisphère gauche dans l'aphasie)."
+    },
+    {
+      "front": "Quelle est la définition globale de la réhabilitation psychosociale ?",
+      "back": "C'est un processus visant à restaurer le meilleur niveau de fonctionnement et de qualité de vie possible pour des personnes ayant des troubles cognitifs, psychiques ou comportementaux."
+    },
+    {
+      "front": "Observez le schéma des piliers de la réhabilitation : Quels sont les trois piliers de la réhabilitation psychosociale ?",
+      "back": "1. Remédiation cognitive 2. Psychoéducation 3. Stimulation cognitive"
+    },
+    {
+      "front": "Dans le modèle bio-psycho-social de la santé, que comprend la dimension psychologique ?",
+      "back": "Le stress, l'anxiété, la dépression, les antécédents traumatiques, le catastrophisme et l'estime de soi."
+    },
+    {
+      "front": "En réhabilitation psychosociale, que signifie le principe d'« empowerment » ?",
+      "back": "Redonner au patient son pouvoir d'agir et le rendre acteur central de sa propre prise en charge."
+    },
+    {
+      "front": "Quelle est la cible principale de la psychoéducation cognitive ?",
+      "back": "Informer, former et accompagner le patient et ses proches sur les mécanismes des troubles pour favoriser l'adaptation au quotidien."
+    },
+    {
+      "front": "Dans le modèle écologique de Bronfenbrenner, qu'est-ce que l'Ontosystème ?",
+      "back": "Le niveau individuel comprenant les caractéristiques propres du sujet (composantes biologiques, cognitives, physiques et socio-affectives)."
+    },
+    {
+      "front": "Dans le modèle écologique de Bronfenbrenner, à quoi correspond le Microsystème ?",
+      "back": "L'environnement immédiat de l'individu (famille, école, milieu de travail, amis proches)."
+    },
+    {
+      "front": "Quels sont les effets psychosociaux directs de la stimulation cognitive en groupe ?",
+      "back": "Lutter contre l'isolement social, maintenir l'identité et le rôle social, préserver l'estime de soi et créer des liens entre participants."
+    },
+    {
+      "front": "Pour quelle population la stimulation cognitive est-elle particulièrement indiquée en EHPAD ou hôpital de jour ?",
+      "back": "Les personnes âgées présentant un déficit cognitif léger (MCI) ou une démence débutante à modérée."
+    },
+    {
+      "front": "Dans la prise en charge d'un enfant avec TDAH (programme Barkley), quel est l'objectif de la psychoéducation auprès des parents ?",
+      "back": "Expliquer le déficit d'inhibition (« frein cérébral ») pour déculpabiliser la dynamique parentale et faire comprendre que l'inattention n'est pas de la mauvaise volonté."
+    },
+    {
+      "front": "Quelle stratégie d'organisation temporelle s'appuie sur des tranches d'effort concentré de 25 minutes (ex. méthode Pomodoro adaptative) ?",
+      "back": "Une stratégie d'Éducation Thérapeutique (ETP) pour la gestion de l'énergie et la prévention de la fatigue cognitive (pacing)."
+    },
+    {
+      "front": "En prise en soins de la maladie d'Alzheimer débutante, pourquoi rééduquer via la mémoire procédurale ?",
+      "back": "Parce que la mémoire procédurale (savoir-faire automatiques) reste longtemps préservée alors que la mémoire épisodique est sévèrement altérée."
+    },
+    {
+      "front": "Qu'est-ce que la technique d'apprentissage par récupération espacée ?",
+      "back": "Une méthode de remédiation consistant à faire rappeler une information à des intervalles de temps de plus en plus longs pour consolider l'ancrage."
+    },
+    {
+      "front": "Quels sont les 4 modules classiques d'un programme de psychoéducation cognitive ?",
+      "back": "1. Comprendre (mécanismes et troubles) 2. Observer (auto-observation et signaux d'alerte) 3. Compenser (aides externes et internes) 4. S'adapter socialement (communication et aménagements)"
+    },
+    {
+      "front": "Quelle est la caractéristique principale de l'Éducation Thérapeutique du Patient (ETP) par rapport à la simple information ?",
+      "back": "L'acquisition par le patient de compétences d'auto-soin et d'adaptation concrète aux situations de sa vie quotidienne."
+    },
+    {
+      "front": "Regardez l'illustration de la chaîne causale en remédiation cognitive : Quelle est la condition essentielle pour passer du progrès en séance à l'amélioration dans la vie réelle ?",
+      "back": "Le travail explicite sur le transfert et la généralisation aux situations écologiques."
+    },
+    {
+      "front": "Quelles sont les 4 phases séquentielles d'un protocole de remédiation cognitive en réhabilitation ?",
+      "back": "Phase 1 : Évaluation initiale Phase 2 : Hiérarchisation des cibles Phase 3 : Entraînement intensif Phase 4 : Généralisation et transfert"
+    },
+    {
+      "front": "Quels prérequis sont indispensables chez le patient pour engager un programme de remédiation cognitive ?",
+      "back": "Une motivation à s'engager, une pathologie stabilisée (hors phase aiguë), des capacités d'apprentissage préservées et un projet de vie défini."
+    },
+    {
+      "front": "Comparaison : Rôle du patient en stimulation vs remédiation cognitive",
+      "back": "En stimulation cognitive, le patient est un participant actif d'un groupe axé sur le maintien social. En remédiation, il agit comme un « athlète cognitif » réalisant un entraînement ciblé et répété."
+    },
+    {
+      "front": "Dans une équipe de réhabilitation, quel est le rôle spécifique du médecin spécialiste en Physique et de Réadaptation (MPR) ?",
+      "back": "Le pilotage global du projet de réhabilitation médicale du patient."
+    },
+    {
+      "front": "Dans l'équipe pluridisciplinaire, quel professionnel s'occupe spécifiquement de l'aménagement de l'environnement et de l'autonomie dans les gestes de la vie quotidienne ?",
+      "back": "L'ergothérapeute."
+    },
+    {
+      "front": "Pourquoi les tests neuropsychologiques standardisés sont-ils « nécessaires mais insuffisants » pour évaluer le succès d'une réhabilitation ?",
+      "back": "Parce qu'un score élevé au test n'est pas toujours corrélé avec le fonctionnement réel, l'autonomie et la qualité de vie au quotidien."
+    },
+    {
+      "front": "Citez deux échelles validées servant à évaluer l'autonomie fonctionnelle au quotidien (IADL / MIF).",
+      "back": "1. IADL (Instrumental Activities of Daily Living) 2. MIF (Mesure d'Indépendance Fonctionnelle)"
+    },
+    {
+      "front": "Quel outil permet de mesurer le fardeau et le niveau de charge émotionnelle/physique des aidants familiaux ?",
+      "back": "L'Échelle de Zarit (Zarit Burden Interview)."
+    },
+    {
+      "front": "Quelles sont les trois dimensions d'évaluation psychosociale de la réhabilitation au-delà des bilans cognitifs ?",
+      "back": "1. Mesures fonctionnelles (échelles d'autonomie et de participation) 2. Mesures environnementales (charge des aidants, retour aux activités) 3. Mesures économiques (coût-efficacité, arrêts de travail évités)"
+    },
+    {
+      "front": "En réhabilitation cognitive, qu'entend-on par l'approche « Recovery » (rétablissement) ?",
+      "back": "Une approche axée sur le rétablissement personnel, le sens de la vie et l'autodétermination, au-delà de la simple guérison ou rémission des symptômes."
+    },
+    {
+      "front": "Techniques de neuromodulation non invasives",
+      "back": "Techniques telles que la tDCS (stimulation transcrânienne à courant continu) et la TMS (stimulation magnétique transcrânienne) modulant l'excitabilité corticale."
+    },
+    {
+      "front": "Qu'est-ce que le neurofeedback ?",
+      "back": "Une technique innovante permettant au patient d'apprendre à réguler volontairement son activité cérébrale grâce à un retour d'information visuel ou auditif en temps réel."
+    },
+    {
+      "front": "En neurophysiologie, que signifie le terme « synaptogenèse » ?",
+      "back": "La formation de nouvelles synapses entre les neurones."
+    },
+    {
+      "front": "La neurogenèse chez l'adulte",
+      "back": "La production de nouveaux neurones chez l'adulte, restreinte à certaines zones spécifiques du cerveau comme l'hippocampe."
+    },
+    {
+      "front": "Qu'est-ce que le « brain fog » (brouillard mental) fréquemment rapporté en consultation post-chimiothérapie (« chemo brain ») ?",
+      "back": "Un ensemble de plaintes cognitives incluant des baisses d'attention, un ralentissement du traitement et des troubles de mémoire de travail liés à la toxicité transitoire des traitements."
+    },
+    {
+      "front": "Comment l'aménagement de l'environnement d'apprentissage (zone épurée, Time Timer) aide-t-il l'enfant TDAH ?",
+      "back": "En réduisant les distracteurs externes et en matérialisant visuellement le temps pour suppléer le déficit d'inhibition attentionnelle."
+    },
+    {
+      "front": "Quelle est l'utilité du carnet de mémoire chez un patient présentant un trouble amnésique débutant ?",
+      "back": "Servir d'aide externe (outil de compensation) récapitulant les informations clés de la journée, les repères temporels et les contacts importants."
+    },
+    {
+      "front": "Quel est le but d'un mi-temps thérapeutique dans un parcours de réhabilitation professionnelle ?",
+      "back": "Permettre une reprise d'activité progressive en évitant la survenue d'une fatigabilité cognitive massive."
+    },
+    {
+      "front": "En remédiation cognitive, qu'est-ce que la spécificité de la tâche ?",
+      "back": "Le fait que les modifications plastiques soient ciblées sur les circuits entraînés ; les exercices doivent donc cibler très précisément le processus déficitaire."
+    },
+    {
+      "front": "Dans le programme de remédiation RECOS destiné aux patients schizophrènes, quelles sont les cibles cognitives principales ?",
+      "back": "La mémoire, l'attention, les fonctions exécutives et la cognition sociale."
+    },
+    {
+      "front": "Qu'est-ce que l'élagage synaptique ?",
+      "back": "Le processus de suppression des synapses inutilisées ou redondantes au cours du développement pour optimiser l'efficacité des réseaux cérébraux."
+    },
+    {
+      "front": "Quelle est la différence d'orientation temporelle entre la stimulation cognitive et la remédiation cognitive ?",
+      "back": "La stimulation s'inscrit dans le long terme (maintien et prévention du déclin), tandis que la remédiation s'inscrit dans le moyen terme (récupération d'objectifs ciblés)."
+    },
+    {
+      "front": "Pourquoi est-il nécessaire d'impliquer l'entourage dans la psychoéducation d'un patient cérébrolésé ?",
+      "back": "Pour faire comprendre les difficultés invisibles, éviter la surprotection ou les malentendus, et faciliter la mise en place des aménagements à domicile."
+    },
+    {
+      "front": "Quelle est la définition d'un « pair-aidant » ou patient expert en réhabilitation ?",
+      "back": "Un patient vivant avec une pathologie stabilisée qui partage son expérience et apporte un soutien concret et bienveillant à d'autres patients."
+    },
+    {
+      "front": "Quels sont les trois sous-systèmes sensoriels de mémoire étudiés en psychologie cognitive ?",
+      "back": "1. La mémoire sensorielle visuelle (iconique) 2. La mémoire sensorielle auditive (échoïque) 3. La mémoire des images / de l'action"
+    },
+    {
+      "front": "Comment se définit la posture d'« espoir réaliste » pour le neuropsychologue en réhabilitation ?",
+      "back": "Accompagner le patient avec optimisme quant à son potentiel de plasticité tout en restant lucide sur les limites et les séquelles résiduelles."
+    }
+  ]
+}

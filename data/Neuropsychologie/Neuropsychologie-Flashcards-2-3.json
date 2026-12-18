@@ -1,0 +1,182 @@
+{
+  "title": "Neuropsychologie Flashcards 2/3",
+  "type": "flashcards",
+  "cards": [
+    {
+      "front": "Qu'appelle-t-on la « corrected recognition » (reconnaissance corrigée) dans les tâches de mémoire ?",
+      "back": "Un score de performance de reconnaissance qui prend en compte à la fois les bonnes réponses (détections correctes) et les erreurs (fausses alarmes)."
+    },
+    {
+      "front": "Comment l'intensité émotionnelle influence-t-elle la reconnaissance des items négatifs vs positifs (Steinmetz & Kensinger, 2009) ?",
+      "back": "Les items négatifs sont mieux reconnus qu'ils soient intenses ou non, alors que les items positifs ne sont mieux reconnus que s'ils sont intenses."
+    },
+    {
+      "front": "En psychologie cognitive, qu'est-ce que l'interférence proactive ?",
+      "back": "Un phénomène où des informations acquises dans le passé rendent plus difficile l'acquisition de nouvelles informations."
+    },
+    {
+      "front": "En psychologie cognitive, qu'est-ce que l'interférence rétroactive ?",
+      "back": "Un phénomène où l'acquisition de nouvelles informations rend plus difficile la remémoration d'informations anciennes."
+    },
+    {
+      "front": "Quelle est la caractéristique principale du rappel libre (RL) ?",
+      "back": "Le sujet doit restituer les éléments mémorisés dans l'ordre qu'il souhaite, sans aucun indice fourni."
+    },
+    {
+      "front": "Quelle est la caractéristique principale du rappel indicé (RI) ?",
+      "back": "Le sujet doit restituer les éléments appris en s'aidant d'indices fournis par l'expérimentateur (ex: catégories, amorces)."
+    },
+    {
+      "front": "Dans une tâche de reconnaissance mnésique, comment définit-on une fausse reconnaissance (ou fausse alarme) ?",
+      "back": "Le fait de répondre qu'un item distracteur (non présenté auparavant) était présent dans la liste d'apprentissage."
+    },
+    {
+      "front": "Dans une tâche de reconnaissance, à quoi correspond un « rejet correct » ?",
+      "back": "Au fait d'identifier correctement un item distracteur comme n'ayant pas été présenté lors de l'apprentissage."
+    },
+    {
+      "front": "Dans l'étude de Bahrick et Wittlinger (1975), quelle tâche montre la meilleure stabilité de performance au fil des décennies ?",
+      "back": "La tâche de reconnaissance (noms et photos), qui reste à des niveaux élevés même après 35 à 48 ans, contrairement au rappel libre."
+    },
+    {
+      "front": "Dans l'étude des faux souvenirs, quelle est l'idée clé de l'approche constructiviste de la mémoire ?",
+      "back": "La mémoire ne fonctionne pas comme un enregistreur fidèle, mais reconstruit activement les souvenirs à partir de connaissances et contextes."
+    },
+    {
+      "front": "Selon l'hypothèse multi-processus du paradigme DRM (Roediger et al., 2001), quel mécanisme automatique produit des fausses reconnaissances ?",
+      "back": "L'activation implicite automatique des connaissances sémantiques associées aux mots réellement présentés."
+    },
+    {
+      "front": "Dans le paradigme DRM, quel est le rôle du contrôle de la source (source monitoring) ?",
+      "back": "Évaluer et juger après coup l'origine et le contexte d'apparition d'un souvenir pour déterminer s'il a été perçu ou imaginé."
+    },
+    {
+      "front": "En mémoire épisodique, que désigne la « source » d'un souvenir ?",
+      "back": "Le contexte spatiotemporel et les conditions d'acquisition spécifiques dans lesquelles l'événement a été vécu."
+    },
+    {
+      "front": "En psychologie cognitive, qu'est-ce que l'effet de primauté lors du rappel d'une liste de mots ?",
+      "back": "Le meilleur rappel des premiers mots de la liste, s'explicant par leur transfert en mémoire à long terme (MLT)."
+    },
+    {
+      "front": "En psychologie cognitive, qu'est-ce que l'effet de récence lors du rappel d'une liste de mots ?",
+      "back": "Le meilleur rappel des derniers mots de la liste, reflétant la présence de ces informations en mémoire à court terme (MCT)."
+    },
+    {
+      "front": "Comment l'expérience de Glanzer et Cunitz (1966) démontre-t-elle l'indépendance entre MCT et MLT ?",
+      "back": "Un délai compté avant le rappel abolit l'effet de récence (MCT) tout en laissant intact l'effet de primauté (MLT)."
+    },
+    {
+      "front": "Dans la typologie théorique de William James (1890), à quoi correspondent la mémoire primaire et la mémoire secondaire ?",
+      "back": "La mémoire primaire concerne le présent psychologique (conscience immédiate), tandis que la mémoire secondaire concerne le passé psychologique."
+    },
+    {
+      "front": "Comment s'organise l'information dans le modèle modal de la mémoire d'Atkinson et Shiffrin (1968) ?",
+      "back": "L'information traverse successivement les registres sensoriels, la mémoire à court terme (MCT), puis s'encode en mémoire à long terme (MLT)."
+    },
+    {
+      "front": "Quelle est la durée typique de conservation de l'information dans les registres sensoriels ?",
+      "back": "Moins d'une seconde ($< 1\\text{ s}$)."
+    },
+    {
+      "front": "Quelle est la différence conceptuelle majeure entre la mémoire à court terme (MCT) et la mémoire de travail (MT) ?",
+      "back": "La MCT ne fait que stocker temporairement l'information, alors que la MT stocke ET réalise un traitement simultané de cette information."
+    },
+    {
+      "front": "Donnez un exemple d'évaluation ciblant spécifiquement la mémoire de travail (MT) plutôt que la simple mémoire à court terme (MCT).",
+      "back": "Calculer la somme d'une suite de chiffres présentés (stockage + traitement), contre simplement répéter la suite à l'endroit (MCT)."
+    },
+    {
+      "front": "Qu'ont révélé les travaux princeps de Brooks (1968) sur l'architecture de la mémoire à court terme ?",
+      "back": "Ils ont prouvé l'existence de sous-systèmes spécialisés distincts pour le traitement verbal et le traitement visuo-spatial."
+    },
+    {
+      "front": "Dans l'expérience de Brooks (1968), pourquoi les temps de réponse explosent-ils lorsque la tâche et la réponse sont toutes deux visuo-spatiales ?",
+      "back": "À cause d'une interférence spécifique due au fait que la tâche et la réponse sollicitent simultanément le même sous-système visuo-spatial."
+    },
+    {
+      "front": "Quels sont les trois sous-systèmes du modèle tripartie originel de mémoire de travail de Baddeley et Hitch (1974) ?",
+      "back": "L'administrateur central (système central exécutif), la boucle phonologique (articulatoire) et le calepin visuo-spatial."
+    },
+    {
+      "front": "Quel composant a été ajouté par Baddeley en 2000 dans son modèle de la mémoire de travail ?",
+      "back": "Le tampon épisodique (Buffer Épisodique)."
+    },
+    {
+      "front": "Au sein de la boucle phonologique (Baddeley, 1986), quelle est la fonction du stock phonologique ?",
+      "back": "C'est un composant passif qui retient l'information sous forme verbalisée pendant une durée très brève (1,5 à 2 secondes) avant déclin."
+    },
+    {
+      "front": "Au sein de la boucle phonologique (Baddeley, 1986), quel est le rôle de la récapitulation articulatoire ?",
+      "back": "C'est un processus actif d'auto-répétition subvocale qui rafraîchit la trace mnésique et empêche son déclin dans le stock phonologique."
+    },
+    {
+      "front": "Comment Cowan (1988) conçoit-il l'architecture de la mémoire comparativement à Baddeley ?",
+      "back": "Comme un système unique intégré : la MCT est la partie activée de la MLT, et le focus attentionnel rassemble les éléments au centre de l'attention."
+    },
+    {
+      "front": "Selon Miyake et al. (2000), quelles sont les trois grandes fonctions exécutives autonomes de la mémoire de travail ?",
+      "back": "La mise à jour (updating), la flexibilité mentale (shifting) et l'inhibition (inhibition)."
+    },
+    {
+      "front": "Quelle tâche classique est utilisée pour évaluer la fonction exécutive de mise à jour (updating) ?",
+      "back": "La tâche N-Back."
+    },
+    {
+      "front": "Quelle tâche classique est utilisée pour évaluer la fonction exécutive d'inhibition ?",
+      "back": "Le test de Stroop."
+    },
+    {
+      "front": "Quelle tâche classique est utilisée pour évaluer la fonction exécutive de flexibilité mentale (shifting) ?",
+      "back": "Le Trail Making Test (TMT)."
+    },
+    {
+      "front": "Selon la synthèse sur les sources de l'oubli, quel est le mécanisme majeur d'oubli en MCT/MT vs en MLT ?",
+      "back": "Le déclin temporel de la trace mnésique est la source majeure d'oubli en MCT/MT, tandis que l'interférence est la source majeure d'oubli en MLT."
+    },
+    {
+      "front": "Qu'est-ce qu'une simple dissociation en neuropsychologie cognitive ?",
+      "back": "L'observation qu'un patient atteint d'une lésion présente un déficit à la tâche A mais réussit la tâche B."
+    },
+    {
+      "front": "Pourquoi une simple dissociation ne suffit-elle pas à prouver l'existence de deux systèmes cognitifs distincts ?",
+      "back": "Parce que la différence de performance peut simplement s'expliquer par une différence de difficulté relative entre les deux tâches."
+    },
+    {
+      "front": "Qu'est-ce qu'une double dissociation en neuropsychologie ?",
+      "back": "La présence du patient 1 (échec tâche A, réussite tâche B) et du patient 2 (réussite tâche A, échec tâche B), prouvant deux systèmes indépendants."
+    },
+    {
+      "front": "Quelles étaient les caractéristiques mnésiques du patient HM (Scoville & Milner, 1957) ?",
+      "back": "Empan de mémoire à court terme normal ($\\approx 7$), effet de récence préservé, mais incapacité d'apprentissage en MLT (effet de primauté absent)."
+    },
+    {
+      "front": "Quelles étaient les caractéristiques mnésiques du patient KF (Shallice & Warrington, 1970) ?",
+      "back": "Empan de MCT très altéré ($\\approx 2$), mais capacité d'apprentissage à long terme préservée (effet de primauté observé)."
+    },
+    {
+      "front": "En quoi la double dissociation formée par les patients HM et KF a-t-elle remis en cause le modèle d'Atkinson et Shiffrin ?",
+      "back": "Elle a démontré qu'un passage préalable obligatoire de l'information par la MCT n'est pas nécessaire pour former des souvenirs à long terme (MLT)."
+    },
+    {
+      "front": "Dans le contexte du vieillissement cognitif, qu'est-ce que le phénomène de « dédifférenciation » cérébrale ?",
+      "back": "La diminution de la spécialisation/latéralisation des régions cérébrales, entraînant le recrutement de régions supplémentaires ou controlatérales."
+    },
+    {
+      "front": "Quelles sont les trois natures possibles des effets de la dédifférenciation cérébrale chez les sujets âgés ?",
+      "back": "Neutres (sans impact sur les performances), compensatoires (amélioration des performances) ou pathologiques (déclin des performances)."
+    },
+    {
+      "front": "Quelle région du cortex cérébral est surlignée sur ce schéma anatomique ?",
+      "back": "Le lobule pariétal supérieur (Superior Parietal Lobule)."
+    },
+    {
+      "front": "Sur le plan anatomique, où se situe la lésion cérébrale majeure ayant causé le syndrome amnésique du patient HM ?",
+      "back": "Lobe temporal interne bilatéral (incluant l'hippocampe)."
+    },
+    {
+      "front": "Sur le plan anatomique, quelle région cérébrale était lésée chez le patient KF ?",
+      "back": "Le cortex pariétal gauche."
+    }
+  ]
+}

@@ -184,13 +184,33 @@
       "name": "Neuropsychologie",
       "items": [
         {
-          "title": "Neuropsychologie Flashcards",
-          "href": "./data/Neuropsychologie/Neuropsychologie-Flashcards.json",
+          "title": "Neuropsychologie Flashcards 1/3",
+          "href": "./data/Neuropsychologie/Neuropsychologie-Flashcards-1-3.json",
           "type": "flashcards"
         },
         {
-          "title": "Neuropsychologie Quiz",
-          "href": "./data/Neuropsychologie/Neuropsychologie-Quiz.json",
+          "title": "Neuropsychologie Flashcards 2/3",
+          "href": "./data/Neuropsychologie/Neuropsychologie-Flashcards-2-3.json",
+          "type": "flashcards"
+        },
+        {
+          "title": "Neuropsychologie Flashcards 3/3",
+          "href": "./data/Neuropsychologie/Neuropsychologie-Flashcards-3-3.json",
+          "type": "flashcards"
+        },
+        {
+          "title": "Neuropsychologie Quiz 1/3",
+          "href": "./data/Neuropsychologie/Neuropsychologie-Quiz-1-3.json",
+          "type": "quiz"
+        },
+        {
+          "title": "Neuropsychologie Quiz 2/3",
+          "href": "./data/Neuropsychologie/Neuropsychologie-Quiz-2-3.json",
+          "type": "quiz"
+        },
+        {
+          "title": "Neuropsychologie Quiz 3/3",
+          "href": "./data/Neuropsychologie/Neuropsychologie-Quiz-3-3.json",
           "type": "quiz"
         }
       ]
