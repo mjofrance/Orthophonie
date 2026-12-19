@@ -1,0 +1,182 @@
+{
+  "title": "Statistiques-Psychométrie Flashcards 2/2",
+  "type": "flashcards",
+  "cards": [
+    {
+      "front": "Qu'est-ce que la psychométrie (ou métrologie) ?",
+      "back": "La science de la mesure des phénomènes psychologiques, visant à garantir une mesure fiable, non biaisée et cliniquement utile."
+    },
+    {
+      "front": "En démarche d'évaluation clinique, comment est définie la notion de « mesurer » ?",
+      "back": "Associer un objet (symptôme, comportement, handicap) à une quantité selon des règles déterminées et reproductibles."
+    },
+    {
+      "front": "Selon le modèle fondamental de la mesure : Comment s'effectue le passage des observations aux nombres ?",
+      "back": "Par l'application rigoureuse de règles de correspondance prédéfinies et reproductibles."
+    },
+    {
+      "front": "Quelle est la relation fondamentale entre l'approche qualitative et l'approche quantitative en clinique ?",
+      "back": "Elles sont complémentaires et indissociables pour obtenir une évaluation complète."
+    },
+    {
+      "front": "Quel est le principal avantage de l'approche qualitative en évaluation clinique ?",
+      "back": "Elle permet d'appréhender l'individu dans sa globalité et de prendre en compte des éléments difficilement quantifiables."
+    },
+    {
+      "front": "Quel est le principal inconvénient de l'approche qualitative ?",
+      "back": "Elle repose entièrement sur la subjectivité de l'évaluateur et du patient, entraînant un risque important d'erreurs et de biais."
+    },
+    {
+      "front": "Quel est le principal avantage de l'approche quantitative ?",
+      "back": "Elle offre une mesure objective relativement exempte de biais cognitifs."
+    },
+    {
+      "front": "Quel est le principal inconvénient de l'approche quantitative ?",
+      "back": "C'est une approche restrictive qui ne saisit pas à elle seule la complexité de l'être humain."
+    },
+    {
+      "front": "En évaluation clinique, en quoi consiste le biais affectif ?",
+      "back": "Juger de manière plus positive une personne que l'on apprécie ou qui évoque une émotion positive."
+    },
+    {
+      "front": "Qu'est-ce que l'effet « similar-to-me » ?",
+      "back": "Un biais affectif où l'on évalue plus favorablement une personne qui partage des caractéristiques communes avec soi."
+    },
+    {
+      "front": "En quoi consiste l'effet de halo lors d'une évaluation ?",
+      "back": "La tendance à généraliser une impression globale (ou une caractéristique marquante) à l'ensemble des traits de l'individu."
+    },
+    {
+      "front": "Qu'est-ce qu'un biais attentionnel chez le clinicien ?",
+      "back": "Focaliser son attention sur certains aspects ou symptômes spécifiques au détriment d'autres informations pourtant utiles."
+    },
+    {
+      "front": "Qu'est-ce que le biais mnésique lors du recueil clinique ?",
+      "back": "Une altération du jugement provoquée par la sélection ou la déformation involontaire des souvenirs retenus."
+    },
+    {
+      "front": "En clinique, en quoi consiste le biais de confirmation ?",
+      "back": "Privilégier et retenir les informations qui confirment son hypothèse initiale tout en ignorant les données contraires."
+    },
+    {
+      "front": "Qu'est-ce que l'effet Dunning-Kruger ?",
+      "back": "Un biais cognitif où les personnes peu compétentes surévaluent leurs capacités, tandis que les experts ont tendance à sous-estimer les leurs."
+    },
+    {
+      "front": "Qu'est-ce que l'effet placebo dans le contexte de l'évaluation ou du traitement ?",
+      "back": "L'amélioration clinique observée due aux attentes et croyances du patient plutôt qu'à l'action spécifique d'un traitement."
+    },
+    {
+      "front": "Pourquoi les tests psychométriques sont-ils des outils irremplaçables pour le clinicien ?",
+      "back": "Parce qu'ils fournissent des mesures objectives prémunissant partiellement l'évaluateur contre ses propres biais cognitifs."
+    },
+    {
+      "front": "Pourquoi un test quantitatif réussi peut-il parfois dissimuler des difficultés réelles ?",
+      "back": "Car le test isole une fonction spécifique et ne reflète pas toujours la totalité du fonctionnement quotidien ou les stratégies de compensation du sujet."
+    },
+    {
+      "front": "Que signifie « standardiser » un test psychologique ?",
+      "back": "Définir de manière très précise et identique pour tous les conditions de passation, les consignes, le matériel, la cotation et l'interprétation d'un test."
+    },
+    {
+      "front": "Quel est l'objectif fondamental de la standardisation d'un test ?",
+      "back": "Garantir l'objectivité de la mesure et permettre la comparaison directe des résultats d'un individu avec les normes (étalonnage)."
+    },
+    {
+      "front": "Quelles sont les deux conséquences directes du non-respect de la standardisation lors d'une évaluation ?",
+      "back": "1. L'introduction d'erreurs dans le calcul des scores. 2. L'impossibilité de comparer les résultats à l'étalonnage de référence."
+    },
+    {
+      "front": "Donner des indices ou encourager un patient pendant la passation d'un test constitue _____.",
+      "back": "une violation de la standardisation (qui invalide la comparaison avec l'étalonnage)."
+    },
+    {
+      "front": "Quels sont les 5 grands types de tests utilisés en psychologie ?",
+      "back": "1. Épreuves d'aptitude 2. Questionnaires 3. Entretiens semi-structurés 4. Grilles d'observation 5. Tests projectifs"
+    },
+    {
+      "front": "Qu'est-ce qu'une épreuve d'aptitude ?",
+      "back": "Une tâche problème administrée à l'individu afin d'évaluer son degré de réussite et ses performances cognitives."
+    },
+    {
+      "front": "À quelle catégorie de tests appartient cette épreuve de manipulation de cubes (cubes de Kohs) ?",
+      "back": "Aux épreuves d'aptitude (évaluant les capacités visuo-spatiales et le raisonnement)."
+    },
+    {
+      "front": "Pour quel type d'évaluation clinique utilise-t-on principalement les échelles de Wechsler (WISC, WAIS) ?",
+      "back": "L'évaluation de l'intelligence (pour le diagnostic de déficience intellectuelle ou de haut potentiel intellectuel)."
+    },
+    {
+      "front": "Quelle fonction cognitive majeure le test du RL/RI-16 vise-t-il à évaluer ?",
+      "back": "La mémoire à long terme (utilisé notamment dans le diagnostic de la maladie d'Alzheimer / DTA)."
+    },
+    {
+      "front": "Quel est l'objectif clinique principal du test de l'Alouette ?",
+      "back": "L'évaluation de la lecture et le dépistage de la dyslexie."
+    },
+    {
+      "front": "Quelle est la fonction principale du MMS (Mini-Mental State) ?",
+      "back": "Le dépistage rapide d'une détérioration ou d'un trouble cognitif global."
+    },
+    {
+      "front": "Dans le cadre des questionnaires, quelle est la différence entre auto-évaluation et hétéro-évaluation ?",
+      "back": "Auto-évaluation : le sujet répond lui-même sur son propre fonctionnement. Hétéro-évaluation : un tiers (proche, soignant) évalue le sujet."
+    },
+    {
+      "front": "Dans quel cas clinique l'hétéro-évaluation est-elle particulièrement indiquée par rapport à l'auto-évaluation ?",
+      "back": "Chez les patients non-verbaux, déments ou présentant une anosognosie (déni de leurs difficultés)."
+    },
+    {
+      "front": "En quoi consiste un entretien semi-structuré (ou semi-directif) ?",
+      "back": "Un échange guidé où l'évaluateur aborde de manière flexible une liste de thèmes prédéfinis."
+    },
+    {
+      "front": "Qu'est-ce qu'une grille d'observation en évaluation psychologique ?",
+      "back": "Un outil permettant d'observer et de coder de façon standardisée les comportements d'une personne placés dans une situation précise."
+    },
+    {
+      "front": "Dans quel contexte clinique utilise-t-on l'outil d'observation ADOS (Autism Diagnostic Observation Schedule) ?",
+      "back": "Pour l'évaluation et le diagnostic des troubles du spectre de l'autisme, notamment chez l'enfant sans langage oral."
+    },
+    {
+      "front": "Qu'est-ce qu'un test projectif ?",
+      "back": "Un épreuve où l'on analyse les réponses et interprétations spontanées du sujet face à du matériel ou des situations ambiguës."
+    },
+    {
+      "front": "Selon la classification des tests projectifs de Frank, à quel type d'épreuve appartient le « dessin du bonhomme » ?",
+      "back": "Aux méthodes constructives."
+    },
+    {
+      "front": "Un test psychologique est-il intrinsèquement plus fiable qu'un avis clinique subjectif ?",
+      "back": "Non. Un test peut être invalide, mal traduit, mal sélectionné par rapport à la demande ou mal administré."
+    },
+    {
+      "front": "Qu'est-ce que l'effet Forer (ou effet Barnum) ?",
+      "back": "La tendance d'un individu à accepter une description de personnalité vague et générale comme s'appliquant spécifiquement à lui-même."
+    },
+    {
+      "front": "Pourquoi l'effet Forer démontre-t-il qu'un test ne peut pas être validé uniquement par l'accord du patient ?",
+      "back": "Parce que les sujets trouvent presque toujours des descriptions vagues pertinentes, même quand le test ne mesure rien de réel."
+    },
+    {
+      "front": "Pourquoi la phrénologie constitue-t-elle un exemple d'erreur de mesure en psychologie ?",
+      "back": "Parce que mesurer physiquement la forme du crâne ne constitue pas une mesure scientifiquement valide des aptitudes psychologiques."
+    },
+    {
+      "front": "Pourquoi l'expression « mesure ne veut pas dire bonne mesure » est-elle centrale en psychométrie ?",
+      "back": "Parce qu me attribuer des chiffres ou scores à une observation ne garantit pas la qualité, la fiabilité ni la pertinence clinique de cet outil."
+    },
+    {
+      "front": "Citez 3 raisons majeures pour lesquelles un clinicien doit se former à la psychométrie.",
+      "back": "1. Choisir correctement les tests adaptés. 2. Savoir lire et analyser le manuel technique d'un test. 3. Interpréter correctement les résultats bruts et normés."
+    },
+    {
+      "front": "Dans le manuel technique d'un test, que désigne la fidélité « test-retest » ?",
+      "back": "La stabilité des scores obtenus par les mêmes individus lors de deux passations successives du même test à des moments différents."
+    },
+    {
+      "front": "Dans un manuel de test psychologique, que mesure l'indice de consistance interne (ex: Alpha de Cronbach) ?",
+      "back": "L'homogénéité des différents items d'un test, c'est-à-dire leur capacité à mesurer un seul et même construct."
+    }
+  ]
+}

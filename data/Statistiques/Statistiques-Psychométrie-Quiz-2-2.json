@@ -1,0 +1,292 @@
+{
+  "title": "Statistiques-Psychométrie Quiz 2/2",
+  "type": "quiz",
+  "questions": [
+    {
+      "question": "Un psychologue réalise un bilan complet à l'issue d'un programme de rééducation de six mois auprès d'un patient. Quel objectif professionnel majeur justifie cette évaluation de fin de prise en charge ?",
+      "options": [
+        "Remplacer définitivement l'entretien clinique initial par des scores chiffrés plus rapides à archiver.",
+        "Établir un diagnostic rétroactif afin de vérifier si la demande initiale du patient était légitime.",
+        "Argumenter l'utilité clinique de l'intervention, décider de la suite du parcours et ajuster sa pratique à long terme.",
+        "Garantir l'absence totale de biais cognitifs chez le patient lors de sa reprise d'autonomie."
+      ],
+      "hint": "Pensez aux trois finalités pratiques qui concernent à la fois le patient, l'intervention menée et l'évolution du clinicien.",
+      "correct_answer": "Argumenter l'utilité clinique de l'intervention, décider de la suite du parcours et ajuster sa pratique à long terme."
+    },
+    {
+      "question": "Une clinicienne s'appuie uniquement sur les résultats chiffrés d'un test de mémoire pour conclure à l'absence de difficultés chez un patient. Quelles limites de l'approche purement quantitative illustre cette situation ?",
+      "options": [
+        "Un test réussi en cabinet peut masquer des symptômes réels rencontrés par la personne au quotidien.",
+        "L'approche quantitative est trop exhaustive et englobe des informations difficilement mesurables.",
+        "Les scores quantitatifs s'appuient entièrement sur la subjectivité du clinicien, augmentant le risque d'erreur.",
+        "Un test ciblant la mémoire ne permet pas de mettre en évidence un autre trouble, comme un trouble anxieux."
+      ],
+      "hint": "Réfléchissez à ce qu'un outil ciblé et standardisé ne peut pas détecter par rapport à une observation globale.",
+      "correct_answer": "Un test réussi en cabinet peut masquer des symptômes réels rencontrés par la personne au quotidien."
+    },
+    {
+      "question": "Pour décrire le fonctionnement humain, on compare souvent la démarche du clinicien au pilotage d'un hélicoptère. Que représente le fait de se fier exclusivement à son « sens clinique » sans aucune mesure objective ?",
+      "options": [
+        "Effectuer un vol stationnaire en attendant que les symptômes disparaissent d'eux-mêmes.",
+        "Laisser le copilote prendre toutes les décisions sans aucune règle de correspondance.",
+        "Piloter en fixant uniquement le tableau de bord avec les vitres totalement occultées.",
+        "Piloter en regardant uniquement par le pare-brise sans consulter les instruments de bord."
+      ],
+      "hint": "Associez les instruments du cockpit aux scores chiffrés et la vue extérieure à l'observation qualitative.",
+      "correct_answer": "Piloter en regardant uniquement par le pare-brise sans consulter les instruments de bord."
+    },
+    {
+      "question": "Lors d'un entretien d'évaluation, un thérapeute se sent spontanément très à l'aise avec un patient qui partage les mêmes loisirs et le même parcours universitaire que lui, ce qui l'amène à minimiser la gravité de ses symptômes. Quel biais cognitif est à l'œuvre ?",
+      "options": [
+        "L'effet Dunning-Kruger, lié à une surestimation de ses propres compétences.",
+        "L'effet placebo, qui modifie la perception d'efficacité d'une prise en charge.",
+        "L'effet similar-to-me, qui est un cas particulier des biais affectifs.",
+        "Le biais mnésique, qui déforme le souvenir des informations recueillies."
+      ],
+      "hint": "Ce biais repose sur l'attirance ou la sympathie envers quelqu'un qui nous ressemble.",
+      "correct_answer": "L'effet similar-to-me, qui est un cas particulier des biais affectifs."
+    },
+    {
+      "question": "Un praticien expérimenté connaît parfaitement l'existence des sept principaux biais cognitifs susceptibles d'altérer son jugement clinique. Pourquoi le recours aux tests reste-t-il néanmoins indispensable dans sa pratique ?",
+      "options": [
+        "La passation d'un test supprime définitivement tout biais d'interprétation une fois les scores calculés.",
+        "Les tests permettent d'éviter d'avoir à recueillir des informations informelles auprès du patient.",
+        "Les biais cognitifs n'affectent que les jeunes praticiens et disparaissent avec l'utilisation de questionnaires.",
+        "Connaître ces biais ne permet de s'en protéger que partiellement, alors qu'une mesure objective en est relativement exempte."
+      ],
+      "hint": "Demandez-vous si le simple fait de savoir qu'un biais existe suffit à l'éliminer complètement.",
+      "correct_answer": "Connaître ces biais ne permet de s'en protéger que partiellement, alors qu'une mesure objective en est relativement exempte."
+    },
+    {
+      "question": "Un chercheur souhaite évaluer l'agitation motrice d'élèves en classe en attribuant un score précis à chaque type de déplacement observé pendant une heure. À quelle opération fondamentale cette démarche correspond-elle ?",
+      "options": [
+        "Interpréter par méthode projective, car il attribue un sens caché aux déplacements des enfants.",
+        "Étalonner, car il compare immédiatement les résultats obtenus à la moyenne nationale des élèves.",
+        "Mesurer, car il associe un comportement à une quantité selon des règles déterminées et reproductibles.",
+        "Standardiser, car il laisse les élèves libres de se déplacer pour observer leur comportement naturel."
+      ],
+      "hint": "Reliez le passage d'une observation comportementale à une valeur chiffrée via des règles fixes.",
+      "correct_answer": "Mesurer, car il associe un comportement à une quantité selon des règles déterminées et reproductibles."
+    },
+    {
+      "question": "Un service hospitalier compare les apports respectifs de l'entretien libre (approche qualitative) et des épreuves chiffrées (approche quantitative) lors d'un bilan. Quelles affirmations traduisent correctement leurs caractéristiques ?",
+      "options": [
+        "L'approche qualitative permet d'appréhender la personne dans sa globalité avec des données difficilement quantifiables.",
+        "L'approche qualitative élimine le risque d'erreur grâce au sens clinique du praticien et du patient.",
+        "L'approche quantitative devient inutile dès lors que le clinicien dispose d'une observation exhaustive.",
+        "L'approche quantitative présente l'avantage d'être objective, mais elle reste par nature restrictive."
+      ],
+      "hint": "Comparez le couple « exhaustif mais subjectif » avec le couple « objectif mais restrictif ».",
+      "correct_answer": "L'approche qualitative permet d'appréhender la personne dans sa globalité avec des données difficilement quantifiables."
+    },
+    {
+      "question": "Pendant la passation d'une épreuve chronométrée de cubes, un patient semble découragé. Par empathie, le psychologue lui dit « C'est très bien, continuez comme ça, vous y êtes presque ! » et lui accorde dix secondes supplémentaires. Quelle règle fondamentale vient-il d'enfreindre ?",
+      "options": [
+        "L'hétéro-évaluation, car il a aidé le patient au lieu d'interroger son entourage.",
+        "La standardisation, car l'encouragement et le dépassement du temps limite biaisent la mesure.",
+        "La démarche hypothético-déductive, car il aurait dû changer de test dès que le patient a hésité.",
+        "La confidentialité, car il a manifesté une émotion personnelle pendant l'examen."
+      ],
+      "hint": "Le praticien doit maintenir une neutralité bienveillante et respecter un protocole identique pour tous.",
+      "correct_answer": "La standardisation, car l'encouragement et le dépassement du temps limite biaisent la mesure."
+    },
+    {
+      "question": "Pour qu'un test psychologique soit considéré comme véritablement standardisé, quels paramètres doivent être définis avec précision dans son protocole ?",
+      "options": [
+        "Le contexte de passation et la limite de temps disponible pour réaliser l'épreuve.",
+        "Les consignes exactes données au participant et la façon de présenter le matériel.",
+        "Les modalités de correction des réponses, de calcul des scores et d'interprétation des résultats.",
+        "L'adaptation libre de l'ordre des items en fonction de la fatigue perçue chez le patient."
+      ],
+      "hint": "Pensez à toutes les étapes, depuis l'installation du patient jusqu'à l'analyse finale du score.",
+      "correct_answer": "Le contexte de passation et la limite de temps disponible pour réaliser l'épreuve."
+    },
+    {
+      "question": "Un clinicien décide d'ajuster à la hausse la note d'un patient à un test de lecture parce qu'il sait que ce dernier a mal dormi la veille. Quelle est la conséquence directe de cette décision sur le plan psychométrique ?",
+      "options": [
+        "Le test se transforme en épreuve projective, permettant d'analyser la fatigue de manière clinique.",
+        "La consistance interne du test augmente artificiellement grâce à l'indulgence du correcteur.",
+        "La mesure devient plus représentative car elle intègre la fatigue réelle du patient dans le calcul.",
+        "Des erreurs sont introduites dans les scores, qui ne sont plus comparables à l'étalonnage."
+      ],
+      "hint": "Demandez-vous à quoi on compare un score brut pour lui donner du sens.",
+      "correct_answer": "Des erreurs sont introduites dans les scores, qui ne sont plus comparables à l'étalonnage."
+    },
+    {
+      "question": "Lors d'une passation, un enfant demande à l'examinateur : « Est-ce que j'ai bien répondu ? Tu peux me donner un indice ? ». Quelle posture le praticien doit-il adopter pour respecter le cadre du test ?",
+      "options": [
+        "Rester totalement silencieux et distant pour éviter tout biais affectif pendant l'examen.",
+        "Corriger immédiatement son erreur afin de préserver son estime de soi pour la suite du bilan.",
+        "Lui donner un exemple supplémentaire pour qu'il comprenne mieux la stratégie attendue.",
+        "Maintenir une neutralité bienveillante en rassurant l'enfant sans lui donner de conseils ni valider sa réponse."
+      ],
+      "hint": "L'attitude attendue associe deux qualités apparemment opposées : l'accueil chaleureux et l'impartialité.",
+      "correct_answer": "Maintenir une neutralité bienveillante en rassurant l'enfant sans lui donner de conseils ni valider sa réponse."
+    },
+    {
+      "question": "Un médecin généraliste reçoit un patient âgé qui se plaint d'oublis fréquents et souhaite réaliser un premier dépistage rapide d'un éventuel trouble cognitif avant de l'orienter vers un spécialiste. Quel outil courant est spécifiquement adapté à cette situation ?",
+      "options": [
+        "Le RL/RI-16, qui constitue un examen spécialisé de la mémoire à long terme.",
+        "Le MMS, conçu pour le dépistage des troubles cognitifs et utilisé par les médecins.",
+        "L'ADOS, qui est une grille d'observation standardisée destinée au diagnostic de l'autisme.",
+        "Le test de l'Alouette, utilisé pour diagnostiquer les troubles spécifiques de la lecture."
+      ],
+      "hint": "Parmi les tests les plus courants, l'un d'eux est précisément destiné au repérage initial par le corps médical.",
+      "correct_answer": "Le MMS, conçu pour le dépistage des troubles cognitifs et utilisé par les médecins."
+    },
+    {
+      "question": "Un orthophoniste fait passer à un adolescent une épreuve où celui-ci doit lire un texte à voix haute le plus vite et le plus exactement possible, puis lui fait remplir une échelle mesurant son niveau d'anxiété face à la lecture. Comment classer ces deux outils ?",
+      "options": [
+        "La tâche de lecture est une épreuve d'aptitude, tandis que l'échelle d'anxiété est un questionnaire.",
+        "La tâche de lecture est un entretien semi-structuré et l'échelle d'anxiété une hétéro-évaluation.",
+        "La tâche de lecture est une grille d'observation, tandis que l'échelle d'anxiété est un test projectif.",
+        "Les deux outils sont des épreuves d'aptitude car ils produisent chacun un score chiffré."
+      ],
+      "hint": "Distinguez l'évaluation d'une performance à une tâche du recueil d'un état psychologique déclaré.",
+      "correct_answer": "La tâche de lecture est une épreuve d'aptitude, tandis que l'échelle d'anxiété est un questionnaire."
+    },
+    {
+      "question": "Un neuropsychologue doit évaluer le comportement quotidien d'un patient atteint d'une démence avancée qui nie catégoriquement ses difficultés. Pourquoi le clinicien privilégie-t-il l'hétéro-évaluation, et quelle précaution doit-il prendre ?",
+      "options": [
+        "L'hétéro-évaluation garantit que la personne évaluée possède la connaissance la plus intime d'elle-même.",
+        "L'hétéro-évaluation est adaptée aux patients déments ou qui nient leurs troubles, chez qui l'auto-évaluation manque d'objectivité.",
+        "Elle permet de se passer totalement de toute démarche qualitative lors du bilan.",
+        "Il est recommandé de recueillir si possible plusieurs avis différents auprès de l'entourage."
+      ],
+      "hint": "Pensez aux situations où le patient ne peut pas rendre compte de son état de manière fiable, et à la façon de sécuriser le regard d'un tiers.",
+      "correct_answer": "L'hétéro-évaluation est adaptée aux patients déments ou qui nient leurs troubles, chez qui l'auto-évaluation manque d'objectivité."
+    },
+    {
+      "question": "Une équipe spécialisée reçoit un jeune enfant sans langage oral pour une suspicion de trouble du spectre de l'autisme. Elle utilise du matériel ludique précis (poupées, bulles, jouets) dans un cadre codifié pour observer ses réactions sociales. À quel type de test ce dispositif correspond-il ?",
+      "options": [
+        "Un test projectif, car l'enfant joue spontanément avec des objets ambigus.",
+        "Une épreuve d'aptitude, car l'enfant doit réussir un puzzle en temps limité.",
+        "Une grille d'observation, comme l'ADOS, utilisée essentiellement en clinique.",
+        "Un entretien semi-structuré, car l'examinateur échange librement avec l'enfant autour de thèmes définis."
+      ],
+      "hint": "Cet outil observe les conduites du patient dans une situation de jeu ou d'interaction préparée à l'avance.",
+      "correct_answer": "Une grille d'observation, comme l'ADOS, utilisée essentiellement en clinique."
+    },
+    {
+      "question": "Un psychologue clinicien demande à un patient de dessiner un bonhomme puis commente avec lui les détails spontanés de sa production pour explorer son vécu interne. À quelle catégorie d'outils appartient cette méthode ?",
+      "options": [
+        "Un test projectif de type méthode constructive, d'utilisation exclusivement clinique.",
+        "Un questionnaire en auto-évaluation portant sur les représentations sociales.",
+        "Une grille d'observation standardisée destinée à mesurer la motricité fine.",
+        "Une épreuve d'aptitude utilisée couramment par les ressources humaines et les enseignants."
+      ],
+      "hint": "Ce type d'épreuve repose sur l'interprétation de réponses libres face à une consigne peu directive.",
+      "correct_answer": "Un test projectif de type méthode constructive, d'utilisation exclusivement clinique."
+    },
+    {
+      "question": "Pour comprendre l'apparition d'attaques de panique avec agoraphobie chez une patiente, un thérapeute mène une discussion ouverte tout en veillant à aborder systématiquement l'anticipation, les situations redoutées, les émotions, les cognitions et l'entourage. Quel outil utilise-t-il ?",
+      "options": [
+        "Un test projectif constructif.",
+        "Un questionnaire d'auto-évaluation standardisé.",
+        "Une épreuve d'aptitude cognitive.",
+        "Un entretien semi-structuré (semi-directif)."
+      ],
+      "hint": "Cet outil marie la souplesse de la conversation et la rigueur d'un guide thématique.",
+      "correct_answer": "Un entretien semi-structuré (semi-directif)."
+    },
+    {
+      "question": "Une psychologue utilise un test américain de personnalité traduit mot à mot en français par un collègue non bilingue, et l'administre à un patient qui consulte pour un trouble du sommeil. Pourquoi ce test risque-t-il d'être moins fiable qu'un avis subjectif ?",
+      "options": [
+        "Parce que l'outil est à la fois mal traduit (sens altéré) et mal choisi (inadapté à la demande).",
+        "Parce que la standardisation interdit d'utiliser des tests conçus dans d'autres pays.",
+        "Parce que les tests ne doivent jamais être utilisés pour des troubles du sommeil.",
+        "Parce qu'un test de personnalité est toujours plus subjectif qu'un entretien clinique libre."
+      ],
+      "hint": "Repérez les deux défauts précis mentionnés dans le scénario : la langue de l'outil et le motif de la consultation.",
+      "correct_answer": "Parce que l'outil est à la fois mal traduit (sens altéré) et mal choisi (inadapté à la demande)."
+    },
+    {
+      "question": "Lors d'une expérience, des centaines d'étudiants remplissent un faux test de personnalité et reçoivent tous exactement le même profil, composé d'énoncés vagues et flatteurs. La grande majorité d'entre eux juge pourtant le test très efficace (notes de 4 ou 5 sur 5). Quel enseignement majeur en tire la psychométrie ?",
+      "options": [
+        "Un test est scientifiquement valide dès lors que plus de 80 % des participants adhèrent à ses conclusions.",
+        "Seuls les professionnels de santé échappent à cette illusion lorsqu'ils passent un test pour eux-mêmes.",
+        "Les questionnaires de personnalité sont intrinsèquement inutiles et doivent être remplacés par la phrénologie.",
+        "L'effet Forer montre qu'on ne peut pas juger de la validité d'un test sur l'impression subjective de pertinence qu'il procure."
+      ],
+      "hint": "Réfléchissez au piège qui consiste à confondre « je me reconnais dans ce résultat » avec « ce test est scientifiquement fiable ».",
+      "correct_answer": "L'effet Forer montre qu'on ne peut pas juger de la validité d'un test sur l'impression subjective de pertinence qu'il procure."
+    },
+    {
+      "question": "Au XIXe siècle, la phrénologie prétendait mesurer les aptitudes intellectuelles (comme la « bosse des maths ») en mesurant précisément les reliefs du crâne à l'aide d'un compas. En quoi cet exemple illustre-t-il la nécessité de la psychométrie ?",
+      "options": [
+        "Il prouve que la mesure des phénomènes psychologiques est impossible sans imagerie cérébrale.",
+        "Il démontre que « mesurer » avec précision ne signifie pas faire une « bonne mesure » valide d'un phénomène psychologique.",
+        "Il montre que les anciens outils manquaient uniquement de standardisation dans la prise de mesure.",
+        "Il confirme que les épreuves d'aptitude doivent toujours être remplacées par des grilles d'observation."
+      ],
+      "hint": "Distinguez la précision technique d'une mesure de sa pertinence réelle par rapport à ce qu'on cherche à évaluer.",
+      "correct_answer": "Il démontre que « mesurer » avec précision ne signifie pas faire une « bonne mesure » valide d'un phénomène psychologique."
+    },
+    {
+      "question": "La psychométrie (ou métrologie psychologique) s'attache à garantir la qualité des mesures psychologiques. Quelles caractéristiques définissent une mesure fiable selon cette discipline ?",
+      "options": [
+        "Elle doit confirmer systématiquement l'intuition première du clinicien.",
+        "Elle doit être représentative de la personne évaluée.",
+        "Elle doit être non biaisée.",
+        "Elle doit donner lieu à des décisions utiles."
+      ],
+      "hint": "Retrouvez les trois piliers qui rendent un score juste, fidèle au patient et pertinent pour l'action.",
+      "correct_answer": "Elle doit être représentative de la personne évaluée."
+    },
+    {
+      "question": "Pourquoi un clinicien a-t-il tout intérêt à maîtriser les bases de la psychométrie dans sa pratique quotidienne ?",
+      "options": [
+        "Pour pouvoir modifier librement les consignes d'un test en fonction de chaque patient.",
+        "Pour choisir son test correctement et éviter des erreurs critiques d'orientation.",
+        "Pour savoir lire un manuel de test et comprendre son fonctionnement.",
+        "Pour interpréter correctement les résultats, qu'ils soient recueillis par soi-même ou par un autre professionnel."
+      ],
+      "hint": "Pensez aux trois moments clés de la vie d'un bilan : avant la passation, lors de l'étude de l'outil, et après l'obtention des scores.",
+      "correct_answer": "Pour choisir son test correctement et éviter des erreurs critiques d'orientation."
+    },
+    {
+      "question": "Avant d'utiliser un questionnaire auprès d'un patient, un ergothérapeute consulte le manuel et relève les données suivantes : une fidélité test-retest à 7 jours avec un $ICC = 0,67$ pour la performance, et une consistance interne avec un alpha de Cronbach $\\alpha = 0,73$. Que lui indique principalement la valeur de l'$ICC$ dans ce contexte ?",
+      "options": [
+        "La capacité du test à prédire automatiquement l'évolution de la maladie sur plusieurs années.",
+        "Le pourcentage de patients qui ont apprécié le profil généré par le test.",
+        "La stabilité temporelle des scores lorsque le test est administré deux fois à la même personne à une semaine d'intervalle.",
+        "La cohérence entre les différents items du questionnaire à un instant donné."
+      ],
+      "hint": "Distinguez ce qui mesure l'accord entre deux moments différents de ce qui mesure l'homogénéité interne des questions.",
+      "correct_answer": "La stabilité temporelle des scores lorsque le test est administré deux fois à la même personne à une semaine d'intervalle."
+    },
+    {
+      "question": "Deux patients présentent exactement la même lésion cérébrale (fonctions organiques et structures anatomiques identiques), mais l'un reprend son travail et sa vie associative tandis que l'autre reste isolé à domicile. Selon le modèle de fonctionnement présenté, quel facteur explique directement cette divergence sur les activités et la participation ?",
+      "options": [
+        "L'absence d'interaction entre les structures anatomiques et le niveau de participation sociale.",
+        "Les facteurs contextuels, qui regroupent les facteurs environnementaux et les facteurs personnels.",
+        "La séparation stricte entre les facteurs environnementaux et les activités du patient.",
+        "Le fait que les activités quotidiennes dépendent uniquement de l'état des structures anatomiques."
+      ],
+      "hint": "Regardez la partie inférieure du schéma qui vient moduler les trois grands domaines supérieurs.",
+      "correct_answer": "Les facteurs contextuels, qui regroupent les facteurs environnementaux et les facteurs personnels."
+    },
+    {
+      "question": "Un clinicien reçoit un enfant de 6 ans et demi dont les parents rapportent « des problèmes à l'école ». Avant de choisir une batterie de tests, quelle étape est indispensable dans la démarche hypothético-déductive ?",
+      "options": [
+        "Éviter tout entretien préalable avec l'enfant et ses parents pour ne pas développer de biais de confirmation.",
+        "Préciser la demande et formuler des hypothèses cliniques ciblées afin de ne choisir que les tests pertinents.",
+        "Utiliser d'abord un test projectif pour déterminer si l'enfant a besoin d'une évaluation quantitative.",
+        "Faire passer immédiatement l'ensemble des tests courants (Wechsler, Alouette, MMS) pour gagner du temps."
+      ],
+      "hint": "Un test sert à répondre à une question spécifique, jamais à pêcher des informations au hasard.",
+      "correct_answer": "Préciser la demande et formuler des hypothèses cliniques ciblées afin de ne choisir que les tests pertinents."
+    },
+    {
+      "question": "Dans le cadre d'un bilan clinique ou de recherche, quelles obligations déontologiques s'imposent au praticien utilisant des tests psychologiques ?",
+      "options": [
+        "Agir en se fondant sur des preuves scientifiques actuelles et dans les limites de ses compétences.",
+        "Communiquer les résultats bruts du patient à son entourage même sans son accord pour favoriser l'hétéro-évaluation.",
+        "Tenir des dossiers précis, objectifs et complets tout en donnant des avis argumentés et honnêtes.",
+        "Obtenir le consentement éclairé du patient et garantir la confidentialité ainsi que la sécurité de ses données."
+      ],
+      "hint": "Appuyez-vous sur les principes éthiques liés au respect du patient, à la rigueur scientifique et à la gestion des données.",
+      "correct_answer": "Agir en se fondant sur des preuves scientifiques actuelles et dans les limites de ses compétences."
+    }
+  ]
+}

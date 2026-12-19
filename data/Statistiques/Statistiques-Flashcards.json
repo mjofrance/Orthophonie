@@ -1,0 +1,226 @@
+{
+  "title": "Statistiques Flashcards",
+  "type": "flashcards",
+  "cards": [
+    {
+      "front": "Que représente l'hypothèse nulle ($H_0$) dans un test statistique ?",
+      "back": "L'absence de différence ou d'effet; toute différence observée est attribuée aux fluctuations d'échantillonnage."
+    },
+    {
+      "front": "Que représente l'hypothèse alternative ($H_1$) dans un test statistique ?",
+      "back": "La présence d'une différence ou d'un effet réel entre les populations comparées."
+    },
+    {
+      "front": "Qu'est-ce que le risque de première espèce (risque $\\alpha$) ?",
+      "back": "Le risque de rejeter l'hypothèse nulle ($H_0$) alors qu'elle est en réalité vraie (faux positif)."
+    },
+    {
+      "front": "Qu'est-ce que le risque de deuxième espèce (risque $\\beta$) ?",
+      "back": "Le risque de ne pas rejeter l'hypothèse nulle ($H_0$) alors qu'elle est fausse (faux négatif)."
+    },
+    {
+      "front": "Comment se définit la puissance d'un test statistique ?",
+      "back": "La puissance est égale à $1 - \\beta$, soit la capacité du test à détecter une différence si elle existe réellement."
+    },
+    {
+      "front": "Une $p$-valeur inférieure à 0,05 implique-t-elle obligatoirement une différence cliniquement importante ?",
+      "back": "Non, un effectif très important peut conduire à une différence statistiquement significative mais cliniquement négligeable."
+    },
+    {
+      "front": "Avec quel élément la lecture de la $p$-valeur doit-elle toujours être combinée ?",
+      "back": "Avec l'évaluation méthodique des biais potentiels de l'étude et l'estimation de la taille de l'effet."
+    },
+    {
+      "front": "Quel test paramétrique permet de comparer 2 pourcentages sur deux variables qualitatives ?",
+      "back": "Le test du $\\chi^2$ (Chi-deux)."
+    },
+    {
+      "front": "Quelle est la condition d'effectif requise par case pour réaliser un test du $\\chi^2$ ?",
+      "back": "Avoir au moins 5 sujets attendus par case."
+    },
+    {
+      "front": "Quel test utilise-t-on pour comparer deux variables qualitatives si le nombre de sujets attendus par case est inférieur à 5 ?",
+      "back": "Le test exact de Fisher."
+    },
+    {
+      "front": "Quel test paramétrique permet de comparer des moyennes entre 2 groupes d'une variable quantitative ?",
+      "back": "Le test $t$ de Student."
+    },
+    {
+      "front": "Quelles sont les deux conditions d'application requises pour effectuer un test $t$ de Student ?",
+      "back": "Un effectif d'au moins 30 sujets par groupe et une distribution normale de la variable."
+    },
+    {
+      "front": "Quel test non paramétrique remplace le test $t$ de Student en cas de non-respect de la normalité ou d'effectif suffisant ?",
+      "back": "Le test de Wilcoxon-Mann-Whitney."
+    },
+    {
+      "front": "Quel test paramétrique utilise-t-on pour comparer des moyennes entre plus de 2 groupes ?",
+      "back": "L'ANOVA (Analyse de variance)."
+    },
+    {
+      "front": "Quel test non paramétrique utilise-t-on pour comparer des variables quantitatives entre plus de 2 groupes ?",
+      "back": "Le test de Kruskal-Wallis."
+    },
+    {
+      "front": "Quel coefficient de corrélation paramétrique mesure l'association entre deux variables quantitatives ?",
+      "back": "Le coefficient de corrélation de Pearson."
+    },
+    {
+      "front": "Quel coefficient de corrélation non paramétrique remplace Pearson si la distribution n'est pas normale ?",
+      "back": "La corrélation de Spearman."
+    },
+    {
+      "front": "Que mesurent principalement l'Odds Ratio (OR), le Risk Ratio (RR) et le coefficient Beta ?",
+      "back": "La force de l'association entre un facteur et un évènement."
+    },
+    {
+      "front": "Que reflètent la $p$-valeur et l'intervalle de confiance à 95 % (IC 95 %) associés à un OR ou un Beta ?",
+      "back": "Le degré de précision et la confiance statistique accordés à l'association."
+    },
+    {
+      "front": "Quel est l'objectif principal de la réalisation d'analyses multivariées ?",
+      "back": "Ajuster l'association entre l'exposition et la maladie sur des facteurs de confusion (âge, sexe, etc.)."
+    },
+    {
+      "front": "En épidémiologie, qu'est-ce qu'un critère de jugement ?",
+      "back": "Une variable quantifiable permettant de mesurer un effet pour répondre directement à l'objectif de l'étude."
+    },
+    {
+      "front": "Pourquoi le critère de jugement principal doit-il être défini rigoureusement avant d'entamer l'étude ?",
+      "back": "Pour éviter toute réajustement opportuniste en cours d'étude qui influencerait artificiellement les résultats."
+    },
+    {
+      "front": "En épidémiologie, quel est le principe de l'appariement ?",
+      "back": "Constituer des groupes avec des sujets similaires 2 à 2 sur un paramètre parasite afin de neutraliser son effet."
+    },
+    {
+      "front": "Quelle est la particularité d'une étude épidémiologique descriptive ?",
+      "back": "Elle vise à décrire la fréquence ou la répartition d'une maladie ou d'une caractéristique sans tester d'hypothèse causale."
+    },
+    {
+      "front": "Quelle est la particularité d'une étude épidémiologique analytique (étiologique) ?",
+      "back": "Elle vise à rechercher l'existence de liens de causalité ou d'associations entre des facteurs d'exposition et des pathologies."
+    },
+    {
+      "front": "Quelle est la particularité d'une étude épidémiologique évaluative ?",
+      "back": "Elle cherche à mesurer l'impact ou l'efficacité d'une intervention médicale ou préventive."
+    },
+    {
+      "front": "Comment s'organise une étude de cohorte analytique ?",
+      "back": "On sélectionne des sujets non malades, répartis selon leur statut d'exposition ($E+$ et $E-$), puis on les suit pour comparer l'apparition de la maladie."
+    },
+    {
+      "front": "Qu'est-ce qu'une cohorte prospective ?",
+      "back": "Une étude où les sujets sont inclus avant la survenue de l'évènement et suivis au fil du temps."
+    },
+    {
+      "front": "Pour quel type d'exposition le schéma d'étude en cohorte est-il particulièrement optimal ?",
+      "back": "Pour les expositions rares."
+    },
+    {
+      "front": "Citez deux inconvénients majeurs des études de cohorte prospectives.",
+      "back": "Leur mise en place lourde/coûteuse et le risque d'avoir des sujets perdus de vue au cours du suivi."
+    },
+    {
+      "front": "Comment sont constitués les groupes au début d'une étude cas-témoins ?",
+      "back": "En sélectionnant un groupe de personnes malades (cas) et un groupe de personnes non malades (témoins)."
+    },
+    {
+      "front": "Pour quel type de pathologie l'étude cas-témoins est-elle le design d'élection ?",
+      "back": "Pour les maladies rares."
+    },
+    {
+      "front": "Citez deux avantages des études cas-témoins par rapport aux études de cohorte.",
+      "back": "Elles sont plus rapides/simples à mettre en œuvre et évitent d'avoir à effectuer un suivi prolongé."
+    },
+    {
+      "front": "Qu'est-ce que l'effet du « travailleur sain » dans le choix des témoins ?",
+      "back": "Un biais de sélection lié au fait que la population active en emploi est globalement en meilleure santé que la population générale."
+    },
+    {
+      "front": "Quel risque court-on à trop apparier les témoins aux cas dans une étude cas-témoins ?",
+      "back": "Le risque de neutraliser ou masquer l'exposition que l'on cherche à étudier."
+    },
+    {
+      "front": "Pourquoi le biais de mémorisation est-il particulièrement fréquent dans les études cas-témoins ?",
+      "back": "Car les cas se souviennent généralement mieux ou différemment de leurs expositions passées par rapport aux témoins."
+    },
+    {
+      "front": "Quel est le principal avantage de l'essai clinique comparatif randomisé ?",
+      "back": "C'est le design optimal pour évaluer l'efficacité thérapeutique en limitant les biais grâce à la randomisation et l'aveugle."
+    },
+    {
+      "front": "Pourquoi les essais cliniques ne sont-ils pas adaptés à l'évaluation d'expositions environnementales toxiques ?",
+      "back": "Pour des raisons d'éthique, car on ne peut pas exposer volontairement des sujets à un risque dangereux présumé."
+    },
+    {
+      "front": "Quelle condition imperative garantit la validité d'une revue systématique de la littérature ?",
+      "back": "La recherche documentaire doit être exhaustive."
+    },
+    {
+      "front": "En quoi consiste une méta-analyse ?",
+      "back": "À réaliser la synthèse statistique (« la moyenne ») des résultats issus de plusieurs études indépendantes."
+    },
+    {
+      "front": "Quel est l'avantage principal d'une méta-analyse face à des études individuelles de petite taille ?",
+      "back": "Elle permet de compenser un manque de puissance statistique en regroupant les effectifs."
+    },
+    {
+      "front": "Comment le biais de publication affecte-t-il les résultats d'une méta-analyse ?",
+      "back": "Il tend à surestimer la force d'une association ou l'efficacité d'un traitement en omettant les études négatives non publiées."
+    },
+    {
+      "front": "En quoi consiste le sondage par quota ?",
+      "back": "À sélectionner des individus jusqu'à reproduire les mêmes proportions démographiques que la population globale d'étude."
+    },
+    {
+      "front": "En quoi consiste le sondage en grappe ?",
+      "back": "À sélectionner un sous-groupe entier (ex. une classe dans un lycée) et à en inclure la totalité des membres."
+    },
+    {
+      "front": "Quel est l'avantage majeur du sondage en grappe ?",
+      "back": "Il ne nécessite pas de disposer de la liste exhaustive de tous les sujets de la population globale."
+    },
+    {
+      "front": "Combien de sujets au minimum la HAS préconise-t-elle de prévoir pour une Évaluation de Pratique Professionnelle (EPP) ?",
+      "back": "Au moins 30 sujets."
+    },
+    {
+      "front": "Dans une étude comparant des sous-groupes, quel est l'effectif minimal conseillé par sous-groupe ?",
+      "back": "Au moins 30 sujets par sous-groupe."
+    },
+    {
+      "front": "Quels types d'études correspondent au Niveau de preuve 1 (Grade A : Preuve scientifique établie) ?",
+      "back": "Les essais comparatifs randomisés de forte puissance et leurs méta-analyses."
+    },
+    {
+      "front": "Quel grade de recommandation scientifique attribue-t-on aux études de cohorte (Niveau de preuve 2) ?",
+      "back": "Le Grade B (Présomption scientifique)."
+    },
+    {
+      "front": "Quel est le niveau de preuve fourni par une étude cas-témoins ?",
+      "back": "Le Niveau 3 (associé au Grade C de recommandation)."
+    },
+    {
+      "front": "Quels types d'études relèvent du Niveau de preuve 4 (Faible niveau de preuve scientifique) ?",
+      "back": "Les études comparatives biaisées, les études rétrospectives, les séries de cas et les études descriptives."
+    },
+    {
+      "front": "Quels sont les deux axes majeurs des démarches réglementaires en recherche médicale ?",
+      "back": "La protection des données (RGPD / CNIL) et le cadre éthique (Loi Jardé)."
+    },
+    {
+      "front": "Dans l'étude de cohorte sur l'âge relatif et l'orthophonie, quel phénomène explique le risque accru d'initiation de soins chez les enfants nés en fin d'année ?",
+      "back": "L'immaturité liée à la différence d'âge au sein d'une même classe scolaire (plutôt qu me pathologie neurodéveloppementale sous-jacente)."
+    },
+    {
+      "front": "Quelle mesure d'association privilégie-t-on dans les études de cohorte prospective ?",
+      "back": "Le Risque Relatif (RR) ou le Hazard Ratio (HR)."
+    },
+    {
+      "front": "Pourquoi le Risque Relatif ne peut-il pas être directement calculé dans une étude cas-témoins ?",
+      "back": "Parce que l'incidence de la maladie ne peut pas être mesurée directement, nécessitant l'utilisation de l'Odds Ratio (OR)."
+    }
+  ]
+}

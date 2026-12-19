@@ -619,13 +619,33 @@
       "name": "Statistiques",
       "items": [
         {
-          "title": "Statistiques-Psychométrie Flashcards",
-          "href": "./data/Statistiques/Statistiques-Psychométrie-Flashcards.json",
+          "title": "Statistiques Flashcards",
+          "href": "./data/Statistiques/Statistiques-Flashcards.json",
           "type": "flashcards"
         },
         {
-          "title": "Statistiques-Psychométrie Quiz",
-          "href": "./data/Statistiques/Statistiques-Psychométrie-Quiz.json",
+          "title": "Statistiques Quiz",
+          "href": "./data/Statistiques/Statistiques-Quiz.json",
+          "type": "quiz"
+        },
+        {
+          "title": "Statistiques-Psychométrie Flashcards 1/2",
+          "href": "./data/Statistiques/Statistiques-Psychométrie-Flashcards-1-2.json",
+          "type": "flashcards"
+        },
+        {
+          "title": "Statistiques-Psychométrie Flashcards 2/2",
+          "href": "./data/Statistiques/Statistiques-Psychométrie-Flashcards-2-2.json",
+          "type": "flashcards"
+        },
+        {
+          "title": "Statistiques-Psychométrie Quiz 1/2",
+          "href": "./data/Statistiques/Statistiques-Psychométrie-Quiz-1-2.json",
+          "type": "quiz"
+        },
+        {
+          "title": "Statistiques-Psychométrie Quiz 2/2",
+          "href": "./data/Statistiques/Statistiques-Psychométrie-Quiz-2-2.json",
           "type": "quiz"
         }
       ]

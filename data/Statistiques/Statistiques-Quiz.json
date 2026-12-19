@@ -1,0 +1,501 @@
+{
+  "title": "Statistiques Quiz",
+  "type": "quiz",
+  "questions": [
+    {
+      "question": "Parmi les propositions suivantes, laquelle caractérise fondamentalement la recherche scientifique par rapport à une simple opinion clinique ?",
+      "options": [
+        "Elle repose uniquement sur l'observation spontanée de cas isolés sans nécessiter de référence à la littérature existante.",
+        "Elle s'appuie sur des travaux antérieurs et adopte une démarche méthodique, objective et vérifiable.",
+        "Elle vise exclusivement à confirmer les intuitions initiales du chercheur sans remettre en question l'hypothèse de départ.",
+        "Elle privilégie l'expertise subjective du praticien au détriment de toute reproductibilité des résultats."
+      ],
+      "hint": "Pensez aux trois adjectifs clés qui définissent la rigueur d'une démarche scientifique.",
+      "correct_answer": "Elle s'appuie sur des travaux antérieurs et adopte une démarche méthodique, objective et vérifiable."
+    },
+    {
+      "question": "Un orthophoniste souhaite étudier la fréquence et la répartition des troubles du langage oral à l'échelle d'une région entière. Dans quel grand domaine de la recherche appliquée à la santé ce projet s'inscrit-il principalement ?",
+      "options": [
+        "Les sciences humaines.",
+        "La recherche clinique.",
+        "L'épidémiologie.",
+        "L'évaluation des risques."
+      ],
+      "hint": "Identifiez la discipline qui étudie les phénomènes de santé à l'échelle des populations.",
+      "correct_answer": "L'épidémiologie."
+    },
+    {
+      "question": "Quelle est la principale différence de raisonnement logique entre la recherche quantitative et la recherche qualitative ?",
+      "options": [
+        "La recherche quantitative est inductive tandis que la recherche qualitative est déductive.",
+        "La recherche quantitative est déductive tandis que la recherche qualitative est inductive.",
+        "Les deux approches reposent exclusivement sur un raisonnement hypothético-déductif.",
+        "La recherche quantitative utilise un raisonnement empirique alors que la recherche qualitative est purement théorique."
+      ],
+      "hint": "Associez chaque méthode à sa direction logique : partir d'une hypothèse ou aboutir à une hypothèse.",
+      "correct_answer": "La recherche quantitative est déductive tandis que la recherche qualitative est inductive."
+    },
+    {
+      "question": "Un chercheur souhaite explorer le vécu émotionnel de patients aphasiques lors de leur retour à domicile, sans idée préconçue des facteurs déterminants. Quel rôle joue l'hypothèse dans cette démarche qualitative ?",
+      "options": [
+        "L'hypothèse doit être validée par un calcul d'effectif avant les entretiens.",
+        "Aucune hypothèse ne peut jamais découler d'une étude qualitative, même à l'issue de l'analyse.",
+        "La recherche vise à tester statistiquement une hypothèse causale définie avant le recueil.",
+        "La recherche vise à créer des hypothèses à partir de l'exploration du phénomène."
+      ],
+      "hint": "Opposez la fonction de vérification à la fonction de génération d'idées.",
+      "correct_answer": "La recherche vise à créer des hypothèses à partir de l'exploration du phénomène."
+    },
+    {
+      "question": "Pourquoi la recherche qualitative accorde-t-elle une importance centrale à l'étude des sujets dans leur environnement ?",
+      "options": [
+        "Pour isoler et quantifier précisément les relations causales entre variables biologiques.",
+        "Pour standardiser les conditions expérimentales comme dans un essai clinique en laboratoire.",
+        "Pour augmenter la puissance statistique nécessaire à la généralisation des pourcentages.",
+        "Pour parvenir à une compréhension fine du contexte et de la signification des phénomènes sociaux."
+      ],
+      "hint": "Réfléchissez à ce que l'environnement naturel apporte à l'interprétation d'un vécu social.",
+      "correct_answer": "Pour parvenir à une compréhension fine du contexte et de la signification des phénomènes sociaux."
+    },
+    {
+      "question": "Lorsqu'un chercheur combine des entretiens semi-directifs et un questionnaire chiffré au sein d'un même projet de recherche en santé, quelle approche utilise-t-il ?",
+      "options": [
+        "La théorie ancrée.",
+        "La recherche écologique.",
+        "L'évaluation des pratiques professionnelles.",
+        "Les méthodes mixtes ou combinées."
+      ],
+      "hint": "Le terme désigne littéralement l'association de deux paradigmes de recherche.",
+      "correct_answer": "Les méthodes mixtes ou combinées."
+    },
+    {
+      "question": "Dans le cycle de la démarche scientifique, quelle étape succède immédiatement à la collecte d'informations ?",
+      "options": [
+        "L'observation initiale.",
+        "La validation ou l'infirmation des hypothèses.",
+        "La mise en place d'une méthode de recherche.",
+        "La formulation d'une hypothèse."
+      ],
+      "hint": "Que fait-on des données tout juste recueillies par rapport à l'hypothèse de départ ?",
+      "correct_answer": "La validation ou l'infirmation des hypothèses."
+    },
+    {
+      "question": "Quel rôle spécifique jouent les hôpitaux dans le cadre des études épidémiologiques ?",
+      "options": [
+        "Ils assurent uniquement la rédaction des recommandations nationales de la HAS.",
+        "Ils remplacent les comités de protection des personnes pour l'autorisation éthique des études.",
+        "Ils sont réservés exclusivement aux essais cliniques interventionnels randomisés.",
+        "Ils servent de lieux de recrutement de participants et de réalisation de prélèvements."
+      ],
+      "hint": "Pensez à l'aspect logistique de la constitution d'un échantillon et du recueil biologique.",
+      "correct_answer": "Ils servent de lieux de recrutement de participants et de réalisation de prélèvements."
+    },
+    {
+      "question": "Dans la classification des études quantitatives, quelle caractéristique distingue une étude interventionnelle d'une étude observationnelle ?",
+      "options": [
+        "L'étude interventionnelle est toujours qualitative alors que l'étude observationnelle est quantitative.",
+        "L'étude interventionnelle implique une action expérimentale du chercheur, qui peut être randomisée ou non.",
+        "L'étude interventionnelle ne permet jamais de comparer deux groupes de patients.",
+        "L'étude observationnelle nécessite obligatoirement une randomisation des participants."
+      ],
+      "hint": "Observez la racine du mot « interventionnelle » par opposition à « observationnelle ».",
+      "correct_answer": "L'étude interventionnelle implique une action expérimentale du chercheur, qui peut être randomisée ou non."
+    },
+    {
+      "question": "Parmi les méthodologies suivantes, laquelle relève spécifiquement de la recherche qualitative ?",
+      "options": [
+        "L'étude transversale descriptive chiffrée.",
+        "L'étude écologique.",
+        "La phénoménologie.",
+        "L'essai comparatif non randomisé."
+      ],
+      "hint": "Cherchez l'approche qui s'intéresse à la perception subjective et au sens d'une expérience.",
+      "correct_answer": "La phénoménologie."
+    },
+    {
+      "question": "Au-delà de l'identification des causes de maladies et de nouveaux traitements, quel bénéfice direct la recherche en santé apporte-t-elle à l'organisation de la prise en charge ?",
+      "options": [
+        "Une amélioration du confort des équipes et des patients, une hausse de l'efficacité et une baisse des coûts financiers et humains.",
+        "L'augmentation systématique du nombre d'actes techniques facturés par patient.",
+        "La suppression totale du besoin d'expertise clinique individuelle chez les soignants.",
+        "L'uniformisation des coûts financiers sans impact sur le confort des professionnels."
+      ],
+      "hint": "Pensez au triptyque confort, efficacité et coûts.",
+      "correct_answer": "Une amélioration du confort des équipes et des patients, une hausse de l'efficacité et une baisse des coûts financiers et humains."
+    },
+    {
+      "question": "Selon le modèle de l'Evidence-Based Practice (EBP) appliqué à l'orthophonie, sur quels éléments doivent reposer les décisions cliniques ?",
+      "options": [
+        "Les meilleures données scientifiques disponibles, les valeurs du patient et l'expertise clinique du praticien.",
+        "Les recommandations administratives de la CNIL et le budget alloué par l'établissement.",
+        "L'expérience personnelle du clinicien et les habitudes historiques du service hospitalier.",
+        "Uniquement les résultats statistiques des méta-analyses, indépendamment des préférences du patient."
+      ],
+      "hint": "L'EBP repose sur un triangle associant science, praticien et bénéficiaire des soins.",
+      "correct_answer": "Les meilleures données scientifiques disponibles, les valeurs du patient et l'expertise clinique du praticien."
+    },
+    {
+      "question": "Comment sont constitués les groupes de travail chargés d'élaborer les Recommandations pour la Pratique Clinique (RPC) ?",
+      "options": [
+        "Ils sont constitués uniquement de représentants administratifs de la HAS.",
+        "Ils sont composés exclusivement de chercheurs en épidémiologie sans participation de cliniciens.",
+        "Ils sont généralement mixtes et pluri-professionnels, réunissant chercheurs, cliniciens et usagers.",
+        "Ils regroupent une seule profession de santé afin d'éviter les divergences d'opinion."
+      ],
+      "hint": "Pensez à la notion de collégialité et d'ouverture aux différentes parties prenantes.",
+      "correct_answer": "Ils sont généralement mixtes et pluri-professionnels, réunissant chercheurs, cliniciens et usagers."
+    },
+    {
+      "question": "Quelles sont les deux phases successives qui structurent l'élaboration d'une Recommandation pour la Pratique Clinique (RPC) ?",
+      "options": [
+        "La réalisation d'un essai clinique randomisé, suivie de sa publication dans une revue internationale.",
+        "La rédaction d'un document par un groupe d'experts, suivie de sa correction par un groupe de lecture indépendant.",
+        "Un sondage d'opinion auprès des patients, suivi d'un vote parlementaire.",
+        "La déclaration à la CNIL, suivie de l'approbation par un comité d'éthique local."
+      ],
+      "hint": "Distinguez l'équipe qui produit le texte initial de celle qui le révise de manière externe.",
+      "correct_answer": "La rédaction d'un document par un groupe d'experts, suivie de sa correction par un groupe de lecture indépendant."
+    },
+    {
+      "question": "Dans une base de données cliniques, la variable « présence d'un trouble de la déglutition (oui / non) » est recueillie. Quelle est la nature exacte de cette variable ?",
+      "options": [
+        "Quantitative discrète.",
+        "Quantitative continue.",
+        "Qualitative nominale dichotomique.",
+        "Qualitative ordinale."
+      ],
+      "hint": "Quel terme spécifique désigne une variable nominale n'ayant que deux réponses possibles ?",
+      "correct_answer": "Qualitative nominale dichotomique."
+    },
+    {
+      "question": "Un chercheur classe la sévérité d'une pathologie en quatre stades (Stade I, Stade II, Stade III, Stade IV). Pourquoi cette variable est-elle qualifiée d'ordinale plutôt que de nominale ?",
+      "options": [
+        "Elle permet de calculer directement une moyenne arithmétique exacte.",
+        "Elle prend des valeurs numériques continues et infiniment divisibles.",
+        "Ses catégories suivent un ordre hiérarchique croissant.",
+        "Elle ne comporte que deux modalités possibles."
+      ],
+      "hint": "Regardez s'il existe une progression logique entre les différentes catégories.",
+      "correct_answer": "Ses catégories suivent un ordre hiérarchique croissant."
+    },
+    {
+      "question": "Parmi les variables suivantes, laquelle correspond à une variable quantitative discrète ?",
+      "options": [
+        "Le poids de naissance d'un nouveau-né exprimé en grammes.",
+        "Le nombre de séances d'orthophonie suivies par un patient au cours d'un mois.",
+        "La catégorie d'âge répartie en tranches (18-25 ans, 25-40 ans, 40-75 ans).",
+        "La concentration plasmatique d'un médicament."
+      ],
+      "hint": "Cherchez la valeur numérique qui ne peut pas être fractionnée en décimales.",
+      "correct_answer": "Le nombre de séances d'orthophonie suivies par un patient au cours d'un mois."
+    },
+    {
+      "question": "Deux groupes de 5 étudiants obtiennent tous deux une moyenne de 12 à un test. Le premier groupe a les notes $(12, 12, 12, 12, 12)$ et le second $(6, 20, 7, 9, 18)$. Quel inconvénient majeur de la moyenne cet exemple illustre-t-il ?",
+      "options": [
+        "La moyenne a tendance à « lisser » les disparités entre les observations.",
+        "La moyenne est un indicateur réservé aux variables qualitatives ordinales.",
+        "La moyenne surestime systématiquement les valeurs les plus basses de l'échantillon.",
+        "La moyenne ne peut être calculée que si toutes les valeurs sont identiques."
+      ],
+      "hint": "Que révèle la comparaison des notes individuelles par rapport au chiffre 12 ?",
+      "correct_answer": "La moyenne a tendance à « lisser » les disparités entre les observations."
+    },
+    {
+      "question": "Lorsqu'on calcule la variance d'une variable quantitative à partir d'un échantillon de taille $n$ (et non sur la population entière), quelle adaptation mathématique applique-t-on en pratique au dénominateur ?",
+      "options": [
+        "On divise la somme des carrés des écarts par $\\sqrt{n}$ au lieu de $n$.",
+        "On divise la somme des carrés des écarts par $(n - 1)$ au lieu de $n$.",
+        "On conserve exactement $n$ au dénominateur, quelle que soit la taille de l'échantillon.",
+        "On multiplie la somme des carrés des écarts par $(n + 1)$."
+      ],
+      "hint": "Pensez à la petite correction appliquée à la taille de l'échantillon au dénominateur.",
+      "correct_answer": "On divise la somme des carrés des écarts par $(n - 1)$ au lieu de $n$."
+    },
+    {
+      "question": "Si la variance des scores d'un échantillon est égale à $34$, comment obtient-on l'écart-type correspondant ($\\approx 5,8$) ?",
+      "options": [
+        "En divisant la variance par le nombre d'observations $n$.",
+        "En élevant la variance au carré.",
+        "En divisant la variance par la moyenne des observations.",
+        "En calculant la racine carrée de la variance."
+      ],
+      "hint": "Comment annule-t-on l'élévation au carré utilisée dans le calcul de la variance ?",
+      "correct_answer": "En calculant la racine carrée de la variance."
+    },
+    {
+      "question": "Vous devez résumer l'indice de masse corporelle (IMC) mesuré de façon exacte dans un groupe de patients dont la distribution suit une courbe normale (gaussienne). Quel couple d'indicateurs statistiques devez-vous présenter ?",
+      "options": [
+        "La fréquence et le pourcentage $\\%(N)$.",
+        "Le risque relatif et l'Odds ratio.",
+        "La médiane et l'écart interquartile.",
+        "La moyenne et l'écart-type."
+      ],
+      "hint": "Reliez la symétrie d'une courbe normale aux indicateurs arithmétiques classiques.",
+      "correct_answer": "La moyenne et l'écart-type."
+    },
+    {
+      "question": "La durée d'hospitalisation d'un échantillon de patients présente une distribution fortement asymétrique (non normale). Quels indicateurs descriptifs sont les plus appropriés pour la résumer ?",
+      "options": [
+        "Uniquement le pourcentage de patients hospitalisés plus de 5 jours.",
+        "La variance divisée par la moyenne.",
+        "La moyenne accompagnée de l'écart-type.",
+        "La médiane accompagnée du $1^{\\text{er}}$ et du $3^{\\text{ème}}$ quartiles (ou de l'écart interquartile)."
+      ],
+      "hint": "Choisissez les indicateurs basés sur le rang des observations plutôt que sur leur somme.",
+      "correct_answer": "La médiane accompagnée du $1^{\\text{er}}$ et du $3^{\\text{ème}}$ quartiles (ou de l'écart interquartile)."
+    },
+    {
+      "question": "Comment doit-on présenter les statistiques descriptives d'une variable qualitative ordinale telle que les catégories d'âge ($18$-$25$, $25$-$40$, $40$-$75$) ?",
+      "options": [
+        "Par la moyenne et l'écart-type des numéros de catégories.",
+        "Par un coefficient de corrélation de Pearson.",
+        "Uniquement par un histogramme et un boxplot.",
+        "Par les fréquences et effectifs $\\%(N)$, accompagnés éventuellement de la médiane $[Q_1-Q_3]$."
+      ],
+      "hint": "Combinez la règle générale des variables qualitatives avec la possibilité offerte par l'ordre des catégories.",
+      "correct_answer": "Par les fréquences et effectifs $\\%(N)$, accompagnés éventuellement de la médiane $[Q_1-Q_3]$."
+    },
+    {
+      "question": "Parmi les règles suivantes concernant la présentation des résultats scientifiques dans un tableau, laquelle est impérative pour garantir la rigueur de l'interprétation ?",
+      "options": [
+        "Supprimer les unités de mesure des en-têtes pour alléger visuellement le tableau.",
+        "Omettre de mentionner les données manquantes afin de ne pas inquiéter le lecteur sur la qualité du recueil.",
+        "Indiquer le nombre de données manquantes pour chaque variable s'il y en a, expliciter les unités et harmoniser les décimales.",
+        "Arrondir les moyennes à l'entier le plus proche tout en gardant trois décimales pour les pourcentages."
+      ],
+      "hint": "Pensez à la transparence vis-à-vis des valeurs absentes et à la cohérence de mise en forme.",
+      "correct_answer": "Indiquer le nombre de données manquantes pour chaque variable s'il y en a, expliciter les unités et harmoniser les décimales."
+    },
+    {
+      "question": "Quelles sont les valeurs caractéristiques de la loi normale centrée réduite, utilisée pour estimer la fluctuation d'échantillonnage ?",
+      "options": [
+        "Une moyenne égale à $0$ et une variance égale à $1$.",
+        "Une moyenne égale à $0,05$ et une variance égale à $0,95$.",
+        "Une médiane égale à $50$ et un écart interquartile égal à $95$.",
+        "Une moyenne égale à $1$ et une variance égale à $0$."
+      ],
+      "hint": "Décomposez les deux adjectifs : « centrée » (sur l'origine) et « réduite » (à l'unité).",
+      "correct_answer": "Une moyenne égale à $0$ et une variance égale à $1$."
+    },
+    {
+      "question": "Pourquoi les résultats d'une étude doivent-ils être accompagnés d'un intervalle de confiance (presque toujours à $95\\%$) en plus de l'estimation ponctuelle ?",
+      "options": [
+        "Pour remplacer totalement le calcul de la moyenne ou du pourcentage dans les tableaux.",
+        "Pour garantir l'absence totale de biais de sélection ou de confusion dans l'étude.",
+        "Pour mesurer la précision du critère estimé sur l'échantillon et rendre compte de la fluctuation d'échantillonnage.",
+        "Pour prouver que $95\\%$ des participants de l'étude ont exactement la valeur moyenne."
+      ],
+      "hint": "Pensez à ce qui se passerait si l'on tirait un autre échantillon dans la même population.",
+      "correct_answer": "Pour mesurer la précision du critère estimé sur l'échantillon et rendre compte de la fluctuation d'échantillonnage."
+    },
+    {
+      "question": "Comment interprète-t-on le premier quartile ($Q_1$) d'une série de mesures quantitatives ?",
+      "options": [
+        "$75\\%$ de la population se situe en dessous de cette valeur et $25\\%$ au-dessus.",
+        "$50\\%$ de la population se situe en dessous et $50\\%$ au-dessus.",
+        "Il représente la moyenne des $25\\%$ de valeurs les plus élevées de l'échantillon.",
+        "$25\\%$ de la population se situe en dessous de cette valeur et $75\\%$ au-dessus."
+      ],
+      "hint": "Le terme « quartile » divise la distribution en quarts ($25\\%$, $50\\%$, $75\\%$).",
+      "correct_answer": "$25\\%$ de la population se situe en dessous de cette valeur et $75\\%$ au-dessus."
+    },
+    {
+      "question": "Quel couple de représentations graphiques est spécifiquement adapté pour illustrer une variable quantitative ?",
+      "options": [
+        "Le tableau de contingence et le diagramme en secteurs.",
+        "Le diagramme circulaire (camembert) et le diagramme en barres.",
+        "L'histogramme et la boîte à moustaches (boxplot).",
+        "Uniquement le diagramme circulaire (camembert)."
+      ],
+      "hint": "Pensez aux graphiques qui montrent une distribution continue ou des quartiles.",
+      "correct_answer": "L'histogramme et la boîte à moustaches (boxplot)."
+    },
+    {
+      "question": "Un chercheur souhaite croiser deux variables qualitatives via un test du $\\chi^2$, mais s'aperçoit que l'une des cases du tableau présente un effectif attendu inférieur à $5$. Quelle décision statistique doit-il prendre ?",
+      "options": [
+        "Appliquer un test $t$ de Student pour pallier le manque d'effectif.",
+        "Utiliser le test exact de Fisher à la place du test du $\\chi^2$.",
+        "Calculer un coefficient de corrélation de Spearman.",
+        "Maintenir le test du $\\chi^2$ à condition que l'effectif total dépasse $30$ sujets."
+      ],
+      "hint": "Il existe un test exact conçu pour les petits effectifs attendus dans les tableaux croisés.",
+      "correct_answer": "Utiliser le test exact de Fisher à la place du test du $\\chi^2$."
+    },
+    {
+      "question": "Quelles mesures d'association permettent de quantifier le lien entre deux variables qualitatives ?",
+      "options": [
+        "L'écart-type et la variance.",
+        "La comparaison de pourcentages, le risque relatif (risk ratio) et l'Odds ratio.",
+        "La différence de moyennes et le coefficient de corrélation.",
+        "La différence de médianes et le coefficient de Pearson."
+      ],
+      "hint": "Comment exprime-t-on le sur-risque ou la différence de fréquence entre deux catégories ?",
+      "correct_answer": "La comparaison de pourcentages, le risque relatif (risk ratio) et l'Odds ratio."
+    },
+    {
+      "question": "Pour comparer le poids de naissance (variable quantitative) selon le statut tabagique de la mère (fumeuse / non-fumeuse) à l'aide d'un test $t$ de Student, quelles deux conditions doivent être réunies ?",
+      "options": [
+        "Avoir deux variables quantitatives continues et plus de $100$ sujets.",
+        "Avoir exactement $30$ sujets au total et une distribution asymétrique.",
+        "Avoir au moins $5$ sujets attendus par case et des variables toutes deux nominales.",
+        "Avoir au moins $30$ sujets par groupe et une distribution normale de la variable quantitative."
+      ],
+      "hint": "Vérifiez le seuil d'effectif par groupe et la forme de la courbe exigés par ce test paramétrique.",
+      "correct_answer": "Avoir au moins $30$ sujets par groupe et une distribution normale de la variable quantitative."
+    },
+    {
+      "question": "Dans une étude comparant le score de langage entre deux groupes de $15$ enfants dont la distribution n'est pas normale, quel test statistique doit remplacer le test $t$ de Student ?",
+      "options": [
+        "Le test exact de Fisher.",
+        "Le test de corrélation de Spearman.",
+        "Le test de Kruskal-Wallis.",
+        "Le test non paramétrique de Wilcoxon-Mann-Whitney."
+      ],
+      "hint": "Il s'agit d'un test non paramétrique portant un double nom, spécifique à la comparaison de deux groupes.",
+      "correct_answer": "Le test non paramétrique de Wilcoxon-Mann-Whitney."
+    },
+    {
+      "question": "Vous souhaitez comparer une variable quantitative (niveau de douleur) entre trois groupes de patients différents (groupe A, groupe B et groupe C). Quels tests statistiques correspondent à cette situation ?",
+      "options": [
+        "Le test $t$ de Student ou le test de Wilcoxon-Mann-Whitney.",
+        "Le test du $\\chi^2$ ou le test exact de Fisher.",
+        "La corrélation de Pearson ou la corrélation de Spearman.",
+        "L'ANOVA (si paramétrique) ou le test de Kruskal-Wallis (si non paramétrique)."
+      ],
+      "hint": "Quels tests permettent de comparer simultanément plus de deux groupes ?",
+      "correct_answer": "L'ANOVA (si paramétrique) ou le test de Kruskal-Wallis (si non paramétrique)."
+    },
+    {
+      "question": "Un chercheur étudie le lien entre l'âge exact et le score à un test de fluence verbale (deux variables quantitatives) chez $22$ patients dont les scores ne suivent pas une loi normale. Quel test doit-il choisir ?",
+      "options": [
+        "La corrélation de Pearson.",
+        "Le test de Wilcoxon-Mann-Whitney.",
+        "Le test du $\\chi^2$.",
+        "La corrélation de Spearman."
+      ],
+      "hint": "Choisissez le test de corrélation non paramétrique.",
+      "correct_answer": "La corrélation de Spearman."
+    },
+    {
+      "question": "Dans une étude comparant le poids de naissance selon le tabagisme maternel, le test statistique donne une $p$-valeur égale à $0,12$ ($> 5\\%$). Quelle conclusion est scientifiquement rigoureuse ?",
+      "options": [
+        "On rejette l'hypothèse nulle car $0,12$ est inférieur à $1$.",
+        "On ne rejette pas l'hypothèse nulle ($H_0$), sans pour autant conclure qu'on est en accord avec elle.",
+        "On accepte définitivement l'hypothèse nulle et l'on prouve que le tabac n'a aucun effet.",
+        "Il existe $12\\%$ de certitude que la différence observée soit due au tabagisme."
+      ],
+      "hint": "Attention à la nuance entre « ne pas rejeter » et « accepter » l'hypothèse nulle.",
+      "correct_answer": "On ne rejette pas l'hypothèse nulle ($H_0$), sans pour autant conclure qu'on est en accord avec elle."
+    },
+    {
+      "question": "Quelle question fondamentale l'épidémiologie analytique cherche-t-elle à résoudre ?",
+      "options": [
+        "« Combien ? », en comptant uniquement le nombre de cas présents à un instant donné sans chercher de facteurs associés.",
+        "« Pourquoi ? », en mettant en évidence et en estimant le lien entre une exposition et la survenue d'une maladie.",
+        "« Quel règlement ? », en vérifiant la conformité des dossiers médicaux au RGPD.",
+        "« Quel coût ? », en évaluant exclusivement les dépenses hospitalières liées aux traitements."
+      ],
+      "hint": "Pensez au mot interrogatif qui résume la recherche des causes ou facteurs de risque.",
+      "correct_answer": "« Pourquoi ? », en mettant en évidence et en estimant le lien entre une exposition et la survenue d'une maladie."
+    },
+    {
+      "question": "Dans un protocole de recherche clinique, qu'appelle-t-on le « critère de jugement » ?",
+      "options": [
+        "La méthode utilisée pour sélectionner un échantillon représentatif.",
+        "La liste des caractéristiques empêchant un patient de participer à l'étude.",
+        "L'avis subjectif du comité d'éthique sur l'intérêt scientifique du projet.",
+        "La variable quantifiable choisie pour mesurer l'effet étudié."
+      ],
+      "hint": "C'est l'indicateur mesuré à la fin pour savoir si l'hypothèse se vérifie.",
+      "correct_answer": "La variable quantifiable choisie pour mesurer l'effet étudié."
+    },
+    {
+      "question": "Quel est l'objectif méthodologique de l'appariement lors de la constitution de groupes dans une étude épidémiologique ?",
+      "options": [
+        "Éviter d'avoir à réaliser des tests statistiques comparatifs à la fin de l'étude.",
+        "Garantir que l'étude devienne automatiquement une étude de niveau de preuve 1.",
+        "Neutraliser un paramètre « parasite » en associant des sujets similaires deux à deux sur ce paramètre.",
+        "Augmenter artificiellement la taille de l'échantillon sans recruter de nouveaux patients."
+      ],
+      "hint": "Réfléchissez à la manière de contrôler un facteur de confusion comme le tabagisme entre malades et sains.",
+      "correct_answer": "Neutraliser un paramètre « parasite » en associant des sujets similaires deux à deux sur ce paramètre."
+    },
+    {
+      "question": "Selon la grille des niveaux de preuve scientifique de la littérature (HAS), quel type d'étude fournit un niveau de preuve $1$ (Grade A : preuve scientifique établie) ?",
+      "options": [
+        "Les études de cohorte et les études comparatives non randomisées bien menées.",
+        "Les essais comparatifs randomisés de forte puissance et les méta-analyses d'essais comparatifs randomisés.",
+        "Les séries de cas et les études épidémiologiques descriptives.",
+        "Les études cas-témoins."
+      ],
+      "hint": "Quel design expérimental est considéré comme l'étalon-or lorsqu'il dispose d'une forte puissance ?",
+      "correct_answer": "Les essais comparatifs randomisés de forte puissance et les méta-analyses d'essais comparatifs randomisés."
+    },
+    {
+      "question": "Dans la hiérarchie des niveaux de preuve de la littérature scientifique, comment se situent les études de cohorte par rapport aux études cas-témoins ?",
+      "options": [
+        "Les études cas-témoins sont de niveau $2$ (Grade B) et les études de cohorte de niveau $4$ (Grade C).",
+        "Toutes deux appartiennent au niveau $1$ (Grade A) dès lors qu'elles sont multicentriques.",
+        "Les études de cohorte sont de niveau $2$ (Grade B : présomption scientifique) tandis que les études cas-témoins sont de niveau $3$ (Grade C).",
+        "Toutes deux appartiennent au niveau $4$ au même titre que les séries de cas."
+      ],
+      "hint": "Rappelez-vous la différence entre présomption scientifique (Grade B) et faible niveau de preuve (Grade C).",
+      "correct_answer": "Les études de cohorte sont de niveau $2$ (Grade B : présomption scientifique) tandis que les études cas-témoins sont de niveau $3$ (Grade C)."
+    },
+    {
+      "question": "Parmi les études suivantes, laquelle correspond à un niveau de preuve scientifique $4$ (Grade C : faible niveau de preuve) ?",
+      "options": [
+        "Une étude épidémiologique descriptive transversale.",
+        "Une analyse de décision basée sur des études bien menées.",
+        "Un essai comparatif randomisé de faible puissance.",
+        "Une étude comparative non randomisée bien menée."
+      ],
+      "hint": "Cherchez le type d'étude qui ne comporte pas de groupe comparatif ou qui reste purement descriptif.",
+      "correct_answer": "Une étude épidémiologique descriptive transversale."
+    },
+    {
+      "question": "En matière de démarches réglementaires en France, quelle règle s'applique à la protection des données personnelles (RGPD et CNIL) ?",
+      "options": [
+        "Elle s'applique uniquement aux études qualitatives basées sur des entretiens enregistrés.",
+        "Elle est facultative si l'étude est réalisée par des étudiants dans un cadre universitaire.",
+        "Elle ne concerne que les essais cliniques interventionnels randomisés.",
+        "Elle doit être prise en compte peu importe le type d'étude réalisé."
+      ],
+      "hint": "Y a-t-il des exceptions au respect de la vie privée et des données selon le design d'étude ?",
+      "correct_answer": "Elle doit être prise en compte peu importe le type d'étude réalisé."
+    },
+    {
+      "question": "Contrairement à la protection des données, de quoi dépend principalement le volet réglementaire « éthique » encadré par la loi Jardé ?",
+      "options": [
+        "De la typologie de l'étude.",
+        "Du test statistique choisi pour l'analyse finale ($\\chi^2$ ou Student).",
+        "Uniquement du nombre de décimales utilisées dans le recueil de données.",
+        "De la revue scientifique dans laquelle l'article sera soumis."
+      ],
+      "hint": "Toutes les recherches n'impliquent pas le même niveau d'intervention sur les participants.",
+      "correct_answer": "De la typologie de l'étude."
+    },
+    {
+      "question": "Lors de la conception d'un protocole de recherche, pourquoi la formulation de la problématique doit-elle être suffisamment précise dès l'étape préliminaire ?",
+      "options": [
+        "Parce qu'elle dispense d'indiquer les critères d'inclusion et d'exclusion dans le protocole.",
+        "Parce qu'elle permet de se passer de recherche bibliographique préalable.",
+        "Parce qu'elle fixe automatiquement le seuil de la $p$-valeur à $0,01$.",
+        "Parce qu'elle sert directement de base pour le choix des objectifs et du design de l'étude."
+      ],
+      "hint": "Quel lien existe-t-il entre la question de départ et l'architecture méthodologique du projet ?",
+      "correct_answer": "Parce qu'elle sert directement de base pour le choix des objectifs et du design de l'étude."
+    },
+    {
+      "question": "Lors de la recherche préalable dans la littérature scientifique pour construire un protocole, quelles informations doivent impérativement être conservées pour assurer la traçabilité ?",
+      "options": [
+        "Uniquement le titre des trois articles qui confirment l'hypothèse du chercheur.",
+        "Les coordonnées personnelles des auteurs des articles publiés.",
+        "Les données brutes individuelles de tous les patients des études antérieures.",
+        "La source, la date, l'algorithme de recherche utilisé et les résultats obtenus."
+      ],
+      "hint": "Quels éléments permettent à un autre chercheur de relancer exactement la même requête documentaire ?",
+      "correct_answer": "La source, la date, l'algorithme de recherche utilisé et les résultats obtenus."
+    }
+  ]
+}
