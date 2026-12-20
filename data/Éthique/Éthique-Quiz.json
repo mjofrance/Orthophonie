@@ -1,0 +1,545 @@
+{
+  "title": "Éthique Quiz",
+  "type": "quiz",
+  "questions": [
+    {
+      "question": "Quel événement historique de 1945 a joué un rôle déterminant dans l'émergence d'une conscience éthique encadrant les pratiques biomédicales et l'expérimentation sur l'être humain ?",
+      "options": [
+        "L'adoption de la loi Kouchner sur les droits des malades",
+        "La publication des principes de Beauchamp et Childress",
+        "Le Procès de Nuremberg",
+        "La création du Certificat de Capacité d'Orthophoniste"
+      ],
+      "hint": "Pensez à l'événement judiciaire international qui a suivi la Seconde Guerre mondiale.",
+      "correct_answer": "Le Procès de Nuremberg"
+    },
+    {
+      "question": "Quel était l'objectif principal de T. L. Beauchamp et J. Childress lorsqu'ils ont formulé leurs quatre piliers en 1979 ?",
+      "options": [
+        "Établir des repères partagés et consensuels à dimension universelle pour débattre en éthique biomédicale",
+        "Imposer une procédure administrative unique garantissant l'absence de tout dilemme",
+        "Remplacer définitivement le secret médical par une transparence totale envers les familles",
+        "Rédiger un code pénal international sanctionnant les professionnels de santé"
+      ],
+      "hint": "Réfléchissez à l'utilité d'un langage commun face à des débats moraux complexes.",
+      "correct_answer": "Établir des repères partagés et consensuels à dimension universelle pour débattre en éthique biomédicale"
+    },
+    {
+      "question": "En plus des crimes nazis, quelles pratiques ont ravivé le débat bioéthique et conduit à l'énoncé des principes de Beauchamp et Childress ?",
+      "options": [
+        "La généralisation du modèle paternaliste dans la médecine antique",
+        "L'obligation pour les médecins de signaler les petits délits de leurs patients",
+        "Des expérimentations menées aux États-Unis sur des populations vulnérables, noires ou incarcérées",
+        "L'interdiction d'exercer l'orthophonie dans les établissements scolaires européens"
+      ],
+      "hint": "Ce scandale concernait des essais scientifiques réalisés outre-Atlantique malgré l'existence du Code de Nuremberg.",
+      "correct_answer": "Des expérimentations menées aux États-Unis sur des populations vulnérables, noires ou incarcérées"
+    },
+    {
+      "question": "Un médecin impose la pose d'une sonde gastrique à un patient lucide qui la refuse, afin d'éviter sa dénutrition. Le patient se démoralise et se laisse mourir. Quel conflit de principes bioéthiques cette situation illustre-t-elle ?",
+      "options": [
+        "L'autonomie oblige le soignant à abandonner toute prise en charge du patient",
+        "La bienfaisance s'oppose à l'autonomie et finit par devenir malfaisante",
+        "La justice entre en conflit avec la confidentialité des données",
+        "La non-malfaisance impose de toujours privilégier l'alimentation artificielle"
+      ],
+      "hint": "Observez comment la volonté de « faire le bien » médicalement se heurte au refus du patient.",
+      "correct_answer": "La bienfaisance s'oppose à l'autonomie et finit par devenir malfaisante"
+    },
+    {
+      "question": "Un patient manque régulièrement ses séances d'orthophonie sans prévenir, alors que de nombreux autres patients attendent une place. Quel principe bioéthique justifie de s'interroger sur l'arrêt de cette prise en charge ?",
+      "options": [
+        "Le principe de non-assistance à personne en danger",
+        "Le principe de justice (ou d'équité), articulé à la non-malfaisance envers les autres patients",
+        "Le principe d'interdiction de l'exercice forain",
+        "Le principe de secret professionnel partagé entre professionnels de santé"
+      ],
+      "hint": "Pensez à l'articulation entre la situation singulière d'un individu et la dimension collective de l'accès aux soins.",
+      "correct_answer": "Le principe de justice (ou d'équité), articulé à la non-malfaisance envers les autres patients"
+    },
+    {
+      "question": "Qu'est-ce qui caractérise fondamentalement un dilemme éthique dans la pratique soignante ?",
+      "options": [
+        "Une simple erreur technique qui peut être corrigée en appliquant un protocole scientifique",
+        "Un désaccord administratif pouvant être délégué à un tiers pour éviter toute responsabilité morale",
+        "Un conflit de valeurs où toutes les options semblent insatisfaisantes mais où il est obligatoire de choisir",
+        "Une situation où la loi indique clairement une unique conduite à tenir sans aucune ambiguïté"
+      ],
+      "hint": "Interrogez-vous sur la nature des choix disponibles et sur la responsabilité du décideur.",
+      "correct_answer": "Un conflit de valeurs où toutes les options semblent insatisfaisantes mais où il est obligatoire de choisir"
+    },
+    {
+      "question": "Dans une situation de tension éthique, quelle fonction utile peuvent remplir les émotions ressenties par le soignant ?",
+      "options": [
+        "Elles autorisent le praticien à déroger automatiquement au secret professionnel",
+        "Elles permettent de trancher immédiatement la décision sans recourir à la réflexion",
+        "Elles prouvent que le soignant manque de compétences scientifiques pour exercer",
+        "Elles alertent le professionnel que des principes fondamentaux sont en jeu"
+      ],
+      "hint": "Demandez-vous si l'émotion est uniquement un obstacle ou si elle peut être aidante.",
+      "correct_answer": "Elles alertent le professionnel que des principes fondamentaux sont en jeu"
+    },
+    {
+      "question": "Selon la méthode de résolution des dilemmes inspirée de l'Éthique à Nicomaque d'Aristote, comment le soignant doit-il procéder ?",
+      "options": [
+        "Appliquer mécaniquement une grille procédurale étape par étape sans tenir compte du contexte",
+        "Privilégier systématiquement l'intérêt de l'institution sur celui du patient",
+        "Identifier les extrêmes pour les exclure, puis rechercher une voie moyenne ajustée à la situation",
+        "Organiser un vote majoritaire au sein de l'équipe de soins"
+      ],
+      "hint": "Ce philosophe associe la sagesse pratique à la recherche d'un juste milieu.",
+      "correct_answer": "Identifier les extrêmes pour les exclure, puis rechercher une voie moyenne ajustée à la situation"
+    },
+    {
+      "question": "Quel est l'apport spécifique de « l'éthique de la discussion » face à un conflit de valeurs ?",
+      "options": [
+        "Expliciter ce qui se joue et les intérêts des parties afin de dégager des critères orientant une décision partageable",
+        "Éviter toute confrontation d'idées en s'en remettant uniquement à l'intuition individuelle",
+        "Convaincre le patient de se soumettre sans réserve au modèle paternaliste",
+        "Garantir que la décision finale sera juridiquement inattaquable devant un tribunal"
+      ],
+      "hint": "Pensez à l'expression « éthique du préférable partageable ».",
+      "correct_answer": "Expliciter ce qui se joue et les intérêts des parties afin de dégager des critères orientant une décision partageable"
+    },
+    {
+      "question": "Quelle est la principale limite de « l'éthique procédurale » dans la résolution d'un dilemme ?",
+      "options": [
+        "Elle interdit formellement aux professionnels de santé de consulter les textes de loi",
+        "Le strict respect des étapes de la procédure ne garantit pas la qualité éthique du contenu des échanges",
+        "Elle repose uniquement sur les émotions spontanées du praticien",
+        "Elle ne peut être utilisée que par les médecins titulaires d'un doctorat"
+      ],
+      "hint": "Distinguez la forme (les étapes suivies) du fond (la substance morale).",
+      "correct_answer": "Le strict respect des étapes de la procédure ne garantit pas la qualité éthique du contenu des échanges"
+    },
+    {
+      "question": "Dans le « triangle de l'éthique » de Paul Ricœur, que représente le pôle « IL » (ou « ILS ») ?",
+      "options": [
+        "Les institutions justes, les lois, les normes et les valeurs de la société",
+        "Le patient pris isolément dans son contexte familial et social",
+        "Les troubles cognitifs spécifiques diagnostiqués lors du bilan",
+        "Le soignant avec son expérience, ses connaissances et ses émotions"
+      ],
+      "hint": "Rappelez-vous la formule : « la vie bonne, avec et pour autrui, dans des institutions justes ».",
+      "correct_answer": "Les institutions justes, les lois, les normes et les valeurs de la société"
+    },
+    {
+      "question": "Dans la « petite éthique » de Paul Ricœur, quelle est la troisième et dernière étape du raisonnement face à une situation particulière ?",
+      "options": [
+        "Rédiger un signalement systématique auprès du procureur de la République",
+        "Revenir à la situation concrète avec l'éclairage des normes pour juger de ce qui est raisonnablement préférable",
+        "Appliquer la loi de manière rigide en ignorant les circonstances particulières du patient",
+        "Définir pour la première fois ce qu'il est bon de faire dans l'absolu"
+      ],
+      "hint": "Pensez à ce que Ricœur appelle la « sagesse pratique ».",
+      "correct_answer": "Revenir à la situation concrète avec l'éclairage des normes pour juger de ce qui est raisonnablement préférable"
+    },
+    {
+      "question": "Un orthophoniste accepte des horaires tardifs qui nuisent à sa vie personnelle et remplit intégralement un dossier administratif à la place d'un patient pour lui rendre service. Quel déséquilibre du triangle de Ricœur cela illustre-t-il ?",
+      "options": [
+        "Une primauté du pôle JE sur le pôle TU, risquant de démotiver le patient",
+        "Une primauté excessive du pôle TU sur le pôle JE, menant à l'épuisement et à un manque d'équité",
+        "Une primauté du pôle IL sur le pôle TU, garantissant le respect strict des normes",
+        "Un équilibre parfait illustrant l'éthique de responsabilité"
+      ],
+      "hint": "Identifiez qui s'efface au profit de qui entre le soignant et le patient.",
+      "correct_answer": "Une primauté excessive du pôle TU sur le pôle JE, menant à l'épuisement et à un manque d'équité"
+    },
+    {
+      "question": "Pour aider un enfant en grande difficulté, un orthophoniste libéral accepte d'aller le rééduquer directement dans les locaux de son école. Quel déséquilibre du triangle de Ricœur commet-il ?",
+      "options": [
+        "Il fait primer le pôle JE sur le pôle TU, en imposant un cadre de soin rigide",
+        "Il respecte pleinement la déontologie tout en faisant preuve de bienfaisance",
+        "Il commet une violation du secret médical partagé avec l'équipe hospitalière",
+        "Il fait primer le pôle TU sur le pôle ILS, enfreignant les règles professionnelles et le principe d'équité"
+      ],
+      "hint": "Confrontez la demande particulière du patient aux règles professionnelles qui encadrent la profession.",
+      "correct_answer": "Il fait primer le pôle TU sur le pôle ILS, enfreignant les règles professionnelles et le principe d'équité"
+    },
+    {
+      "question": "Un orthophoniste impose une technique de rééducation rigide sans tenir compte des intérêts ni des particularités de son patient. Quelle conséquence directe entraîne ce déséquilibre JE > TU ?",
+      "options": [
+        "Une violation de l'article 226-13 du Code pénal sur le secret médical",
+        "Un épuisement professionnel du praticien par excès d'empathie",
+        "Un risque de démotivation du patient conduisant à l'échec thérapeutique",
+        "Une sanction pénale pour exercice illégal de la profession"
+      ],
+      "hint": "Pensez à l'impact d'une démarche unilatérale sur l'engagement de la personne soignée.",
+      "correct_answer": "Un risque de démotivation du patient conduisant à l'échec thérapeutique"
+    },
+    {
+      "question": "Un praticien révèle aux parents les confidences qu'un enfant lui a faites en séance, sans avoir obtenu l'accord de ce dernier. Quel déséquilibre du triangle de Ricœur est en cause ?",
+      "options": [
+        "TU > JE, car il cède à la curiosité légitime des titulaires de l'autorité parentale",
+        "JE > ILS, car il transgresse la règle du secret professionnel qui protège aussi l'intimité du mineur",
+        "Aucun déséquilibre, car l'enfant mineur n'est pas concerné par la confidentialité",
+        "ILS > TU, car l'obligation d'information des parents annule le secret pour les enfants"
+      ],
+      "hint": "Vérifiez si l'âge du patient supprime la règle légale de confidentialité des propos tenus en séance.",
+      "correct_answer": "JE > ILS, car il transgresse la règle du secret professionnel qui protège aussi l'intimité du mineur"
+    },
+    {
+      "question": "Bien que « morale » et « éthique » partagent la même origine étymologique (respectivement *morales* en latin et *ethos* en grec), quelle distinction s'est imposée par la suite ?",
+      "options": [
+        "La morale s'applique uniquement aux professions de santé, alors que l'éthique ne concerne que les juristes",
+        "L'éthique est figée depuis l'Antiquité, alors que la morale évolue à chaque consultation clinique",
+        "La morale est sanctionnée par le Code pénal, contrairement aux règles de déontologie",
+        "La morale renvoie à des valeurs et interdits universels (souvent liés aux religions), tandis que l'éthique est un questionnement pour agir au mieux"
+      ],
+      "hint": "Opposez la notion d'interdits universels à celle de questionnement philosophique.",
+      "correct_answer": "La morale renvoie à des valeurs et interdits universels (souvent liés aux religions), tandis que l'éthique est un questionnement pour agir au mieux"
+    },
+    {
+      "question": "Comment se définit la « déontologie » par rapport à l'éthique clinique ?",
+      "options": [
+        "C'est l'ensemble des règles et devoirs professionnels à caractère obligatoire dont le non-respect est sanctionné",
+        "C'est l'ensemble des techniques scientifiques de rééducation validées par la recherche",
+        "C'est une réflexion philosophique libre sans aucune conséquence disciplinaire",
+        "C'est uniquement la traduction française exacte du mot anglais « ethics »"
+      ],
+      "hint": "Pensez au caractère obligatoire et disciplinaire des règles propres à un métier.",
+      "correct_answer": "C'est l'ensemble des règles et devoirs professionnels à caractère obligatoire dont le non-respect est sanctionné"
+    },
+    {
+      "question": "Quelle particularité institutionnelle distingue actuellement les orthophonistes des médecins, infirmiers ou kinésithérapeutes en matière de contrôle déontologique ?",
+      "options": [
+        "Les orthophonistes ne sont soumis à aucune obligation de secret professionnel",
+        "Les orthophonistes dépendent directement du ministère de l'Éducation nationale pour leurs règles professionnelles",
+        "Les orthophonistes ne disposent pas d'un Ordre professionnel, mais d'une structure de contrôle de type collège",
+        "Les orthophonistes peuvent faire de la publicité commerciale librement"
+      ],
+      "hint": "Comparez l'instance ordinale des médecins à celle prévue pour la profession d'orthophoniste.",
+      "correct_answer": "Les orthophonistes ne disposent pas d'un Ordre professionnel, mais d'une structure de contrôle de type collège"
+    },
+    {
+      "question": "Parmi les pratiques suivantes, laquelle est formellement interdite par les devoirs généraux d'un code de déontologie en orthophonie ?",
+      "options": [
+        "Suivre des formations continues tout au long de sa carrière",
+        "Intervenir au domicile du patient avec les moyens techniques adaptés",
+        "Exercer dans un local commercial ou pratiquer l'exercice forain",
+        "Apposer une plaque professionnelle à l'entrée de son cabinet"
+      ],
+      "hint": "Repérez la pratique qui assimilerait le soin à une activité marchande ou itinérante.",
+      "correct_answer": "Exercer dans un local commercial ou pratiquer l'exercice forain"
+    },
+    {
+      "question": "Lequel de ces éléments fait partie des devoirs spécifiques envers les patients inscrits dans les règles déontologiques ?",
+      "options": [
+        "Transmettre systématiquement le dossier médical aux employeurs du patient",
+        "Assurer la continuité des soins et la transparence des tarifs",
+        "Garantir la guérison complète de toute pathologie chronique",
+        "Refuser de recevoir les patients souffrant de troubles psychiques associés"
+      ],
+      "hint": "Pensez aux obligations matérielles et organisationnelles qui protègent le patient au quotidien.",
+      "correct_answer": "Assurer la continuité des soins et la transparence des tarifs"
+    },
+    {
+      "question": "Quel lien existe-t-il entre le droit (la loi) et l'éthique dans le domaine de la santé ?",
+      "options": [
+        "Les lois précèdent toujours les réflexions éthiques de plusieurs siècles",
+        "Les lois naissent de questions éthiques, mais elles ne suffisent pas toujours à répondre à toute situation clinique",
+        "L'éthique sert uniquement à appliquer aveuglément les articles du Code de la santé publique",
+        "Le droit et l'éthique sont strictement identiques et ne peuvent jamais entrer en tension"
+      ],
+      "hint": "Réfléchissez à l'origine des lois bioéthiques et à leur capacité à tout prévoir.",
+      "correct_answer": "Les lois naissent de questions éthiques, mais elles ne suffisent pas toujours à répondre à toute situation clinique"
+    },
+    {
+      "question": "Qu'a principalement apporté la loi du 4 mars 2002 (dite loi Kouchner) dans la relation entre le soignant et le patient ?",
+      "options": [
+        "Le renforcement de l'autonomie du patient via le consentement éclairé et la décision partagée",
+        "La suppression du secret professionnel pour les étudiants en orthophonie",
+        "La création du premier diplôme d'orthophonie en France",
+        "L'obligation pour les orthophonistes de travailler exclusivement à l'hôpital public"
+      ],
+      "hint": "Associez cette loi à la fin du modèle purement paternaliste.",
+      "correct_answer": "Le renforcement de l'autonomie du patient via le consentement éclairé et la décision partagée"
+    },
+    {
+      "question": "Que signifie « l'éthique de responsabilité » pour un orthophoniste recevant une demande de soin ?",
+      "options": [
+        "Renvoyer la responsabilité de l'échec thérapeutique sur le manque de motivation du patient",
+        "Prendre en charge tous les troubles médicaux et psychologiques du patient sans jamais réorienter",
+        "Prendre en compte la souffrance du patient et chercher à résoudre le problème dans le cadre de ses compétences",
+        "Refuser tout dialogue sur le vécu de la maladie pour se limiter aux tests standardisés"
+      ],
+      "hint": "Reliez la prise en compte de la souffrance aux limites du métier.",
+      "correct_answer": "Prendre en compte la souffrance du patient et chercher à résoudre le problème dans le cadre de ses compétences"
+    },
+    {
+      "question": "Selon la démarche clinique et l'éthique narrative décrites par L. Benaroyo, quelle est la finalité ultime de la rencontre thérapeutique ?",
+      "options": [
+        "L'application exclusive d'un modèle biomédical centré sur l'organe lésé",
+        "La restauration du « pouvoir-être » du patient après une phase réparatrice",
+        "La rédaction d'un compte-rendu destiné uniquement à la sécurité sociale",
+        "L'exclusion de toute dimension subjective ou biographique lors de l'anamnèse"
+      ],
+      "hint": "Pensez à la promesse implicite faite à la personne en souffrance.",
+      "correct_answer": "La restauration du « pouvoir-être » du patient après une phase réparatrice"
+    },
+    {
+      "question": "Dans l'approche clinique éthique réflexive en trois étapes de L. Benaroyo, quel critère permet de retenir le projet de soin final ?",
+      "options": [
+        "C'est l'option qui évite toute discussion avec les autres acteurs du soin",
+        "C'est l'option la moins coûteuse financièrement pour l'établissement de santé",
+        "C'est l'option qui préserve le plus de valeurs partagées et bénéficie d'une justification rationnelle",
+        "C'est l'option imposée unilatéralement par les références scientifiques sans consulter le patient"
+      ],
+      "hint": "Demandez-vous comment arbitrer entre des valeurs personnelles, professionnelles et institutionnelles.",
+      "correct_answer": "C'est l'option qui préserve le plus de valeurs partagées et bénéficie d'une justification rationnelle"
+    },
+    {
+      "question": "Comment le « modèle biopsychosocial » (Engel) se distingue-t-il du « modèle biomédical » traditionnel ?",
+      "options": [
+        "Il néglige totalement les données cliniques et scientifiques de la pathologie",
+        "Il interdit au patient de participer aux décisions concernant sa rééducation",
+        "Il considère que la maladie ou le handicap survient chez une personne inscrite dans un contexte et une systémie",
+        "Il réserve la prise en charge orthophonique aux troubles d'origine exclusivement psychologique"
+      ],
+      "hint": "Opposer l'étude isolée d'un symptôme à la prise en compte de l'environnement de la personne.",
+      "correct_answer": "Il considère que la maladie ou le handicap survient chez une personne inscrite dans un contexte et une systémie"
+    },
+    {
+      "question": "Quelle différence essentielle sépare la « non-observance » du « refus de soin » dans le cas d'un mineur ?",
+      "options": [
+        "La non-observance est un délit pénal, alors que le refus de soin est encouragé par la loi",
+        "Le refus de soin ne concerne que les adultes majeurs et jamais les mineurs",
+        "La non-observance signifie que le professionnel refuse de recevoir l'enfant",
+        "Le refus de soin est une opposition explicite à une thérapeutique efficace, tandis que la non-observance traduit un non-respect du suivi ou des prescriptions"
+      ],
+      "hint": "Distinguez l'absence de consentement d'avec l'irrégularité dans l'application du traitement.",
+      "correct_answer": "Le refus de soin est une opposition explicite à une thérapeutique efficace, tandis que la non-observance traduit un non-respect du suivi ou des prescriptions"
+    },
+    {
+      "question": "Face à des parents très demandeurs de soins orthophoniques pour des troubles mineurs des apprentissages chez un enfant qui n'en exprime pas le besoin, quel questionnement éthique se pose ?",
+      "options": [
+        "Signaler immédiatement les parents aux autorités judiciaires pour maltraitance psychologique",
+        "Accepter systématiquement le suivi pour satisfaire la clientèle du cabinet",
+        "Déterminer si la prise en charge répond davantage à l'angoisse des parents qu'au besoin réel de l'enfant",
+        "Réaliser le bilan puis envoyer les résultats à l'école sans prévenir la famille"
+      ],
+      "hint": "Interrogez-vous sur le véritable bénéficiaire de la demande de soin.",
+      "correct_answer": "Déterminer si la prise en charge répond davantage à l'angoisse des parents qu'au besoin réel de l'enfant"
+    },
+    {
+      "question": "Un patient dépressif utilise ses séances d'orthophonie principalement pour exprimer sa détresse psychologique, attendant beaucoup de son thérapeute. Quelle tension éthique cela crée-t-il ?",
+      "options": [
+        "Prescrire des antidépresseurs afin d'accélérer la rééducation langagière",
+        "Interrompre brutalement la séance dès que le patient évoque ses émotions",
+        "Contacter l'employeur du patient pour l'informer de son état dépressif",
+        "Répondre présent face à la souffrance en tant que soignant tout en respectant les limites de ses compétences de rééducation"
+      ],
+      "hint": "Pensez à l'équilibre entre l'écoute humaine et le cadre de la rééducation.",
+      "correct_answer": "Répondre présent face à la souffrance en tant que soignant tout en respectant les limites de ses compétences de rééducation"
+    },
+    {
+      "question": "Quel dilemme spécifique rencontre l'étudiant ou le jeune orthophoniste apprenant lors de ses premières prises en charge ?",
+      "options": [
+        "Choisir entre le respect du secret médical et l'obtention de son certificat de capacité",
+        "Décider s'il doit facturer ses séances plus cher que les praticiens expérimentés",
+        "Refuser tout encadrement par un maître de stage pour préserver son indépendance",
+        "Concilier le souci de bien faire et le temps nécessaire pour gagner en assurance sans léser le patient"
+      ],
+      "hint": "Mettez en balance la courbe d'apprentissage du débutant et l'exigence de qualité du soin.",
+      "correct_answer": "Concilier le souci de bien faire et le temps nécessaire pour gagner en assurance sans léser le patient"
+    },
+    {
+      "question": "Quelle est l'évolution historique des textes pénaux français encadrant le secret médical ?",
+      "options": [
+        "Le secret médical n'a été inscrit dans le Code pénal français qu'après la loi Kouchner de 2002",
+        "L'article 378 de 1810 est l'ancêtre des articles 226-13 et 226-14 du nouveau Code pénal entré en vigueur en 1994",
+        "L'article 226-13 a supprimé toute sanction pénale pour la révélation d'informations secrètes",
+        "Les orthophonistes ne sont soumis au secret pénal que depuis 2020"
+      ],
+      "hint": "Repérez la filiation entre le texte napoléonien de 1810 et le Code pénal de 1994.",
+      "correct_answer": "L'article 378 de 1810 est l'ancêtre des articles 226-13 et 226-14 du nouveau Code pénal entré en vigueur en 1994"
+    },
+    {
+      "question": "Selon l'article 226-13 du Code pénal, quelle est la sanction maximale encourue pour la révélation d'une information à caractère secret par un professionnel de santé ?",
+      "options": [
+        "Cinq ans d'emprisonnement et 150 000 euros d'amende",
+        "Un an d'emprisonnement et 15 000 euros d'amende",
+        "Un simple avertissement oral sans aucune peine financière",
+        "Une amende administrative de 150 euros versée à l'Assurance maladie"
+      ],
+      "hint": "Pensez à la peine délictuelle classique d'un an de prison associée à un montant à cinq chiffres.",
+      "correct_answer": "Un an d'emprisonnement et 15 000 euros d'amende"
+    },
+    {
+      "question": "Dans le cadre de l'article 226-14 du Code pénal (levée du secret), quelle différence existe-t-il entre le 1° (tout professionnel) et le 2° (le médecin) concernant les violences ?",
+      "options": [
+        "Le 1° vise les privations ou sévices sur mineur ou personne vulnérable, tandis que le 2° permet au médecin de signaler des violences avec l'accord de la victime majeure",
+        "Le 1° interdit de signaler les mutilations sexuelles, alors que le 2° les rend obligatoires",
+        "Le 1° entraîne automatiquement une sanction disciplinaire pour le soignant qui effectue un signalement",
+        "Le 2° autorise l'orthophoniste à signaler des violences conjugales même contre l'avis d'une patiente majeure lucide"
+      ],
+      "hint": "Comparez le champ d'application selon la vulnérabilité de la victime et la qualité du professionnel.",
+      "correct_answer": "Le 1° vise les privations ou sévices sur mineur ou personne vulnérable, tandis que le 2° permet au médecin de signaler des violences avec l'accord de la victime majeure"
+    },
+    {
+      "question": "À quelle autorité un professionnel de santé peut-il signaler, en vertu de l'article 226-14 (3°) du Code pénal, une personne dangereuse qui détient une arme ou manifeste l'intention d'en acquérir une ?",
+      "options": [
+        "Au conseil de l'ordre des orthophonistes",
+        "Au directeur de l'école ou à l'employeur du patient",
+        "Aux membres de la famille élargie du patient",
+        "Au préfet (et à Paris, au préfet de police)"
+      ],
+      "hint": "Il s'agit du représentant de l'État chargé de l'ordre public dans le département.",
+      "correct_answer": "Au préfet (et à Paris, au préfet de police)"
+    },
+    {
+      "question": "Quelle règle s'applique aux étudiants préparant le certificat de capacité d'orthophoniste en vertu de l'article L 4344-2 du Code de la santé publique ?",
+      "options": [
+        "Ils ne sont soumis au secret professionnel qu'à partir de la date d'obtention de leur diplôme",
+        "Ils sont tenus au secret médical dans les mêmes conditions et sous les mêmes réserves pénales que les orthophonistes diplômés",
+        "Ils peuvent librement évoquer les dossiers de leurs patients avec des amis tant qu'ils ne sont pas rémunérés",
+        "Ils peuvent être remplacés en stage par des collégiens de 3e sans restriction"
+      ],
+      "hint": "Vérifiez si la responsabilité pénale attend la remise du diplôme.",
+      "correct_answer": "Ils sont tenus au secret médical dans les mêmes conditions et sous les mêmes réserves pénales que les orthophonistes diplômés"
+    },
+    {
+      "question": "Selon l'article L 1110-4 du Code de la santé publique, à quelle condition deux professionnels de santé peuvent-ils échanger des informations dans le cadre du « secret partagé » ?",
+      "options": [
+        "À condition que le patient soit hospitalisé depuis plus de six mois",
+        "Même si le patient a expressément interdit toute communication entre ses différents soignants",
+        "Pour assurer la continuité des soins ou déterminer la meilleure prise en charge, sauf opposition de la personne dûment avertie",
+        "Uniquement s'ils exercent tous les deux dans le même cabinet libéral"
+      ],
+      "hint": "Pensez à la finalité du partage et au droit d'opposition du patient.",
+      "correct_answer": "Pour assurer la continuité des soins ou déterminer la meilleure prise en charge, sauf opposition de la personne dûment avertie"
+    },
+    {
+      "question": "En vertu de l'article L 1111-2 du Code de la santé publique, comment s'exerce le droit à l'information médicale pour un patient mineur ou un majeur sous tutelle ?",
+      "options": [
+        "L'information médicale n'est obligatoire que pour les actes chirurgicaux et non pour les rééducations",
+        "Seuls les parents ou le tuteur sont informés ; il est interdit d'expliquer le traitement au mineur ou au majeur protégé",
+        "Les titulaires de l'autorité parentale ou le tuteur reçoivent l'information, mais l'intéressé a aussi le droit d'être informé et de participer de façon adaptée à sa maturité ou son discernement",
+        "Si de nouveaux risques sont découverts après le traitement, le soignant n'a jamais à recontacter le patient"
+      ],
+      "hint": "Cherchez l'équilibre prévu par la loi entre le représentant légal et la personne concernée.",
+      "correct_answer": "Les titulaires de l'autorité parentale ou le tuteur reçoivent l'information, mais l'intéressé a aussi le droit d'être informé et de participer de façon adaptée à sa maturité ou son discernement"
+    },
+    {
+      "question": "Une élève de classe de 3e sollicite un orthophoniste libéral pour effectuer un stage d'observation d'une semaine. Tous les patients du cabinet donnent leur accord écrit. L'orthophoniste peut-il l'accueillir ?",
+      "options": [
+        "Oui, à condition que la collégienne signe une charte de confidentialité rédigée par le cabinet",
+        "Non, sauf si la collégienne est uniquement présente lors des bilans initiaux",
+        "Oui, car l'accord écrit des patients lève entièrement l'obligation de secret professionnel",
+        "Non, il est strictement interdit d'accueillir un stagiaire qui n'étudie pas dans une école d'orthophonie, même avec l'accord des patients"
+      ],
+      "hint": "Demandez-vous si l'accord des patients peut contourner les règles légales du secret professionnel.",
+      "correct_answer": "Non, il est strictement interdit d'accueillir un stagiaire qui n'étudie pas dans une école d'orthophonie, même avec l'accord des patients"
+    },
+    {
+      "question": "Un médecin généraliste prescrit un bilan orthophonique pour un enfant. Après l'envoi du compte-rendu au prescripteur, un neuropédiatre qui suit aussi l'enfant le réclame. Que doit faire l'orthophoniste ?",
+      "options": [
+        "Refuser catégoriquement car seul le médecin prescripteur a le droit de recevoir le compte-rendu",
+        "Envoyer immédiatement le document sans prévenir les parents puisque le neuropédiatre est médecin",
+        "Demander au neuropédiatre de rédiger une nouvelle ordonnance de bilan avant tout envoi",
+        "Obtenir au préalable l'accord d'un responsable légal et vérifier que ce neuropédiatre soigne bien l'enfant"
+      ],
+      "hint": "Articulez le secret médical partagé avec les droits des représentants légaux du mineur.",
+      "correct_answer": "Obtenir au préalable l'accord d'un responsable légal et vérifier que ce neuropédiatre soigne bien l'enfant"
+    },
+    {
+      "question": "Un adolescent vient seul avec une ordonnance pour un bégaiement et demande que ses parents ne soient pas informés de sa prise en charge. Quelle est la règle applicable ?",
+      "options": [
+        "Il est totalement illégal de recevoir un mineur sans la présence physique d'au moins un parent dès la première séance",
+        "L'orthophoniste doit téléphoner aux parents dès la fin du bilan pour les informer malgré le refus de l'adolescent",
+        "Le mineur a le droit de demander le secret vis-à-vis de ses parents pour préserver sa santé, mais le soignant doit l'inciter à leur en parler et un majeur reste requis pour le paiement et le remboursement",
+        "L'adolescent peut gérer seul la prise en charge financière et le remboursement sans jamais impliquer de personne majeure"
+      ],
+      "hint": "Distinguons la confidentialité du soin de l'aspect administratif du remboursement.",
+      "correct_answer": "Le mineur a le droit de demander le secret vis-à-vis de ses parents pour préserver sa santé, mais le soignant doit l'inciter à leur en parler et un majeur reste requis pour le paiement et le remboursement"
+    },
+    {
+      "question": "Au fil des séances, un patient adulte suivi pour un trouble vocal confie consommer des substances illicites et voler de petits objets en magasin. Comment l'orthophoniste doit-il réagir ?",
+      "options": [
+        "Dénoncer immédiatement le patient au commissariat car il se trouve dans l'illégalité",
+        "Mettre fin au suivi vocal car le secret médical ne protège que les patients respectueux de la loi",
+        "Maintenir le secret professionnel, sauf s'il est convaincu que le patient présente un caractère dangereux pour lui-même ou pour autrui",
+        "Avertir le gérant du magasin pour qu'il renforce sa surveillance"
+      ],
+      "hint": "Vérifiez si de petits délits figurent parmi les exceptions légales de l'article 226-14 du Code pénal.",
+      "correct_answer": "Maintenir le secret professionnel, sauf s'il est convaincu que le patient présente un caractère dangereux pour lui-même ou pour autrui"
+    },
+    {
+      "question": "Une directrice d'école exige une attestation de suivi orthophonique pour autoriser un élève à s'absenter sur le temps scolaire. Que peut faire l'orthophoniste ?",
+      "options": [
+        "Envoyer directement l'attestation par courriel à la directrice pour gagner du temps",
+        "Refuser d'établir toute attestation, même pour les parents, au nom du secret médical",
+        "Joindre le compte-rendu complet du bilan orthophonique à l'attestation destinée à l'école",
+        "Rédiger l'attestation de rééducation et la remettre exclusivement au patient ou à ses représentants légaux"
+      ],
+      "hint": "Rappelez-vous à qui appartient le secret et qui peut décider de transmettre le document à l'école.",
+      "correct_answer": "Rédiger l'attestation de rééducation et la remettre exclusivement au patient ou à ses représentants légaux"
+    },
+    {
+      "question": "L'enseignante bien intentionnée d'une élève dyslexique téléphone à l'orthophoniste pour obtenir des conseils d'aménagement en classe, sans en avoir parlé aux parents. Quelle conduite l'orthophoniste doit-il tenir ?",
+      "options": [
+        "Expliquer le diagnostic de dyslexie puisque l'enseignante est soumise au secret professionnel des enseignants",
+        "Donner uniquement des conseils généraux à l'oral, car le secret professionnel ne protège que les documents écrits",
+        "Ne rien révéler ni à l'oral ni à l'écrit, mettre fin à l'appel et contacter les parents pour obtenir leur accord explicite",
+        "Répondre à ses questions pédagogiques si elle promet de ne pas en parler à la directrice"
+      ],
+      "hint": "Vérifiez s'il existe une différence juridique entre une confidence orale et un écrit.",
+      "correct_answer": "Ne rien révéler ni à l'oral ni à l'écrit, mettre fin à l'appel et contacter les parents pour obtenir leur accord explicite"
+    },
+    {
+      "question": "Une mère et sa fille demandent un deuxième avis orthophonique après un premier bilan chez une consœur qui ne les a pas convaincues. Quelle est l'obligation de l'orthophoniste sollicitée ?",
+      "options": [
+        "Appeler immédiatement la consœur par confraternité pour l'avertir de la démarche de la famille",
+        "Refuser d'effectuer le bilan tant que la première orthophoniste n'a pas donné son autorisation",
+        "Effectuer le bilan si elle dispose d'une ordonnance, et ne contacter la consœur qu'avec la permission explicite d'un responsable légal",
+        "Exiger de la famille qu'elle retourne chez la première orthophoniste pour clôturer le dossier"
+      ],
+      "hint": "Arbitrez entre le devoir de confraternité et le respect du libre choix et du secret.",
+      "correct_answer": "Effectuer le bilan si elle dispose d'une ordonnance, et ne contacter la consœur qu'avec la permission explicite d'un responsable légal"
+    },
+    {
+      "question": "Un neurologue informe l'orthophoniste qu'un patient âgé suivi en rééducation est atteint de la maladie d'Alzheimer, mais précise qu'il n'a pas l'intention de lui annoncer. Que doit faire l'orthophoniste ?",
+      "options": [
+        "Annoncer lui-même la maladie d'Alzheimer au patient dès la séance suivante par devoir de transparence",
+        "Convoquer les enfants du patient pour leur révéler le diagnostic à son insu",
+        "Approuver le silence du neurologue car le secret médical peut être opposé au patient lui-même",
+        "Ne pas annoncer ce diagnostic médical au patient, mais rappeler au médecin que tout patient a droit à l'accès aux informations de santé le concernant"
+      ],
+      "hint": "Distinguez ce qui relève de la compétence médicale d'annonce et du rappel déontologique.",
+      "correct_answer": "Ne pas annoncer ce diagnostic médical au patient, mais rappeler au médecin que tout patient a droit à l'accès aux informations de santé le concernant"
+    },
+    {
+      "question": "Lors d'une procédure de divorce, l'avocat d'un père qui accompagne toujours sa fille aux séances demande à l'orthophoniste une attestation témoignant de leur régularité et de leurs bonnes relations. Pourquoi l'orthophoniste doit-il refuser ?",
+      "options": [
+        "Parce que le secret professionnel interdit de révéler toute information apprise dans l'exercice de la profession, même sans mentionner le motif médical",
+        "Parce que l'orthophoniste n'est pas habilité à observer les relations entre un parent et son enfant",
+        "Uniquement parce que la demande émane d'un avocat et non directement du père",
+        "Seulement si la mère a déjà obtenu la garde exclusive de l'enfant"
+      ],
+      "hint": "Pensez à l'étendue du secret professionnel et au rôle neutre du soignant dans les divorces.",
+      "correct_answer": "Parce que le secret professionnel interdit de révéler toute information apprise dans l'exercice de la profession, même sans mentionner le motif médical"
+    },
+    {
+      "question": "Après un divorce, un père obtient la garde exclusive de sa fille. La mère contacte l'orthophoniste pour avoir des nouvelles du suivi. Comment le praticien doit-il répondre ?",
+      "options": [
+        "Il doit refuser toute information à la mère tant que le père n'a pas donné son accord écrit",
+        "Il peut lui parler ouvertement du suivi, car la garde exclusive accordée au père ne prive pas la mère de son autorité parentale",
+        "Il doit suspendre la prise en charge orthophonique jusqu'à ce que les deux parents trouvent un accord",
+        "Il ne doit communiquer qu'avec l'avocat du père, qui centralise désormais les informations médicales"
+      ],
+      "hint": "Ne confondez pas la résidence habituelle (garde) avec l'exercice de l'autorité parentale.",
+      "correct_answer": "Il peut lui parler ouvertement du suivi, car la garde exclusive accordée au père ne prive pas la mère de son autorité parentale"
+    },
+    {
+      "question": "Une patiente adulte lucide confie être gravement battue par son conjoint mais refuse catégoriquement que l'orthophoniste en parle à qui que ce soit. Quelle est l'attitude légale et éthique requise ?",
+      "options": [
+        "Convoquer le conjoint au cabinet pour lui demander de cesser ces violences",
+        "Adresser immédiatement un signalement au procureur de la République malgré le refus de la patiente",
+        "Respecter son silence en n'évoquant aucune piste d'aide pour rester strictement neutre",
+        "Ne pas faire de signalement sans son accord, mais l'aider sans briser le secret (en l'aiguillant vers des structures d'aide) sous peine de non-assistance à personne en danger"
+      ],
+      "hint": "Conciliez l'interdiction de briser le secret sans accord avec l'article 223-6 du Code pénal.",
+      "correct_answer": "Ne pas faire de signalement sans son accord, mais l'aider sans briser le secret (en l'aiguillant vers des structures d'aide) sous peine de non-assistance à personne en danger"
+    }
+  ]
+}

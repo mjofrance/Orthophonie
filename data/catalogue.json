@@ -22,6 +22,16 @@
           "title": "Ethique - QCM Royal",
           "href": "2a_ethique/ethique2a_QCM_ROYAL.html",
           "type": "html"
+        },
+        {
+          "title": "Éthique Flashcards",
+          "href": "./data/Éthique/Éthique-Flashcards.json",
+          "type": "flashcards"
+        },
+        {
+          "title": "Éthique Quiz",
+          "href": "./data/Éthique/Éthique-Quiz.json",
+          "type": "quiz"
         }
       ]
     },

@@ -1,0 +1,146 @@
+{
+  "title": "Éthique Flashcards",
+  "type": "flashcards",
+  "cards": [
+    {
+      "front": "Quel événement historique de 1945 a marqué le début de l'émergence d'une conscience éthique en médecine ?",
+      "back": "Le Procès de Nuremberg"
+    },
+    {
+      "front": "Quels sont les auteurs de l'ouvrage de 1979 posant les quatre grands principes de la bioéthique ?",
+      "back": "Tom Beauchamp et James Childress"
+    },
+    {
+      "front": "Quels sont les quatre grands principes de la bioéthique définis par Beauchamp et Childress ?",
+      "back": "1. Respect de l'autonomie 2. Non-malfaisance 3. Bienfaisance 4. Justice (ou équité)"
+    },
+    {
+      "front": "En bioéthique, en quoi consiste le principe du respect de l'autonomie ?",
+      "back": "Respecter la liberté de choix, la dignité et la capacité de décision éclairée du patient concernant sa santé."
+    },
+    {
+      "front": "Quelle est la différence essentielle entre le principe de bienfaisance et celui de non-malfaisance ?",
+      "back": "La bienfaisance cherche à agir au mieux pour le bien du patient, tandis que la non-malfaisance vise avant tout à ne pas lui nuire (primum non nocere)."
+    },
+    {
+      "front": "En bioéthique, que stipule le principe de justice (ou d'équité) ?",
+      "back": "Tous les patients doivent bénéficier d'un traitement juste, impartial et équitable sans discrimination dans l'accès aux soins."
+    },
+    {
+      "front": "Qu'est-ce qu'un dilemme éthique dans le contexte des soins de santé ?",
+      "back": "Une situation de conflit de valeurs ou de devoirs dans laquelle plusieurs options sont possibles, mais où toutes paraissent insatisfaisantes, obligeant à choisir la moins mauvaise."
+    },
+    {
+      "front": "Selon Aristote dans l'« Éthique à Nicomaque », quelle est la méthode pour résoudre une tension éthique ?",
+      "back": "Identifier et exclure les extrêmes pour trouver une voie moyenne parfaitement ajustée à la situation particulière."
+    },
+    {
+      "front": "Quelle est la limite de l'éthique procédurale dans la résolution d'un dilemme ?",
+      "back": "Le respect strict d'une succession d'étapes de procédure ne garantit pas la substance éthique des choix effectués."
+    },
+    {
+      "front": "Dans le triangle éthique de Paul Ricœur, à quoi correspondent les trois sommets JE, TU et IL ?",
+      "back": "• JE : La liberté individuelle du soignant (ses valeurs, connaissances, émotions) • TU : L'autre / le patient (alter ego, son contexte, ses représentations) • IL : Les institutions, les lois, la morale et les règles de la société"
+    },
+    {
+      "front": "Quelle est la formule célèbre définissant la visée éthique selon Paul Ricœur ?",
+      "back": "« La visée de la vie bonne, avec et pour autrui, dans des institutions justes. »"
+    },
+    {
+      "front": "Quelles sont les 3 étapes de la démarche de la « petite éthique » de Paul Ricœur ?",
+      "back": "1. Identifier le bien visé dans la situation clinique concrète. 2. Se référer aux principes, règles, devoirs et à la Loi. 3. Revenir au cas concret pour arbitrer ce qui est raisonnablement préférable (sagesse pratique)."
+    },
+    {
+      "front": "Comment se définit la déontologie professionnelle ?",
+      "back": "L'ensemble des règles et devoirs contraignants régissant la conduite des membres d'une profession."
+    },
+    {
+      "front": "Quelle est la nuance majeure entre la déontologie et l'éthique ?",
+      "back": "La déontologie édicte des règles fixées et obligatoires, alors que l'éthique est une démarche de réflexion continue face à une situation singulière."
+    },
+    {
+      "front": "Quelle importante avancée la loi Kouchner du 4 mars 2002 apporte-t-elle à la relation de soin ?",
+      "back": "Elle renforce l'autonomie du patient en imposant le consentement éclairé et la décision médicale partagée après délivrance de l'information."
+    },
+    {
+      "front": "Quelle est la sanction pénale encourue lors d'une violation du secret professionnel selon l'article 226-13 du Code Pénal ?",
+      "back": "Un an d'emprisonnement et 15 000 euros d'amende."
+    },
+    {
+      "front": "Les étudiants en orthophonie sont-ils soumis au secret médical ?",
+      "back": "Oui, conformément à l'article L 4344-2 du Code de la Santé Publique, au même titre que les professionnels diplômés."
+    },
+    {
+      "front": "Selon l'article 226-14 du Code Pénal, dans quel cas le secret professionnel doit-il impérativement être levé sans l'accord de la personne concernée ?",
+      "back": "En cas de privations ou de sévices (physiques, psychiques ou sexuels) infligés à un mineur ou à une personne vulnérable hors d'état de se protéger."
+    },
+    {
+      "front": "En quoi consiste la notion de « secret partagé » fixée par l'article L 1110-4 du Code de la Santé Publique ?",
+      "back": "La possibilité pour plusieurs professionnels d'équipe de soins d'échanger des informations confidentielles nécessaires pour assurer la continuité ou la qualité des soins."
+    },
+    {
+      "front": "Un orthophoniste en cabinet libéral peut-il accueillir un stagiaire élève de 3ème ?",
+      "back": "Non, cela est strictement interdit pour préserver le secret médical. Seuls les étudiants engagés dans des études d'orthophonie peuvent effectuer un stage en cabinet."
+    },
+    {
+      "front": "Un neuropédiatre n'ayant pas prescrit le bilan demande le compte-rendu orthophonique d'un enfant. Quelle condition est obligatoire pour le lui transmettre ?",
+      "back": "Obtenir l'accord préalable du représentant légal de l'enfant et s'assurer que ce neuropédiatre participe bien à la prise en charge."
+    },
+    {
+      "front": "Un mineur demande à consulter un orthophoniste sans que ses parents ne soient informés de la prise en charge. Est-ce legalement possible ?",
+      "back": "Oui, les mineurs disposent du droit de recourir au secret médical vis-à-vis de leurs parents pour préserver leur santé, bien que le soignant doive les inciter à rompre ce secret."
+    },
+    {
+      "front": "Un orthophoniste apprend qu'un patient majeur commet de petits vols en magasin. Doit-il le dénoncer aux autorités ?",
+      "back": "Non. En l'absence de danger grave, imminent ou de crime, le secret professionnel s'applique strictement et interdit la dénonciation de petits délits."
+    },
+    {
+      "front": "Une école demande une attestation de suivi orthophonique pour autoriser un élève à sortir pendant le temps scolaire. À qui l'orthophoniste doit-il remettre l'attestation ?",
+      "back": "Directement au patient ou à ses représentants légaux. Il est interdit de l'envoyer directement à l'établissement scolaire."
+    },
+    {
+      "front": "Un patient vient demander un deuxième avis. L'orthophoniste a-t-il le droit d'appeler le confrère précédemment consulté ?",
+      "back": "Non, l'orthophoniste ne peut contacter le confrère sans avoir reçu l'autorisation explicite et préalable du patient ou de ses représentants légaux."
+    },
+    {
+      "front": "Un neurologue diagnostique une maladie d'Alzheimer mais refuse d'en informer son patient. L'orthophoniste peut-il annoncer lui-même le diagnostic au patient ?",
+      "back": "Non, la pose et l'annonce d'un diagnostic médical relèvent exclusivement de la compétence du médecin, bien que l'orthophoniste puisse rappeler au médecin le droit légal du patient à l'information."
+    },
+    {
+      "front": "Une enseignante téléphone à l'orthophoniste pour avoir des informations sur la rééducation d'un élève. Que doit faire l'orthophoniste ?",
+      "back": "Refuser de délivrer des informations et demander au préalable l'accord explicite des parents de l'enfant (l'échange oral n'exempte pas du secret professionnel)."
+    },
+    {
+      "front": "L'avocat d'un père en instance de divorce demande un écrit certifiant le sérieux du père lors des séances. L'orthophoniste peut-il rédiger ce document ?",
+      "back": "Non, l'orthophoniste est tenu au secret professionnel et n'a pas à intervenir dans les conflits familiaux ou judiciaires pour favoriser une partie."
+    },
+    {
+      "front": "Un père obtient la garde exclusive de sa fille lors d'un divorce. La mère conserve-t-elle le droit d'être informée du suivi orthophonique ?",
+      "back": "Oui, sauf en cas de retrait de l'autorité parentale prononcé par un juge, la mère conserve l'autorité parentale et possède un droit d'accès aux informations de santé de son enfant."
+    },
+    {
+      "front": "Une patiente majeure intellectuellement saine révèle être victime de violences conjugales graves mais interdit tout signalement. Quelle est l'obligation du soignant ?",
+      "back": "Il ne peut pas faire de signalement judiciaire contre sa volonté, mais doit l'orienter activement vers des associations d'aide pour éviter la non-assistance à personne en danger."
+    },
+    {
+      "front": "En quoi consiste le modèle relationnel dit « biopsychosocial » (proposé par Engel) ?",
+      "back": "Un modèle qui appréhende la maladie en tenant compte de la personne dans sa globalité, intégrant ses dimensions biologiques, psychologiques et son environnement social."
+    },
+    {
+      "front": "Quels sont les trois axes de la démarche clinique éthique et réflexive selon Lazare Benaroyo ?",
+      "back": "1. Identifier les valeurs en jeu (données cliniques, patient, soignant, normes, institution). 2. Explorer les projets de soins envisageables. 3. Retenir l'option qui préserve le plus de valeurs partagées."
+    },
+    {
+      "front": "Pourquoi le fait de prodiguer des soins orthophoniques au sein d'une école pose-t-il un problème déontologique ?",
+      "back": "Les règles professionnelles interdisent l'exercice dans des locaux scolaires ou commerciaux, et cela contrevient au principe d'équité envers les autres patients."
+    },
+    {
+      "front": "Sur le plan éthique, quel arbitrage pose la gestion de rendez-vous manqués à répétition sans motif ?",
+      "back": "Une tension entre le principe de bienfaisance envers le patient concerné et le principe de justice/non-malfaisance pour les patients en liste d'attente privés de soin."
+    },
+    {
+      "front": "Dans le modèle de relation clinique, quelle différence majeure sépare le modèle paternaliste du modèle de partenariat ?",
+      "back": "Le modèle paternaliste impose la décision du soignant, alors que le modèle de partenariat co-construit la décision thérapeutique avec le patient actif."
+    }
+  ]
+}
