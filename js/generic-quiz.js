@@ -26,14 +26,15 @@ document.addEventListener('DOMContentLoaded', async () => {
     function renderQuestion() {
       answered = false;
       const question = quiz.questions[index];
+      const multipleAnswers = Array.isArray(question.correct_answer);
       content.innerHTML = `
         <div class="generic-progress">Question ${index + 1} / ${quiz.questions.length}</div>
         <div class="progress-track" aria-hidden="true"><div class="progress-bar" style="width:${Math.round(index / quiz.questions.length * 100)}%"></div></div>
         <section class="question">
           <h2>${escapeHtml(question.question)}</h2>
-          <div class="options" role="radiogroup">
+          <div class="options" role="${multipleAnswers ? 'group' : 'radiogroup'}">
             ${(question.options || []).map((option, optionIndex) => `
-              <button type="button" class="option" role="radio" aria-checked="false" data-index="${optionIndex}">${escapeHtml(option)}</button>
+              <button type="button" class="option" role="${multipleAnswers ? 'checkbox' : 'radio'}" aria-checked="false" data-index="${optionIndex}">${escapeHtml(option)}</button>
             `).join('')}
           </div>
           ${question.hint ? '<button type="button" class="secondary-action" id="hint-button">Afficher l’indice</button><div class="explanation" id="hint"></div>' : ''}
@@ -41,18 +42,25 @@ document.addEventListener('DOMContentLoaded', async () => {
           <button type="button" id="validate-button" disabled>Valider ma réponse</button>
         </section>`;
 
-      let selected = null;
+      const selected = [];
       content.querySelectorAll('.option').forEach(option => {
         option.addEventListener('click', () => {
           if (answered) return;
-          content.querySelectorAll('.option').forEach(other => {
-            other.classList.remove('selected');
-            other.setAttribute('aria-checked', 'false');
-          });
-          option.classList.add('selected');
-          option.setAttribute('aria-checked', 'true');
-          selected = option;
-          content.querySelector('#validate-button').disabled = false;
+          if (multipleAnswers) {
+            const isSelected = option.classList.toggle('selected');
+            option.setAttribute('aria-checked', String(isSelected));
+            if (isSelected) selected.push(option);
+            else selected.splice(selected.indexOf(option), 1);
+          } else {
+            content.querySelectorAll('.option').forEach(other => {
+              other.classList.remove('selected');
+              other.setAttribute('aria-checked', 'false');
+            });
+            option.classList.add('selected');
+            option.setAttribute('aria-checked', 'true');
+            selected.splice(0, selected.length, option);
+          }
+          content.querySelector('#validate-button').disabled = selected.length === 0;
         });
       });
 
@@ -67,21 +75,26 @@ document.addEventListener('DOMContentLoaded', async () => {
       }
 
       content.querySelector('#validate-button').addEventListener('click', () => {
-        if (!selected || answered) return;
+        if (selected.length === 0 || answered) return;
         answered = true;
-        const chosen = selected.textContent;
-        const isCorrect = chosen === question.correct_answer;
+        const correctAnswers = multipleAnswers ? question.correct_answer : [question.correct_answer];
+        const chosenAnswers = selected.map(option => option.textContent);
+        const isCorrect = multipleAnswers
+          ? chosenAnswers.length === correctAnswers.length && chosenAnswers.every(answer => correctAnswers.includes(answer))
+          : chosenAnswers[0] === correctAnswers[0];
         if (isCorrect) score++;
 
         content.querySelectorAll('.option').forEach(option => {
           option.disabled = true;
-          if (option.textContent === question.correct_answer) option.classList.add('correct');
-          else if (option === selected) option.classList.add('incorrect');
+          if (correctAnswers.includes(option.textContent)) option.classList.add('correct');
+          else if (selected.includes(option)) option.classList.add('incorrect');
         });
 
         const message = content.querySelector('#validation-message');
         message.className = isCorrect ? 'result correct-result' : 'result incorrect-result';
-        message.textContent = isCorrect ? 'Bonne réponse.' : `Réponse attendue : ${question.correct_answer}`;
+        message.textContent = isCorrect
+          ? 'Bonne réponse.'
+          : `Réponse attendue : ${correctAnswers.join(' • ')}`;
 
         const validate = content.querySelector('#validate-button');
         validate.textContent = index === quiz.questions.length - 1 ? 'Voir mon score' : 'Question suivante';

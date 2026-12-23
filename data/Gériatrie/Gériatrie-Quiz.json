@@ -22,7 +22,11 @@
         "Une diminution de la force de préhension au niveau de la main dominante."
       ],
       "hint": "Concentrez-vous sur les indicateurs physiques de déclin moteur et métabolique mesurés dans ce phénotype.",
-      "correct_answer": "Un ralentissement de la vitesse de marche."
+      "correct_answer": [
+        "Un ralentissement de la vitesse de marche.",
+        "Une perte de poids involontaire supérieure à 5 % sur un an.",
+        "Une diminution de la force de préhension au niveau de la main dominante."
+      ]
     },
     {
       "question": "Lors de l'évaluation d'un patient de 78 ans selon l'échelle de Fried, vous observez uniquement une fatigue subjective et un ralentissement de la marche. Dans quelle catégorie se situe-t-il ?",
@@ -55,7 +59,11 @@
         "L'autonomie désigne la capacité à se gouverner soi-même et la liberté de prendre ses propres décisions."
       ],
       "hint": "Distinguez la capacité de décision intellectuelle de la capacité d'exécution physique des gestes.",
-      "correct_answer": "L'indépendance concerne la capacité fonctionnelle à accomplir les actes de la vie quotidienne sans aide humaine."
+      "correct_answer": [
+        "L'indépendance concerne la capacité fonctionnelle à accomplir les actes de la vie quotidienne sans aide humaine.",
+        "Une personne peut être fonctionnellement dépendante tout en conservant son autonomie décisionnelle.",
+        "L'autonomie désigne la capacité à se gouverner soi-même et la liberté de prendre ses propres décisions."
+      ]
     },
     {
       "question": "Quelle est la première cause de perte d'indépendance et d'autonomie chez les personnes âgées en France ?",
@@ -88,7 +96,11 @@
         "L'habillage"
       ],
       "hint": "Ciblez les besoins corporels de base indispensables à la survie au quotidien.",
-      "correct_answer": "La continence"
+      "correct_answer": [
+        "La continence",
+        "L'alimentation",
+        "L'habillage"
+      ]
     },
     {
       "question": "Quels items font partie de l'évaluation des IADL (Activités instrumentales de la vie quotidienne) ?",
@@ -99,7 +111,11 @@
         "La gestion des tâches administratives et du budget"
       ],
       "hint": "Identifiez les activités domestiques et sociales complexes nécessitant une adaptation à l'environnement.",
-      "correct_answer": "L'utilisation des moyens de transport"
+      "correct_answer": [
+        "L'utilisation des moyens de transport",
+        "L'utilisation du téléphone",
+        "La gestion des tâches administratives et du budget"
+      ]
     },
     {
       "question": "Quelle est l'utilité principale de la grille administrative AGGIR en gériatrie ?",
@@ -165,7 +181,11 @@
         "Imposer une contention physique au lit pour prévenir tout déplacement spontané."
       ],
       "hint": "Sélectionnez les interventions qui favorisent le maintien de la mobilité active et réduisent les pièges iatrogènes.",
-      "correct_answer": "Réévaluer les prescriptions médicamenteuses pour limiter l'iatrogénie."
+      "correct_answer": [
+        "Réévaluer les prescriptions médicamenteuses pour limiter l'iatrogénie.",
+        "Proposer une activité physique adaptée et soutenir la poursuite de la marche.",
+        "Proscrire le repos strict au lit non justifié médicalement."
+      ]
     },
     {
       "question": "Quels professionnels ou services peuvent être sollicités dans le cadre d'un plan d'aide au domicile pour une personne âgée en perte d'indépendance ?",
@@ -198,7 +218,10 @@
         "« Sénilité », qui n'a pas de signification médicale valide."
       ],
       "hint": "Recherchez les termes imprécis ou péjoratifs couramment employés dans le langage non médical pour désigner le déclin cognitif.",
-      "correct_answer": "« Démence », qu'il convient de remplacer par « troubles neurocognitifs majeurs »."
+      "correct_answer": [
+        "« Démence », qu'il convient de remplacer par « troubles neurocognitifs majeurs ».",
+        "« Sénilité », qui n'a pas de signification médicale valide."
+      ]
     },
     {
       "question": "Sur le plan biologique, à partir de quelle période de la vie s'amorcent les premiers processus physiologiques du vieillissement ?",
@@ -231,7 +254,11 @@
         "Une appétence marquée pour le goût sucré."
       ],
       "hint": "Pensez aux déficits sensoriels fréquents et aux modifications des préférences gustatives observées chez l'aîné.",
-      "correct_answer": "La presbyacousie, affectant l'audition."
+      "correct_answer": [
+        "La presbyacousie, affectant l'audition.",
+        "La presbytie, entraînant des difficultés de vision de près.",
+        "Une appétence marquée pour le goût sucré."
+      ]
     },
     {
       "question": "Quelles modifications du système nerveux sont attribuables au vieillissement physiologique normal ?",
@@ -242,7 +269,11 @@
         "Une augmentation du temps de réaction."
       ],
       "hint": "Ciblez les changements physiologiques graduels (soif, proprioception, réflexes) en écartant les amnésies massives pathologiques.",
-      "correct_answer": "Une réduction de la sensibilité proprioceptive périphérique."
+      "correct_answer": [
+        "Une réduction de la sensibilité proprioceptive périphérique.",
+        "Une diminution de la sensation de soif.",
+        "Une augmentation du temps de réaction."
+      ]
     },
     {
       "question": "En gériatrie, à partir de quel nombre de médicaments prescrits simultanément parle-t-on de polymédication ?",
@@ -286,7 +317,11 @@
         "Un risque accru d'infantilisation ou de maltraitance envers la personne dépendante."
       ],
       "hint": "Considérez les répercussions négatives physiques, psychiques et socio-économiques pesant sur l'entourage proche.",
-      "correct_answer": "Des difficultés financières et familiales."
+      "correct_answer": [
+        "Des difficultés financières et familiales.",
+        "Un risque élevé d'épuisement physique et psychologique.",
+        "Un risque accru d'infantilisation ou de maltraitance envers la personne dépendante."
+      ]
     }
   ]
 }
