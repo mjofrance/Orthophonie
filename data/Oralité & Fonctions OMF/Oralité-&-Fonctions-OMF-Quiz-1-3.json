@@ -11,7 +11,11 @@
         "L'œstrogène et la progestérone"
       ],
       "hint": "Pensez aux hormones hypophysaires antérieures et postérieures impliquées dans la lactation.",
-      "correct_answer": "La prolactine et l'ocytocine"
+      "correct_answer": [
+        "Le cortisol et l'adrénaline",
+        "La FSH et la LH",
+        "L'œstrogène et la progestérone"
+      ]
     },
     {
       "question": "De la naissance au premier mois de vie, quel est le nombre recommandé de tétées efficaces par jour pour assurer une bonne conduite de l'allaitement ?",
@@ -66,7 +70,11 @@
         "Une hypertrophie du muscle orbiculaire des lèvres"
       ],
       "hint": "Considérez les structures modifiant la distance entre le bord libre du voile et la paroi pharyngée postérieure.",
-      "correct_answer": "Une séquelle de chirurgie d'avancement maxillaire"
+      "correct_answer": [
+        "Une séquelle de chirurgie d'avancement maxillaire",
+        "Un voile du palais brièvement développé (voile court)",
+        "Un cavum particulièrement large"
+      ]
     },
     {
       "question": "De quelle manière une hypertrophie amygdalienne importante peut-elle altérer la résonance vocale par malposition du voile du palais ?",
@@ -99,7 +107,11 @@
         "Une sensation de plénitude d'oreille et la perception d'acouphènes pulsatiles ou de cliquetis"
       ],
       "hint": "Sélectionnez les signes fonctionnels liés à un conduit tubaire anormalement perméable en permanence.",
-      "correct_answer": "Une autophonie perçue lors de la respiration, de la mastication ou de la déglutition"
+      "correct_answer": [
+        "Une autophonie perçue lors de la respiration, de la mastication ou de la déglutition",
+        "Une guérison spontanée observée dans plus d'un tiers des cas",
+        "Une sensation de plénitude d'oreille et la perception d'acouphènes pulsatiles ou de cliquetis"
+      ]
     },
     {
       "question": "Lors d'une déglutition atypique, quel schéma de contraction musculaire compensatoire observe-t-on le plus souvent lors de l'avalement ?",
@@ -121,7 +133,11 @@
         "Une hypertrophie isolee du cartilage cricoïde sans impact dentaire"
       ],
       "hint": "Pensez aux répercussions d'une poussée linguale antérieure/latérale sur l'alignement dentaire et la précision des phonèmes apicaux.",
-      "correct_answer": "Le déchaussement des dents par contraintes répétés de l'apex lingual"
+      "correct_answer": [
+        "Le déchaussement des dents par contraintes répétés de l'apex lingual",
+        "Des troubles de l'articulation portant notamment sur les phonèmes /t, d, n, s, z/",
+        "Des malpositions dentaires, comme un décalage au niveau des molaires"
+      ]
     },
     {
       "question": "À quel stade du développement intra-utérin le réflexe de déglutition du liquide amniotique apparaît-il chez le fœtus ?",
@@ -187,7 +203,10 @@
         "Proposer soit la voie classique (cuillère/purée), soit la diversification menée par l'enfant (DME/main)"
       ],
       "hint": "Sélectionnez les règles d'introduction progressive des saveurs et les modes de présentation admis entre 4 et 6 mois.",
-      "correct_answer": "Débuter la diversification entre 4 et 6 mois de vie"
+      "correct_answer": [
+        "Débuter la diversification entre 4 et 6 mois de vie",
+        "Introduire un seul légume ou un seul fruit à la fois sur plusieurs jours consécutifs"
+      ]
     },
     {
       "question": "Quelle est l'action principale du muscle corrugateur du sourcil, innervé par le nerf facial (VII) ?",
@@ -253,7 +272,10 @@
         "L'éjection du lait"
       ],
       "hint": "Distinguez les deux réponses mammaires majeures provoquées par la prolactine et l'ocytocine.",
-      "correct_answer": "La synthèse du lait"
+      "correct_answer": [
+        "La synthèse du lait",
+        "L'éjection du lait"
+      ]
     },
     {
       "question": "Quelle est la caractéristique majeure de la rétraction tympanique globale (atélectasie tympanique) consécutive à une dysfonction tubaire chronique sévère ?",
@@ -275,7 +297,12 @@
         "Le domaine psychosocial et psychologique (comportement pendant les repas, évitement, interactions)"
       ],
       "hint": "Rappelez-vous des quatre piliers fondamentaux identifiés dans la définition internationale du PFD.",
-      "correct_answer": "Les compétences alimentaires (motricité oro-faciale, gestion des textures)"
+      "correct_answer": [
+        "Les compétences alimentaires (motricité oro-faciale, gestion des textures)",
+        "Le domaine médical (surveillance de l'hydratation, croissance, pathologies associées)",
+        "Le domaine nutritionnel (diversité des aliments, enrichissements)",
+        "Le domaine psychosocial et psychologique (comportement pendant les repas, évitement, interactions)"
+      ]
     },
     {
       "question": "Chez le nourrisson allaité au sein, comment la langue se positionne-t-elle physiologiquement pour permettre la déglutition du lait ?",

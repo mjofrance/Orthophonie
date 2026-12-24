@@ -33,7 +33,12 @@
         "Des affections ou difficultés respiratoires."
       ],
       "hint": "Pensez aux différentes voies par lesquelles l'organisme élimine ou perd de l'eau en situation de stress ou de maladie.",
-      "correct_answer": "Un épisode de fièvre élevé."
+      "correct_answer": [
+        "Un épisode de fièvre élevé.",
+        "La présence de diarrhées ou de vomissements.",
+        "Une température extérieure élevée.",
+        "Des affections ou difficultés respiratoires."
+      ]
     },
     {
       "question": "Quelle proportion des besoins énergétiques totaux du nourrisson est consommée spécifiquement par son cerveau ?",
@@ -66,7 +71,11 @@
         "Acide docosahexanoïque (DHA)"
       ],
       "hint": "Distinguez la série des acides gras polyinsaturés Oméga-3 de celle des Oméga-6.",
-      "correct_answer": "Acide alpha-linolénique (ALA)"
+      "correct_answer": [
+        "Acide alpha-linolénique (ALA)",
+        "Acide eicosapentaénoïque (EPA)",
+        "Acide docosahexanoïque (DHA)"
+      ]
     },
     {
       "question": "Quel est le risque principal lié à un dépassement prolongé de la limite haute des apports en protéines (au-delà de 15 % de l'AET) avant l'âge de 3 ans ?",
@@ -121,7 +130,11 @@
         "Le fer héminique (issu de la viande et du poisson) est plus facilement absorbé que le fer non-héminique."
       ],
       "hint": "Évaluez la différence de biodisponibilité entre les formes héminiques et non-héminiques du fer.",
-      "correct_answer": "Le fer du lait maternel bénéficie d'un taux d'absorption d'environ 50 %."
+      "correct_answer": [
+        "Le fer du lait de vache a un taux d'absorption faible compris entre 5 % et 10 %.",
+        "Le fer du lait maternel bénéficie d'un taux d'absorption d'environ 50 %.",
+        "Le fer héminique (issu de la viande et du poisson) est plus facilement absorbé que le fer non-héminique."
+      ]
     },
     {
       "question": "Quel est le rôle biologique principal justifiant une attention particulière à l'apport en fluor chez le jeune enfant ?",
@@ -143,7 +156,12 @@
         "Vitamine K : action antihémorragique prévenant la survenue d'hématomes."
       ],
       "hint": "Vérifiez le rôle physiologique de chaque vitamine hydrophobe citée.",
-      "correct_answer": "Vitamine D : indispensable à l'absorption intestinale du calcium et à sa fixation sur les os."
+      "correct_answer": [
+        "Vitamine D : indispensable à l'absorption intestinale du calcium et à sa fixation sur les os.",
+        "Vitamine E : principale vitamine luttant contre l'anémie en transportant l'oxygène.",
+        "Vitamine A : rôle dans la croissance osseuse, la vision et la santé de la peau.",
+        "Vitamine K : action antihémorragique prévenant la survenue d'hématomes."
+      ]
     },
     {
       "question": "Pourquoi une supplémentation systématique en vitamine K est-elle prescrite chez les nourrissons exclusivement allaités au sein pendant les premières semaines ?",
@@ -220,7 +238,11 @@
         "Nourriture crue entière et dure dès 4 mois."
       ],
       "hint": "Pensez à la progression continue de la fluidité vers la solidité selon les capacités de mastication.",
-      "correct_answer": "Purée très lisse et homogène entre 4 et 6 mois."
+      "correct_answer": [
+        "Purée très lisse et homogène entre 4 et 6 mois.",
+        "Purée épaisse granuleuse à partir de 6-8 mois.",
+        "Petits morceaux très tendres qui s'écrasent entre la langue et le palais à partir de 8 mois."
+      ]
     },
     {
       "question": "Parmi les légumes suivants, lesquels sont déconseillés au tout début de la diversification en raison de leur forte teneur en fibres irritantes ou difficiles à digérer ?",
@@ -253,7 +275,11 @@
         "Manifestations ORL et pulmonaires : rhinite récurrente ou asthme."
       ],
       "hint": "Sélectionnez les signes touchant les voies cutanées, digestives et respiratoires.",
-      "correct_answer": "Manifestations cutanées : poussées d'eczéma atopique ou urticaire."
+      "correct_answer": [
+        "Manifestations cutanées : poussées d'eczéma atopique ou urticaire.",
+        "Troubles digestifs : vomissements, reflux gastro-œsophagien (RGO), ou douleurs abdominales accompagnées de coliques.",
+        "Manifestations ORL et pulmonaires : rhinite récurrente ou asthme."
+      ]
     },
     {
       "question": "En cas de diagnostic confirmé d'Allergie aux Protéines de Lait de Vache (APLV) chez le nourrisson non allaité, quelle préparation infantile doit être prescrite ?",

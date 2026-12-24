@@ -77,7 +77,10 @@
         "Un déficit de croissance du maxillaire et du prémaxillaire."
       ],
       "hint": "Considérez les conséquences d'une fente sur la croissance du plateau maxillaire et sur la dynamique des maxillaires.",
-      "correct_answer": "Une prognathie mandibulaire associée dans certains cas."
+      "correct_answer": [
+        "Une prognathie mandibulaire associée dans certains cas.",
+        "Un déficit de croissance du maxillaire et du prémaxillaire."
+      ]
     },
     {
       "question": "Quel est le rôle principal de l'utilisation d'une force postéro-antérieure via le masque de Delaire ?",
@@ -154,7 +157,10 @@
         "La présence d'un décalage A'B' positif de 5 mm."
       ],
       "hint": "Pensez au signe du décalage céphalométrique A'B' et à l'outil permettant de situer l'origine osseuse (haute ou basse).",
-      "correct_answer": "Une valeur de décalage A'B' égale à -5 mm."
+      "correct_answer": [
+        "Une valeur de décalage A'B' égale à -5 mm.",
+        "L'analyse céphalométrique à partir d'un repère crânien pour déterminer si l'anomalie vient du maxillaire, de la mandibule ou des deux."
+      ]
     },
     {
       "question": "Quelle anomalie linguale spécifique est mentionnée parmi les cas particuliers associant orthophonie et orthodontie dans le syndrome de Down ?",
@@ -187,7 +193,10 @@
         "La rétroalvéolie maxillaire ou mandibulaire."
       ],
       "hint": "Distinguez la racine suffixe « -alvéolie » (structure dento-alvéolaire) de « -gnathie » (base osseuse).",
-      "correct_answer": "La proalvéolie maxillaire ou mandibulaire."
+      "correct_answer": [
+        "La proalvéolie maxillaire ou mandibulaire.",
+        "La rétroalvéolie maxillaire ou mandibulaire."
+      ]
     },
     {
       "question": "Dans le plan frontal, quelle étiquette diagnostique globale attribue-t-on à un déficit de largeur d'une arcade ?",
@@ -209,7 +218,10 @@
         "La disjonction palatine pour le sens transversal."
       ],
       "hint": "Recherchez les deux traitements orthopédiques combinant expansion transversale et traction antérieure du maxillaire.",
-      "correct_answer": "Le masque de Delaire pour le sens postéro-antérieur."
+      "correct_answer": [
+        "Le masque de Delaire pour le sens postéro-antérieur.",
+        "La disjonction palatine pour le sens transversal."
+      ]
     },
     {
       "question": "Si l'analyse céphalométrique de profil révèle un décalage A'B' = -5 mm, quelle qualification squelettique attribue-t-on au patient ?",
@@ -242,7 +254,10 @@
         "Garantir un remboursement intégral par l'Assurance Maladie à tout âge."
       ],
       "hint": "Sélectionnez les principes d'information du patient et de conformité aux connaissances scientifiques actuelles.",
-      "correct_answer": "Proposer des soins de qualité basés sur les connaissances acquises actualisées."
+      "correct_answer": [
+        "Proposer des soins de qualité basés sur les connaissances acquises actualisées.",
+        "Informer les patients aussi objectivement que possible."
+      ]
     },
     {
       "question": "Quelle est la principale différence anatomique entre une « rétrognathie » et une « rétroalvéolie » ?",
@@ -275,7 +290,11 @@
         "Le plan frontal."
       ],
       "hint": "Identifiez les trois plans tridimensionnels fondamentaux de l'espace tridimensionnel clinique.",
-      "correct_answer": "Le plan sagittal (sens antéro-postérieur)."
+      "correct_answer": [
+        "Le plan sagittal (sens antéro-postérieur).",
+        "Le plan horizontal.",
+        "Le plan frontal."
+      ]
     },
     {
       "question": "Quel terme qualifie spécifiquement le mouvement thérapeutique visant les arcades alvéolo-dentaires ?",
@@ -297,7 +316,11 @@
         "Une combinaison d'une rétromaxillie et d'une promandibulie."
       ],
       "hint": "Réfléchissez aux anomalies du maxillaire (en arrière) et de la mandibule (en avant) qui créent l'inversion sagittale.",
-      "correct_answer": "Une rétromaxillie (déficit d'avance du maxillaire)."
+      "correct_answer": [
+        "Une rétromaxillie (déficit d'avance du maxillaire).",
+        "Une promandibulie (excès d'avance de la mandibule).",
+        "Une combinaison d'une rétromaxillie et d'une promandibulie."
+      ]
     }
   ]
 }

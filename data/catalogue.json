@@ -222,6 +222,11 @@
           "title": "Neuropsychologie Quiz 3/3",
           "href": "./data/Neuropsychologie/Neuropsychologie-Quiz-3-3.json",
           "type": "quiz"
+        },
+        {
+          "title": "Psychologie cognitive - QCM Royal",
+          "href": "2a_psychologie_cognitive/2a_psychologie_cognitive_QCM_ROYAL.html",
+          "type": "html"
         }
       ]
     },
@@ -381,18 +386,13 @@
       ]
     },
     {
-      "name": "Oralité",
+      "name": "Oralité & Fonctions OMF",
       "items": [
         {
           "title": "Oralité - QCM Royal",
           "href": "2a_oralite/2a_oralite_QCM_ROYAL.html",
           "type": "html"
-        }
-      ]
-    },
-    {
-      "name": "Oralité & Fonctions OMF",
-      "items": [
+        },
         {
           "title": "Oralité & Fonctions OMF Quiz 1/3",
           "href": "./data/Oralité & Fonctions OMF/Oralité-&-Fonctions-OMF-Quiz-1-3.json",
@@ -497,16 +497,6 @@
           "title": "Psycholinguistique Quiz 3/3",
           "href": "./data/Psycholinguistique/Psycholinguistique-Quiz-3-3.json",
           "type": "quiz"
-        }
-      ]
-    },
-    {
-      "name": "Psychologie cognitive",
-      "items": [
-        {
-          "title": "Psychologie cognitive - QCM Royal",
-          "href": "2a_psychologie_cognitive/2a_psychologie_cognitive_QCM_ROYAL.html",
-          "type": "html"
         }
       ]
     },
