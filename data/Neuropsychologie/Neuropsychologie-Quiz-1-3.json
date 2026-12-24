@@ -22,7 +22,10 @@
         "Le traitement des mots s'effectue de manière continue et ininterrompue durant le déplacement saccadique."
       ],
       "hint": "Considérez le moment où l'information textuelle est réellement traitée ainsi que la direction des balayages visuels.",
-      "correct_answer": "Les saccades régressives représentent environ 10 % à 15 % des fixations chez un lecteur expert."
+      "correct_answer": [
+        "Les saccades régressives représentent environ 10 % à 15 % des fixations chez un lecteur expert.",
+        "L'information visuelle est traitée principalement durant les fixations oculaires et non pendant les saccades."
+      ]
     },
     {
       "question": "Selon la théorie des traces multiples (Nadel et al., 2000), quel rôle spécifique jouent les traces hippocampiques dans la consolidation mnésique ?",
@@ -55,7 +58,10 @@
         "La présence fréquente d'intrusions lors des épreuves de rappel."
       ],
       "hint": "Considérez la courbe d'apprentissage, la sensibilité aux indices et le taux d'intrusions.",
-      "correct_answer": "Une très faible amélioration des performances lors de la présentation d'indiçages."
+      "correct_answer": [
+        "Une très faible amélioration des performances lors de la présentation d'indiçages.",
+        "La présence fréquente d'intrusions lors des épreuves de rappel."
+      ]
     },
     {
       "question": "Dans le cadre des troubles de la mémoire de travail associés à la maladie d'Alzheimer, quelle composante est préférentiellement et sévèrement touchée ?",
@@ -88,7 +94,11 @@
         "Les garçons sont dix fois plus touchés que les filles avant l'âge de 2 ans."
       ],
       "hint": "Pensez aux tranches d'âge et au rang de mortalité accidentelle.",
-      "correct_answer": "Avant 2 ans, les chutes (table à langer, escalier) et la maltraitance sont des étiologies prédominantes."
+      "correct_answer": [
+        "Avant 2 ans, les chutes (table à langer, escalier) et la maltraitance sont des étiologies prédominantes.",
+        "Le traumatisme crânien représente la première cause de décès accidentel chez les enfants de plus de 1 an.",
+        "Les traumatismes crâniens légers constituent l'immense majorité des cas recensés (70 à 90 %)."
+      ]
     },
     {
       "question": "Dans le modèle de récupération après lésion cérébrale proposé par Kertesz (1993), qu meut-on observer lors de la phase s'opérant à distance de la lésion ?",
@@ -121,7 +131,11 @@
         "Constater : 'Mon frère retient plus rapidement les règles de grammaire que moi.'"
       ],
       "hint": "Identifiez les déclarations qui portent sur des variables intrapersonnelles, interpersonnelles ou universelles.",
-      "correct_answer": "Soutenir : 'Personne ne peut maintenir une attention soutenue sans faiblir pendant cinq heures d'affilée.'"
+      "correct_answer": [
+        "Soutenir : 'Personne ne peut maintenir une attention soutenue sans faiblir pendant cinq heures d'affilée.'",
+        "Affirmer : 'Je retiens mieux les informations lorsque je révise le matin.'",
+        "Constater : 'Mon frère retient plus rapidement les règles de grammaire que moi.'"
+      ]
     },
     {
       "question": "Dans quel contexte cognitif parle-t-on spécifiquement d'attention divisée ?",
@@ -154,7 +168,10 @@
         "La psychoéducation cible principalement l'acquisition de connaissances sur la maladie et le développement de stratégies de coping."
       ],
       "hint": "Comparez l'intensité des exercices, les objectifs ciblés et le rôle du patient.",
-      "correct_answer": "La remédiation cognitive sollicite le patient comme un 'athlète cognitif' à travers un entraînement d'intensité élevée et répétitive."
+      "correct_answer": [
+        "La remédiation cognitive sollicite le patient comme un 'athlète cognitif' à travers un entraînement d'intensité élevée et répétitive.",
+        "La psychoéducation cible principalement l'acquisition de connaissances sur la maladie et le développement de stratégies de coping."
+      ]
     },
     {
       "question": "Comment se caractérise la voie de lecture dite 'par assemblage' (ou voie indirecte) ?",
@@ -187,7 +204,10 @@
         "Une fluidité verbale parfaite et l'absence totale de manque du mot."
       ],
       "hint": "Considérez la présence de substitutions de mots, de répétitions et l'impact sur la compréhension.",
-      "correct_answer": "Une présence accrue de paraphasies sémantiques et un manque du mot accentué."
+      "correct_answer": [
+        "Une présence accrue de paraphasies sémantiques et un manque du mot accentué.",
+        "Des persévérations verbales portant sur une syllabe, un mot ou un thème."
+      ]
     },
     {
       "question": "Dans le modèle écosystémique du développement humain de Bronfenbrenner, que désigne l'Ontosystème ?",
@@ -220,7 +240,10 @@
         "Le MCQ-30 mesure des croyances métacognitives et possède une structure validée en population générale et clinique."
       ],
       "hint": "Prenez en compte les populations validées pour le MCQ-30 et le contenu de questionnaires spécifiques.",
-      "correct_answer": "La version adolescente MCQ-Af est adaptée pour la tranche d'âge des 13-17 ans."
+      "correct_answer": [
+        "La version adolescente MCQ-Af est adaptée pour la tranche d'âge des 13-17 ans.",
+        "Le MCQ-30 mesure des croyances métacognitives et possède une structure validée en population générale et clinique."
+      ]
     },
     {
       "question": "Selon le modèle HERA (Hemispheric Encoding/Retrieval Asymmetry), quelle région cérébrale préfrontale montre une activation préférentielle lors de la récupération (rappel ou reconnaissance) d'informations mnésiques ?",
@@ -253,7 +276,11 @@
         "La production récurrente de propos non pertinents ou illogiques par rapport au sujet en cours."
       ],
       "hint": "Examinez la pertinence des propos, la gestion des feedbacks et l'utilisation de termes vagues.",
-      "correct_answer": "L'utilisation excessive d'un langage imprécis avec des termes vagues ('truc', 'machin', 'chose')."
+      "correct_answer": [
+        "L'utilisation excessive d'un langage imprécis avec des termes vagues ('truc', 'machin', 'chose').",
+        "L'incapacité à réajuster son discours lorsque l'interlocuteur émet des feedbacks négatifs.",
+        "La production récurrente de propos non pertinents ou illogiques par rapport au sujet en cours."
+      ]
     },
     {
       "question": "Dans le parcours de réhabilitation psychosociale, quel est l'objectif prioritaire de la phase de maintien à long terme ?",
@@ -275,7 +302,11 @@
         "La flexibilité mentale, qui offre la capacité de passer d'une règle à une autre ou d'envisager des alternatives."
       ],
       "hint": "Pensez aux processus qui permettent de freiner des réponses automatiques, de changer de stratégie ou de structurer des étapes.",
-      "correct_answer": "L'inhibition, qui permet de bloquer les réponses automatiques inadéquates ou les distracteurs."
+      "correct_answer": [
+        "L'inhibition, qui permet de bloquer les réponses automatiques inadéquates ou les distracteurs.",
+        "La planification, qui consiste à organiser de manière séquentielle les étapes pour atteindre un but.",
+        "La flexibilité mentale, qui offre la capacité de passer d'une règle à une autre ou d'envisager des alternatives."
+      ]
     },
     {
       "question": "Outre les variations de la luminosité ambiante, quel facteur psychologique ou cognitif influence directement le diamètre pupillaire lors des mesures oculométriques ?",
@@ -286,7 +317,11 @@
         "La voie d'assemblage phonologique exclusivement."
       ],
       "hint": "Réfléchissez à l'impact des états internes de l'individu lors d'une tâche difficile.",
-      "correct_answer": "L'effort mental déployé et les émotions ressenties par le sujet."
+      "correct_answer": [
+        "L'effort mental déployé et les émotions ressenties par le sujet.",
+        "Le nombre exact de neurones situés dans le lobe occipital.",
+        "La voie d'assemblage phonologique exclusivement."
+      ]
     }
   ]
 }

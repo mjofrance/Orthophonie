@@ -55,7 +55,11 @@
         "Réaliser en cabinet des exercices informatisés de double tâche de difficulté croissante trois fois par semaine."
       ],
       "hint": "Distinguez les méthodes qui contournent la difficulté ou modifient le cadre de travail de celles qui réentraînent la fonction lésée.",
-      "correct_answer": "Mettre en place un code couleur sur les chariots pour faciliter le tri visuel sans solliciter excessivement la mémoire de travail."
+      "correct_answer": [
+        "Mettre en place un code couleur sur les chariots pour faciliter le tri visuel sans solliciter excessivement la mémoire de travail.",
+        "Lui apprendre à poser le livre qu'elle tient et à s'arrêter de trier dès qu'un usager s'approche pour n'effectuer qu'une tâche à la fois.",
+        "Installer un panneau indiquant un guichet dédié aux renseignements afin de limiter les interruptions pendant les plages de rangement."
+      ]
     },
     {
       "question": "Pour aider un patient à retenir une liste de courses de cinq articles sans l'oublier, un clinicien lui apprend à regrouper les produits par catégories (frais, entretien) et à associer une image mentale originale à chaque groupe. Sur quel principe de remédiation cette intervention repose-t-elle ?",
@@ -132,7 +136,11 @@
         "La préservation de structures anatomiques clés comme le faisceau arqué."
       ],
       "hint": "Examinez les facteurs liés à l'histoire du patient, à l'anatomie épargnée et au contexte psychologique.",
-      "correct_answer": "Un contexte émotionnel positif, par opposition à un état de stress chronique."
+      "correct_answer": [
+        "Un contexte émotionnel positif, par opposition à un état de stress chronique.",
+        "Un niveau d'éducation élevé et le bilinguisme, qui contribuent à la réserve cognitive.",
+        "La préservation de structures anatomiques clés comme le faisceau arqué."
+      ]
     },
     {
       "question": "Lors d'une séance de remédiation cognitive, le thérapeute ajuste en permanence le niveau de complexité des tâches pour éviter que l'exercice ne soit ni trop facile ni source de découragement, tout en donnant un retour immédiat et valorisant. Quels principes fondés sur la plasticité applique-t-il ?",
@@ -176,7 +184,11 @@
         "La guérison complète des lésions neurodégénératives par restauration neuronale intensive."
       ],
       "hint": "Pensez aux bénéfices émotionnels, relationnels et motivationnels d'une activité de groupe.",
-      "correct_answer": "La valorisation de la personne et le maintien de son identité sociale en s'appuyant sur ses capacités préservées."
+      "correct_answer": [
+        "La valorisation de la personne et le maintien de son identité sociale en s'appuyant sur ses capacités préservées.",
+        "La lutte contre l'isolement social et la création de liens avec les pairs et les soignants.",
+        "Une amélioration indirecte des performances cognitives via la hausse de la motivation et de l'humeur."
+      ]
     },
     {
       "question": "Une cadre commerciale présentant un « chemo brain » (brouillard mental post-chimiothérapie) tient un journal de bord de son énergie et organise son travail par blocs de concentration de 25 minutes maximum avec des alarmes programmées. Quel est l'objectif principal de cette démarche d'éducation thérapeutique ?",
@@ -209,7 +221,11 @@
         "Corriger systématiquement chaque erreur temporelle par un interrogatoire répété pour stimuler sa mémoire."
       ],
       "hint": "Cherchez les attitudes qui réduisent la charge cognitive et préservent la relation sans confronter brutalement le patient à ses oublis.",
-      "correct_answer": "Éviter de mettre le patient en situation d'échec par des questions de rappel brut (ex. « Qu'as-tu fait ce matin ? »)."
+      "correct_answer": [
+        "Éviter de mettre le patient en situation d'échec par des questions de rappel brut (ex. « Qu'as-tu fait ce matin ? »).",
+        "Formuler des phrases courtes et privilégier des choix fermés de type « oui / non ».",
+        "S'appuyer sur un carnet de mémoire co-construit et une signalétique visuelle dans le domicile."
+      ]
     },
     {
       "question": "Au cours d'un programme psychoéducatif structuré en quatre modules, un patient apprend à tenir un journal de bord pour repérer les situations difficiles de sa semaine, reconnaître ses signaux d'alerte de fatigue et faire une analyse fonctionnelle de ses difficultés. À quel module cette étape correspond-elle ?",
@@ -242,13 +258,17 @@
         "Un projet de vie clairement défini et un environnement suffisamment favorable."
       ],
       "hint": "Identifiez les conditions médicales, cognitives, motivationnelles et environnementales indispensables au démarrage du protocole.",
-      "correct_answer": "Une pathologie stabilisée, en dehors de la phase aiguë."
+      "correct_answer": [
+        "Une pathologie stabilisée, en dehors de la phase aiguë.",
+        "Des capacités d'apprentissage préservées et une motivation à s'engager.",
+        "Un projet de vie clairement défini et un environnement suffisamment favorable."
+      ]
     },
     {
       "question": "Au sein d'une équipe pluridisciplinaire de réhabilitation, quel professionnel est plus spécifiquement chargé d'évaluer le domicile et d'aménager l'environnement matériel (comme l'éclairage, l'assise ou l'organisation du poste) pour favoriser l'autonomie ?",
       "options": [
         "Le psychomotricien",
-        "Le médecin MPR (Médecine Physique et de Réadaptation)",
+        "Le médecin MPR (Médecine Physique et de Réhabilitation)",
         "Le neuropsychologue",
         "L'ergothérapeute"
       ],
@@ -264,7 +284,11 @@
         "Décider unilatéralement des objectifs de réhabilitation à la place du patient et de l'équipe."
       ],
       "hint": "Pensez à l'équilibre entre soutien actif, respect de l'autonomie du patient et préservation de l'aidant.",
-      "correct_answer": "Participer à des groupes de parole dédiés aux aidants pour prévenir l'épuisement."
+      "correct_answer": [
+        "Participer à des groupes de parole dédiés aux aidants pour prévenir l'épuisement.",
+        "Soutenir la réalisation des exercices à domicile tout en évitant la surprotection.",
+        "Comprendre les difficultés cognitives grâce à la psychoéducation et adapter sa communication."
+      ]
     },
     {
       "question": "Pour évaluer l'efficacité réelle d'un programme de réhabilitation psychosociale, pourquoi les chercheurs et cliniciens associent-ils des échelles comme l'IADL, le SF-36 et l'échelle de Zarit aux tests neuropsychologiques standardisés ?",
