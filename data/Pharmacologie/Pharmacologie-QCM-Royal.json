@@ -1,0 +1,366 @@
+{
+  "title": "CFUO 2ème année - UE 2.7 Pharmacologie (Janvier 2021)",
+  "type": "quiz",
+  "questions": [
+    {
+      "question": "1. Les anti-histaminiques H1 de deuxième génération :",
+      "options": [
+        "A. Peuvent être indiqués dans le traitement du mal des transports",
+        "B. Réduisent de façon importante la sécrétion d’acide gastrique",
+        "C. Peuvent être indiqués dans la prise en charge des troubles vertigineux",
+        "D. Bloquent la décarboxylation de la L-histidine",
+        "E. Ont une demi-vie plasmatique courte (<1h)"
+      ],
+      "hint": "Comparez les propriétés pharmacologiques et les indications des antihistaminiques H1 de 2ème génération.",
+      "correct_answer": "A. Peuvent être indiqués dans le traitement du mal des transports"
+    },
+    {
+      "question": "2. Concernant le système dopaminergique :",
+      "options": [
+        "A. La dopamine passe la Barrière Hémato-Encéphalique",
+        "B. La dopamine est impliquée dans la sécrétion de prolactine",
+        "C. Les récepteurs de la famille D2 se retrouvent tous au niveau du système limbique",
+        "D. La stimulation périphérique des récepteurs D1 vasculaires provoque une vasoconstriction",
+        "E. La dopamine à forte dose peut provoquer des effets alpha et beta 1 adrénergiques"
+      ],
+      "hint": "Rappelez-vous la localisation des récepteurs dopaminergiques, leur rôle neuro-endocrinien et les effets dose-dépendants de la dopamine.",
+      "correct_answer": "B. La dopamine est impliquée dans la sécrétion de prolactine ; C. Les récepteurs de la famille D2 se retrouvent tous au niveau du système limbique ; E. La dopamine à forte dose peut provoquer des effets alpha et beta 1 adrénergiques"
+    },
+    {
+      "question": "3. Concernant les médicaments du système dopaminergique :",
+      "options": [
+        "A. L’apomorphine, indiquée dans la maladie de Parkinson, provoque des diarrhées importantes",
+        "B. Les agonistes dopaminergiques directs dérivés de l’ergot de seigle sont très spécifiques des récepteurs D2",
+        "C. Les nausées induites par les agonistes dopaminergiques sont liées à la stimulation de récepteurs D1 situés sur la paroi de l’estomac",
+        "D. Il existe des médicaments inhibant la recapture de la dopamine",
+        "E. Les médicaments antipsychotiques peuvent provoquer des effets indésirables de type syndrome extra-pyramidal"
+      ],
+      "hint": "Pensez aux mécanismes d'action des antipsychotiques et aux inhibiteurs de la recapture des catécholamines.",
+      "correct_answer": "D. Il existe des médicaments inhibant la recapture de la dopamine ; E. Les médicaments antipsychotiques peuvent provoquer des effets indésirables de type syndrome extra-pyramidal"
+    },
+    {
+      "question": "4. Concernant le système sérotoninergique :",
+      "options": [
+        "A. Les récepteurs 5-HT3 sont des récepteurs couplés à la protéine G",
+        "B. Certains récepteurs 5-HT1 sont des récepteurs pré-synaptiques inhibiteurs",
+        "C. Les récepteurs 5-HT2 sont la cible du LSD, molécule agoniste",
+        "D. Les récepteurs 5-HT2B ont des effets sur la régulation de l’humeur",
+        "E. La sérotonine intervient dans la régulation du sommeil et de la satiété"
+      ],
+      "hint": "Distinguez la nature protéique des récepteurs 5-HT3 de celle des autres sous-types sérotoninergiques.",
+      "correct_answer": "B. Certains récepteurs 5-HT1 sont des récepteurs pré-synaptiques inhibiteurs ; C. Les récepteurs 5-HT2 sont la cible du LSD, molécule agoniste ; D. Les récepteurs 5-HT2B ont des effets sur la régulation de l’humeur ; E. La sérotonine intervient dans la régulation du sommeil et de la satiété"
+    },
+    {
+      "question": "5. Concernant les médicaments du système sérotoninergique :",
+      "options": [
+        "A. Les anti-émétiques de type « setrons » sont des anti-5HT3",
+        "B. La stimulation des récepteurs 5-HT2 cardiaques provoque des effets indésirables potentiellement très graves",
+        "C. On peut diminuer la quantité de sérotonine disponible en administrant des IMAO",
+        "D. Les neuroleptiques (antipsychotiques) de 2ème génération inhibent la recapture de la sérotonine",
+        "E. Les triptans agissent par effet vasodilatateur au niveau des vaisseaux crâniens"
+      ],
+      "hint": "Identifiez la cible des sétrons et les risques cardiaques associés aux récepteurs 5-HT2.",
+      "correct_answer": "A. Les anti-émétiques de type « setrons » sont des anti-5HT3 ; B. La stimulation des récepteurs 5-HT2 cardiaques provoque des effets indésirables potentiellement très graves"
+    },
+    {
+      "question": "6. L’activation des récepteurs alpha 1 entraîne :",
+      "options": [
+        "A. Une mydriase",
+        "B. Une augmentation de la contraction du sphincter de la vessie",
+        "C. Une augmentation du péristaltisme du tube digestif",
+        "D. Une vasodilatation",
+        "E. Une augmentation de la fréquence cardiaque"
+      ],
+      "hint": "Rappelez-vous les effets sympathiques alpha 1 sur les muscles lisses de l'œil et des sphincters.",
+      "correct_answer": "A. Une mydriase ; B. Une augmentation de la contraction du sphincter de la vessie"
+    },
+    {
+      "question": "7. Un effet anticholinergique peut se manifester par :",
+      "options": [
+        "A. Une constipation",
+        "B. Une sècheresse de la bouche",
+        "C. Une tachycardie",
+        "D. Une mydriase",
+        "E. Une rétention urinaire"
+      ],
+      "hint": "Pensez à l'ensemble des signes du syndrome atropinique.",
+      "correct_answer": "A. Une constipation ; B. Une sècheresse de la bouche ; C. Une tachycardie ; D. Une mydriase ; E. Une rétention urinaire"
+    },
+    {
+      "question": "8. L’adrénaline :",
+      "options": [
+        "A. Entraine une augmentation de la pression artérielle",
+        "B. Est un agoniste des récepteurs bêta 1",
+        "C. Est un agoniste des récepteurs alpha 1",
+        "D. A un effet vasodilatateur",
+        "E. A un effet bronchodilatateur"
+      ],
+      "hint": "Associez l'adrénaline aux récepteurs alpha 1, bêta 1 et bêta 2.",
+      "correct_answer": "A. Entraine une augmentation de la pression artérielle ; B. Est un agoniste des récepteurs bêta 1 ; C. Est un agoniste des récepteurs alpha 1 ; E. A un effet bronchodilatateur"
+    },
+    {
+      "question": "9. La détection des effets indésirables dans les essais cliniques est rendue difficile par :",
+      "options": [
+        "A. Un faible nombre de patients inclus",
+        "B. L’absence de critères d’inclusion et d’exclusion",
+        "C. Un suivi des patients sur une courte durée",
+        "D. Un objectif centré sur la tolérance",
+        "E. Aucune de ces réponses n’est exacte"
+      ],
+      "hint": "Réfléchissez aux limites d'effectif et de durée des essais cliniques pré-AMM.",
+      "correct_answer": "A. Un faible nombre de patients inclus ; C. Un suivi des patients sur une courte durée"
+    },
+    {
+      "question": "10. Concernant le mécanisme d’apparition d’un effet indésirable :",
+      "options": [
+        "A. Il est toujours identifié",
+        "B. Il peut être lié au mécanisme pharmacologique du médicament (angioedème sous inhibiteur de l’enzyme de conversion)",
+        "C. Il peut-être dose dépendant",
+        "D. Pour un médicament à élimination rénale, un patient avec insuffisance rénale chronique présente moins de risque d’iatrogénie",
+        "E. Il peut être consécutif à l’association avec un autre médicament (interaction médicamenteuse)"
+      ],
+      "hint": "Considérez la relation dose-effet, le mécanisme d'action et les interactions médicamenteuses.",
+      "correct_answer": "B. Il peut être lié au mécanisme pharmacologique du médicament (angioedème sous inhibiteur de l’enzyme de conversion) ; C. Il peut-être dose dépendant ; E. Il peut être consécutif à l’association avec un autre médicament (interaction médicamenteuse)"
+    },
+    {
+      "question": "11. Concernant la pharmacocinétique des médicaments, quelles propositions sont exactes ?",
+      "options": [
+        "A. Les 4 phases de la pharmacocinétique sont l’absorption, la distribution, le métabolisme et l’excrétion",
+        "B. L’effet de premier passage correspond à la dégradation pré-systémique du médicament.",
+        "C. La biodisponibilité est influencée par l’effet de premier passage hépatique",
+        "D. On évalue la capacité de diffusion tissulaire du médicament par le volume de distribution",
+        "E. La fraction libre du médicament correspond à la fraction inactive pharmacologiquement"
+      ],
+      "hint": "Rappelez-vous l'acronyme ADME et le rôle de la fraction libre plasmatique.",
+      "correct_answer": "A. Les 4 phases de la pharmacocinétique sont l’absorption, la distribution, le métabolisme et l’excrétion ; B. L’effet de premier passage correspond à la dégradation pré-systémique du médicament. ; C. La biodisponibilité est influencée par l’effet de premier passage hépatique ; D. On évalue la capacité de diffusion tissulaire du médicament par le volume de distribution"
+    },
+    {
+      "question": "12. Concernant l’élimination des médicaments, quelles propositions sont exactes ?",
+      "options": [
+        "A. Le métabolisme comprend deux phases : la fonctionnalisation et l’oxydation",
+        "B. Un médicament métabolisé par le foie est systématiquement transformé en métabolites inactifs",
+        "C. Le paramètre caractérisant la capacité d’élimination du médicament par l’organisme est la clairance",
+        "D. La sécrétion tubulaire est une des phases du métabolisme des médicaments",
+        "E. Un médicament entièrement éliminé par voie rénale sous forme inchangée n’est pas métabolisé"
+      ],
+      "hint": "Distinguez les paramètres d'élimination (clairance) et les réactions de métabolisme hépatique.",
+      "correct_answer": "C. Le paramètre caractérisant la capacité d’élimination du médicament par l’organisme est la clairance ; E. Un médicament entièrement éliminé par voie rénale sous forme inchangée n’est pas métabolisé"
+    },
+    {
+      "question": "13. Mr R subit une extraction des dents de sagesse. A l’issue de l’intervention, du paracétamol-codéine est prescrit. Pour rappel, la codéine est métabolisée sous forme active par le cytochrome P450 2D6. Concernant un potentiel polymorphisme génétique du Cyp2D6 chez le patient, quelles sont les propositions vraies ?",
+      "options": [
+        "A. S’il possède un polymorphisme génétique du Cyp2D6, il pourrait être « métaboliseur rapide »",
+        "B. S’il possède un polymorphisme génétique du Cyp2D6, il pourrait être « métaboliseur lent »",
+        "C. S’il est « métaboliseur rapide », il risque d’être rapidement en surdosage",
+        "D. S’il est « métaboliseur lent », il risque d’être rapidement en surdosage",
+        "E. Le génotypage du Cyp2D6 avant prescription de codéine est devenu obligatoire"
+      ],
+      "hint": "La codéine étant une prodrogue activée par le CYP2D6, comparez les phénotypes métaboliseur lent et rapide.",
+      "correct_answer": "A. S’il possède un polymorphisme génétique du Cyp2D6, il pourrait être « métaboliseur rapide » ; B. S’il possède un polymorphisme génétique du Cyp2D6, il pourrait être « métaboliseur lent » ; C. S’il est « métaboliseur rapide », il risque d’être rapidement en surdosage"
+    },
+    {
+      "question": "14. Le voriconazole est un antifongique qui est métabolisé par le CYP2C19 et le CYP3A4 au niveau hépatique en métabolites inactifs. Parmi ces affirmations, lesquelles sont correctes ?",
+      "options": [
+        "A. La co-administration de voriconazole et d’un inducteur enzymatique du CYP2C9 augmentera l’effet antifongique du médicament",
+        "B. La co-administration de voriconazole et d’un inducteur enzymatique du CYP3A4, entrainera une augmentation de l’aire sous la courbe de voriconazole",
+        "C. Une insuffisance hépatocellulaire n’aura probablement aucun retentissement sur l’effet du traitement",
+        "D. La co-administration de voriconazole et d’un inhibiteur enzymatique du CYP2D6, entrainera une augmentation de l’aire sous la courbe du voriconazole",
+        "E. Une insuffisance rénale n’aura probablement aucun retentissement sur l’effet du traitement"
+      ],
+      "hint": "Repérez la voie d'élimination principale (hépatique) et les cytochromes exactement impliqués (CYP2C19 et CYP3A4).",
+      "correct_answer": "E. Une insuffisance rénale n’aura probablement aucun retentissement sur l’effet du traitement"
+    },
+    {
+      "question": "15. Dans le cadre de la prescription de médicaments chez le sujet âgé, les attitudes suivantes sont recommandées :",
+      "options": [
+        "A. Evaluation de la fonction rénale",
+        "B. Evaluation du risque d’interactions médicamenteuses particulièrement en cas de polymédication",
+        "C. Prescription de la posologie minimale voire titration de certains médicaments",
+        "D. Utilisation préférentielle de médicaments à fort effet de premier passage hépatique",
+        "E. Eviction des médicaments anticholinergiques en raison de l’altération de l’innervation parasympathique"
+      ],
+      "hint": "Pensez aux règles de bon usage du médicament en gériatrie.",
+      "correct_answer": "A. Evaluation de la fonction rénale ; B. Evaluation du risque d’interactions médicamenteuses particulièrement en cas de polymédication ; C. Prescription de la posologie minimale voire titration de certains médicaments ; E. Eviction des médicaments anticholinergiques en raison de l’altération de l’innervation parasympathique"
+    },
+    {
+      "question": "16. Concernant les médicaments, quelles sont les propositions vraies ?",
+      "options": [
+        "A. Ils sont composés d’un ou plusieurs principes actifs et d’excipients",
+        "B. Un même médicament peut être administré par diverses voies d’administration selon sa forme pharmaceutique.",
+        "C. La voie parentérale correspondent aux médicaments administrés par voie orale",
+        "D. Un médicament administré par voie orale peut être formulé pour avoir un effet thérapeutique retardé dans le temps",
+        "E. La survenue de certains effets indésirables peut-être dépendante de la voie d’administration"
+      ],
+      "hint": "Vérifiez la définition de la voie parentérale et le rôle de la formulation galénique.",
+      "correct_answer": "A. Ils sont composés d’un ou plusieurs principes actifs et d’excipients ; B. Un même médicament peut être administré par diverses voies d’administration selon sa forme pharmaceutique. ; D. Un médicament administré par voie orale peut être formulé pour avoir un effet thérapeutique retardé dans le temps ; E. La survenue de certains effets indésirables peut-être dépendante de la voie d’administration"
+    },
+    {
+      "question": "17. Madame T. 27 ans vient vous voir en consultation d’orthophonie en décembre 2020. Dans l’histoire récente, elle vous indique qu’elle a fait un accident vasculaire cérébral ischémique (AVC) quelques semaines plus tôt alors qu’elle avait un rhume. Elle n’a pas d’autre antécédent et ne prend donc aucun autre traitement si ce n’est un contraceptif oestro-progestatif depuis 1 an. Parmi les propositions, quelles sont celles qui sont vraies ?",
+      "options": [
+        "A. Le contraceptif oestro-progestatif peut être impliqué dans la survenue de cet AVC",
+        "B. Vous excluez le contraceptif oestro-progestatif des causes possibles de l’AVC car seules des thromboses veineuses sont attendues avec cette classe pharmacologique",
+        "C. Les contraceptifs oestro-progestatif ont un effet anticoagulant",
+        "D. La prise de pseudoéphédrine, achetée sans ordonnance pour le traitement du rhume, peut être impliquée dans la survenue de cet AVC",
+        "E. La pseudoéphédrine peut entraîner une poussée hypertensive par action antagoniste sur les récepteurs alpha1-adrénergiques"
+      ],
+      "hint": "Évaluez le risque prothrombotique des oestro-progestatifs et l'effet vasoconstricteur de la pseudoéphédrine.",
+      "correct_answer": "A. Le contraceptif oestro-progestatif peut être impliqué dans la survenue de cet AVC ; D. La prise de pseudoéphédrine, achetée sans ordonnance pour le traitement du rhume, peut être impliquée dans la survenue de cet AVC"
+    },
+    {
+      "question": "18. Monsieur X, 70 ans est hypertendu traité par diurétique furosémide. Dans ses antécédents, il est également pris en charge pour une incontinence urinaire par oxybutynine (anticholinergique) lié à une hypertrophie bénigne de prostate. Il vient vous voir en consultation car il note depuis quelques temps une baisse de l’audition. Lors de votre examen clinique, vous notez que Monsieur X. présente des difficultés de concentration et pour mémoriser les faits et se plaint d’une sécheresse buccale et ophtalmique. Concernant la baisse de l’audition, quelles sont les propositions vraies ?",
+      "options": [
+        "A. La perte de l’audition peut en partie être liée à l’âge du patient.",
+        "B. Vous évoquez la prise d’oxybutynine dans la baisse de l’audition",
+        "C. Le furosémide est responsable d’un blocage des co-transporteurs NKCC 1 et 2 pouvant affecter l’audition",
+        "D. La prise de gentamicine (aminoside) de façon concomitante au furosémide peut augmenter l’ototoxicité de l’antibiotique",
+        "E. Les pertes d’audition sous furosémide sont irréversibles"
+      ],
+      "hint": "Pensez à la presbyacousie et au mécanisme d'ototoxicité du furosémide.",
+      "correct_answer": "A. La perte de l’audition peut en partie être liée à l’âge du patient. ; C. Le furosémide est responsable d’un blocage des co-transporteurs NKCC 1 et 2 pouvant affecter l’audition ; D. La prise de gentamicine (aminoside) de façon concomitante au furosémide peut augmenter l’ototoxicité de l’antibiotique"
+    },
+    {
+      "question": "19. (Suite cas Monsieur X) Concernant l’oxybutynine, quelles sont les propositions vraies ?",
+      "options": [
+        "A. C’est un antagoniste des récepteurs à l’acétycholine de type muscarinique",
+        "B. Elle possède un poids atropinique élevé",
+        "C. Il n’y a aucun risque d’effet indésirable lié à la prise de ce médicament",
+        "D. Les symptômes que vous notez lors de votre examen clinique peuvent-être lié à la prise d’oxybutynine",
+        "E. Vous incitez vivement Monsieur X. à reconsulter son médecin traitant pour lui faire part des symptômes qu’il présente actuellement."
+      ],
+      "hint": "Reliez la sécheresse buccale, ophtalmique et les troubles cognitifs au profil anticholinergique de l'oxybutynine.",
+      "correct_answer": "A. C’est un antagoniste des récepteurs à l’acétycholine de type muscarinique ; B. Elle possède un poids atropinique élevé ; D. Les symptômes que vous notez lors de votre examen clinique peuvent-être lié à la prise d’oxybutynine ; E. Vous incitez vivement Monsieur X. à reconsulter son médecin traitant pour lui faire part des symptômes qu’il présente actuellement."
+    },
+    {
+      "question": "20. Vous revoyez Monsieur X. en consultation quelques semaines plus tard. Il vous indique qu’il n’a plus de sécheresse buccale et qu’il se sent beaucoup moins perturbé qu’auparavant, avec une mémoire vraisemblablement retrouvée pour raconter ses parties de Scrabble. Il indique que, d’après le médecin, c’était le traitement pour la vessie qui avait induit ses effets. Confirmant votre hypothèse d’effet indésirable médicamenteux, vous souhaitez faire une déclaration de pharmacovigilance. Parmi les personnes suivantes, qui peut déclarer cet effet indésirable ?",
+      "options": [
+        "A. Le patient lui-même",
+        "B. Le médecin traitant",
+        "C. L’urologue qui a prescrit l’oxybutynine",
+        "D. L’épouse du patient",
+        "E. Vous, orthophoniste qui le voyez en consultation"
+      ],
+      "hint": "En France, patients, proches et professionnels de santé peuvent déclarer un effet indésirable.",
+      "correct_answer": "A. Le patient lui-même ; B. Le médecin traitant ; C. L’urologue qui a prescrit l’oxybutynine ; D. L’épouse du patient ; E. Vous, orthophoniste qui le voyez en consultation"
+    },
+    {
+      "question": "21. Concernant l’iatrogénie médicamenteuse et le profil de sécurité d’un médicament décrit dans le résumé des caractéristiques du produit (RCP), quelles sont les affirmations correctes ?",
+      "options": [
+        "A. Les données des essais cliniques ne sont pas prises en compte dans le dossier de demande d’autorisation de mise sur le marché (dossier d’AMM)",
+        "B. Les essais cliniques permettent d’identifier les effets indésirables rares",
+        "C. Le suivi réalisé par la pharmacovigilance en post-AMM est peu utile car l’ensemble des données du profil de sécurité sont connues dès les essais cliniques",
+        "D. Le suivi réalisé par la pharmacovigilance en post-AMM permet entre-autre d’identifier les effets indésirables retardés",
+        "E. Un effet indésirable observé uniquement après la commercialisation du médicament est considéré comme un effet indésirable inattendu s’il ne figure pas dans le RCP du médicament"
+      ],
+      "hint": "Rappelez-vous le rôle de la pharmacovigilance post-AMM et la définition d'un effet indésirable inattendu.",
+      "correct_answer": "D. Le suivi réalisé par la pharmacovigilance en post-AMM permet entre-autre d’identifier les effets indésirables retardés ; E. Un effet indésirable observé uniquement après la commercialisation du médicament est considéré comme un effet indésirable inattendu s’il ne figure pas dans le RCP du médicament"
+    },
+    {
+      "question": "22. Concernant la pharmacovigilance en France, quelles sont les propositions vraies ?",
+      "options": [
+        "A. Les patients sont autorisés à notifier eux-mêmes leurs effets indésirables, sans consulter un médecin référent au préalable",
+        "B. Les étudiants en orthophonie ne peuvent pas notifier un effet indésirable sans la validation par un senior",
+        "C. Les centres régionaux de pharmacovigilance (CRPV) sont impliqués dans le suivi des vaccins anti-Covid en recueillant et analysant les notifications en lien qui leur sont transmises",
+        "D. Les cas d’erreur médicamenteuse ayant conduit à la survenue d’un effet indésirable chez un patient n’ont pas besoin d’être notifié",
+        "E. Les analyses des défauts de matériels médical entrent dans le champ de la pharmacovigilance"
+      ],
+      "hint": "Attention aux réponses fournies dans le corrigé officiel de cette question.",
+      "correct_answer": "A. Les patients sont autorisés à notifier eux-mêmes leurs effets indésirables, sans consulter un médecin référent au préalable ; B. Les étudiants en orthophonie ne peuvent pas notifier un effet indésirable sans la validation par un senior ; C. Les centres régionaux de pharmacovigilance (CRPV) sont impliqués dans le suivi des vaccins anti-Covid en recueillant et analysant les notifications en lien qui leur sont transmises ; D. Les cas d’erreur médicamenteuse ayant conduit à la survenue d’un effet indésirable chez un patient n’ont pas besoin d’être notifié"
+    },
+    {
+      "question": "23. Monsieur Mathieu, 19 ans, prévoit de se faire enlever des dents de sagesse. Etudiant en filière santé et paramédicale, il a retenu que le traitement antalgique administré, par exemple la codéine, pouvait se révéler inefficace lors d’une interaction médicamenteuse. Parmi les situations suivantes, lesquelles peuvent être source d’une diminution de l’efficacité de la codéine ?",
+      "options": [
+        "A. Un polymorphisme génétique rendant le CYP2D6 moins actif",
+        "B. La présence d’une interaction médicamenteuse avec un inhibiteur du CYP2D6 (la terbinafine)",
+        "C. Des prises de codéine très rapprochées dans le temps",
+        "D. Des vomissements réitérés dans les 30 minutes suivant la prise de l’antalgique",
+        "E. Une origine ethnique caucasienne"
+      ],
+      "hint": "Pensez à tout ce qui réduit l'absorption ou l'activation métabolique de la codéine en morphine.",
+      "correct_answer": "A. Un polymorphisme génétique rendant le CYP2D6 moins actif ; B. La présence d’une interaction médicamenteuse avec un inhibiteur du CYP2D6 (la terbinafine) ; D. Des vomissements réitérés dans les 30 minutes suivant la prise de l’antalgique ; E. Une origine ethnique caucasienne"
+    },
+    {
+      "question": "24. Concernant le système dopaminergique et ses médicaments :",
+      "options": [
+        "A. La dopamine est un précurseur de l’adrénaline",
+        "B. La dopamine est dégradée par les mono-amine oxydases (MAO)",
+        "C. Un effet indésirable courant des antagonistes dopaminergiques est l’hyperprolactinémie",
+        "D. On peut bloquer les récepteurs D2 de l’area postrema pour un effet anti-émétique",
+        "E. L’hyperactivité dopaminergique est impliquée dans la maladie de Parkinson"
+      ],
+      "hint": "Vérifiez la voie de synthèse et de dégradation de la dopamine ainsi que les effets des antagonistes D2.",
+      "correct_answer": "A. La dopamine est un précurseur de l’adrénaline ; B. La dopamine est dégradée par les mono-amine oxydases (MAO) ; C. Un effet indésirable courant des antagonistes dopaminergiques est l’hyperprolactinémie ; D. On peut bloquer les récepteurs D2 de l’area postrema pour un effet anti-émétique"
+    },
+    {
+      "question": "25. Un effet anticholinergique peut se manifester par :",
+      "options": [
+        "A. Une constipation",
+        "B. Une sècheresse de la bouche",
+        "C. Une tachycardie",
+        "D. Une mydriase",
+        "E. Une incontinence urinaire"
+      ],
+      "hint": "Distinguez rétention urinaire et incontinence urinaire dans le syndrome atropinique.",
+      "correct_answer": "A. Une constipation ; B. Une sècheresse de la bouche ; C. Une tachycardie ; D. Une mydriase"
+    },
+    {
+      "question": "26. Concernant le système sérotoninergique et ses médicaments :",
+      "options": [
+        "A. La sérotonine a les mêmes précurseurs de synthèse que la dopamine",
+        "B. La sérotonine est impliquée dans l’agrégation plaquettaire",
+        "C. On trouve des récepteurs 5HT2 au niveau cardiaque",
+        "D. Seuls les récepteurs 5-HT3 sont des récepteurs canaux",
+        "E. La sérotonine intervient dans le contrôle de la douleur"
+      ],
+      "hint": "La sérotonine dérive du tryptophane, alors que la dopamine dérive de la tyrosine.",
+      "correct_answer": "B. La sérotonine est impliquée dans l’agrégation plaquettaire ; C. On trouve des récepteurs 5HT2 au niveau cardiaque ; D. Seuls les récepteurs 5-HT3 sont des récepteurs canaux ; E. La sérotonine intervient dans le contrôle de la douleur"
+    },
+    {
+      "question": "27. Monsieur Albert, 75 ans est hospitalisé pour une endocardite à Pseudomonas aeruginosa. Il reçoit dans ce cadre un traitement par gentamicine (aminoside). Parmi les affirmations suivantes, lesquelles sont vraies ?",
+      "options": [
+        "A. Une toxicité rénale est attendue",
+        "B. Il s’agit d’un médicament à marge thérapeutique large",
+        "C. Un suivi thérapeutique pharmacologique est recommandé",
+        "D. L’utilisation de fortes concentrations peut accroitre le risque d’ototoxicité",
+        "E. L’âge du patient constitue un facteur de risque d’effets indésirables médicamenteux"
+      ],
+      "hint": "Les aminosides sont néphrotoxiques et ototoxiques, à marge thérapeutique étroite.",
+      "correct_answer": "A. Une toxicité rénale est attendue ; C. Un suivi thérapeutique pharmacologique est recommandé ; D. L’utilisation de fortes concentrations peut accroitre le risque d’ototoxicité ; E. L’âge du patient constitue un facteur de risque d’effets indésirables médicamenteux"
+    },
+    {
+      "question": "28. Madame Cécile, 33 ans, vient vous voir en consultation d’orthophonie en janvier. Dans l’histoire récente, elle vous indique qu’elle a fait un accident vasculaire cérébral (AVC) ischémique quelques semaines plus tôt alors qu’elle avait un simple rhume qu’elle a soigné pendant 15 jours par Actifed rhume jour & nuit® (pseudoéphédrine, paracétamol [comprimés jour] ; diphénidramine, paracétamol [comprimés nuit]). Elle est par ailleurs hypertendue et traitée par monothérapie par un anti-hypertenseur, et a un contraceptif oestro-progestatif depuis 1 an. Parmi les propositions, quelles sont celles qui sont vraies ?",
+      "options": [
+        "A. Un antécédent d’hypertension artérielle mal équilibrée est un facteur de risque d’AVC",
+        "B. La pseudoéphédrine est un antagoniste des récepteurs alpha adrénergiques",
+        "C. La pseudoéphédrine utilisée au-delà de la durée recommandée est un facteur de risque de survenue des vasoconstrictions",
+        "D. La diphénidramine, anti-histaminique H1, est utilisé ici pour ses propriétés sédatives",
+        "E. Le contraceptif oestro-progestatif peut être impliqué dans la survenue de cet AVC"
+      ],
+      "hint": "Vérifiez si la pseudoéphédrine est un agoniste ou un antagoniste alpha-adrénergique.",
+      "correct_answer": "A. Un antécédent d’hypertension artérielle mal équilibrée est un facteur de risque d’AVC ; C. La pseudoéphédrine utilisée au-delà de la durée recommandée est un facteur de risque de survenue des vasoconstrictions ; D. La diphénidramine, anti-histaminique H1, est utilisé ici pour ses propriétés sédatives ; E. Le contraceptif oestro-progestatif peut être impliqué dans la survenue de cet AVC"
+    },
+    {
+      "question": "29. Concernant le système sérotoninergique et ses médicaments :",
+      "options": [
+        "A. La stimulation 5HT2 cardiaque peut provoquer des valvulopathies",
+        "B. Certaines drogues comme les amphétamines sont des stimulants du système sérotoninergique",
+        "C. Les médicaments anti-dépresseurs stimulent directement les récepteurs 5-HT2",
+        "D. Les triptans sont des anti-émétiques puissants.",
+        "E. La crise migraineuse peut se traiter par des agonistes sérotoninergiques"
+      ],
+      "hint": "Pensez au rôle des récepteurs 5-HT2 cardiaques et à l'indication des triptans.",
+      "correct_answer": "A. La stimulation 5HT2 cardiaque peut provoquer des valvulopathies ; E. La crise migraineuse peut se traiter par des agonistes sérotoninergiques"
+    },
+    {
+      "question": "30. Dans le cadre de la prescription de médicaments chez le sujet âgé, parmi les attitudes suivantes lesquelles sont recommandées ?",
+      "options": [
+        "A. Evaluation de la fonction rénale",
+        "B. Evaluation du risque d’interactions médicamenteuses particulièrement en cas de polymédication",
+        "C. Prescription de la posologie maximale d’emblée",
+        "D. Limiter la polymédication",
+        "E. Eviction des médicaments anticholinergiques"
+      ],
+      "hint": "Appliquez les principes de prévention de la iatrogénie chez le sujet âgé.",
+      "correct_answer": "A. Evaluation de la fonction rénale ; B. Evaluation du risque d’interactions médicamenteuses particulièrement en cas de polymédication ; D. Limiter la polymédication ; E. Eviction des médicaments anticholinergiques"
+    }
+  ]
+}

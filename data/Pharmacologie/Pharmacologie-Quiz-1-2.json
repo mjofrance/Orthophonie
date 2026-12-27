@@ -1,0 +1,479 @@
+{
+  "title": "Pharmacologie Quiz-1-2",
+  "type": "quiz",
+  "questions": [
+    {
+      "question": "Parmi les voies dopaminergiques centrales, laquelle prend naissance dans l'aire tégmentale ventrale du mésencéphale pour se projeter vers les structures impliquées dans le circuit de la récompense et la vie émotionnelle ?",
+      "options": [
+        "La voie du noyau tubéro-mamillaire",
+        "Les faisceaux méso-limbique et méso-cortical",
+        "Le faisceau tubéro-infundibulaire",
+        "Le faisceau nigro-strié"
+      ],
+      "hint": "Identifiez la région du mésencéphale distincte de la substance noire qui projette vers le cortex et le système limbique.",
+      "correct_answer": "Les faisceaux méso-limbique et méso-cortical"
+    },
+    {
+      "question": "Pourquoi la synthèse des catécholamines s'arrête-t-elle au stade de la dopamine dans les neurones dopaminergiques, contrairement aux neurones noradrénergiques ?",
+      "options": [
+        "La tyrosine y est directement convertie en dopamine sans passer par la DOPA.",
+        "Ils ne possèdent pas de DOPA-décarboxylase.",
+        "Ils sont dépourvus de dopamine hydroxylase.",
+        "La dopamine y est immédiatement dégradée en acide homovanillique avant tout stockage."
+      ],
+      "hint": "Pensez à l'enzyme spécifique qui catalyse l'étape suivant immédiatement la formation de la dopamine.",
+      "correct_answer": "Ils sont dépourvus de dopamine hydroxylase."
+    },
+    {
+      "question": "Dans quel compartiment et sous l'action de quelle enzyme la dopamine peut-elle être dégradée en DOPAC avant même sa libération dans la fente synaptique ?",
+      "options": [
+        "En pré-synaptique par la monoamine oxydase A (MAO-A) mitochondriale",
+        "À l'intérieur des vésicules de stockage par les transporteurs VMAT",
+        "En post-synaptique par la dopamine hydroxylase",
+        "Dans la fente synaptique par la catéchol-O-méthyltransférase (COMT)"
+      ],
+      "hint": "Repérez l'enzyme mitochondriale active avant l'exocytose vésiculaire.",
+      "correct_answer": "En pré-synaptique par la monoamine oxydase A (MAO-A) mitochondriale"
+    },
+    {
+      "question": "Quelle est la principale voie d'élimination de la dopamine libérée dans la fente synaptique ?",
+      "options": [
+        "La fixation irréversible sur les récepteurs post-synaptiques de la famille D1",
+        "La dégradation systématique en acide homovanillique (HVA) par la COMT",
+        "La recapture par les transporteurs DAT suivie d'une réinternalisation vésiculaire",
+        "La diffusion passive vers la circulation sanguine générale"
+      ],
+      "hint": "Distinguez le recyclage rapide du neurotransmetteur de son catabolisme enzymatique.",
+      "correct_answer": "La recapture par les transporteurs DAT suivie d'une réinternalisation vésiculaire"
+    },
+    {
+      "question": "Quel marqueur urinaire, issu de l'action combinée de la MAO-A, de la MAO-B, de la COMT et de l'aldéhyde déshydrogénase sur la dopamine, est utilisé comme élément diagnostique du phéochromocytome ?",
+      "options": [
+        "Le DOPAC",
+        "La L-DOPA",
+        "La motiline",
+        "L'acide homovanillique (HVA)"
+      ],
+      "hint": "Il s'agit du métabolite terminal de la dégradation synaptique de la dopamine.",
+      "correct_answer": "L'acide homovanillique (HVA)"
+    },
+    {
+      "question": "Quelle caractéristique distingue les récepteurs dopaminergiques de la famille D1 (D1 et D5) de ceux de la famille D2 (D2, D3 et D4) ?",
+      "options": [
+        "Les récepteurs de la famille D1 sont des récepteurs-canaux ioniques directs.",
+        "Les récepteurs D5 sont largement répartis dans l'ensemble du système nerveux central.",
+        "Les récepteurs de la famille D1 sont exclusivement pré-synaptiques.",
+        "Les récepteurs de la famille D1 sont activateurs et augmentent la production d'AMPc."
+      ],
+      "hint": "Comparez l'effet des deux familles sur le second messager intracellulaire principal.",
+      "correct_answer": "Les récepteurs de la famille D1 sont activateurs et augmentent la production d'AMPc."
+    },
+    {
+      "question": "Quel effet physiologique résulte spécifiquement de la stimulation des neurones dopaminergiques de la voie tubéro-infundibulaire ?",
+      "options": [
+        "La régulation fine de la motricité volontaire au niveau du striatum",
+        "L'activation du circuit de la récompense et du renforcement positif",
+        "L'apparition de troubles psychotiques par hyperactivité corticale",
+        "L'inhibition de la sécrétion de prolactine par les cellules lactotropes de l'antéhypophyse"
+      ],
+      "hint": "Pensez au rôle de neuro-hormone exercé par la dopamine sur l'antéhypophyse.",
+      "correct_answer": "L'inhibition de la sécrétion de prolactine par les cellules lactotropes de l'antéhypophyse"
+    },
+    {
+      "question": "Lors d'une perfusion intraveineuse de dopamine à dose élevée (supérieure à $10\\,\\mu\\text{g/kg}$), quel profil d'effets périphériques s'ajoute aux effets $\\beta_1$ et dopaminergiques ?",
+      "options": [
+        "Une inhibition sélective des récepteurs D2 de la zone chémoréceptrice",
+        "Des effets $\\alpha$-adrénergiques positifs provoquant une vasoconstriction",
+        "Une augmentation de la libération d'acétylcholine dans le système nerveux entérique",
+        "Une vasodilatation rénale et mésentérique isolée dite « dose rénale »"
+      ],
+      "hint": "Rappelez-vous la hiérarchie de recrutement des récepteurs adrénergiques lorsque la posologie de dopamine augmente.",
+      "correct_answer": "Des effets $\\alpha$-adrénergiques positifs provoquant une vasoconstriction"
+    },
+    {
+      "question": "Pourquoi les agonistes dopaminergiques directs dérivés de l'ergot de seigle (bromocriptine, cabergoline, lisuride) exposent-ils à des risques spécifiques de vasoconstriction et d'interactions médicamenteuses par rapport aux non-ergotés ?",
+      "options": [
+        "Ils nécessitent une transformation préalable en dopamine par les neurones nigro-striés.",
+        "Ils bloquent de façon irréversible les transporteurs vésiculaires VMAT.",
+        "Ils stimulent exclusivement les récepteurs D1 périphériques à forte affinité.",
+        "Ils possèdent des effets $\\alpha_1$-adrénergiques et sérotoninergiques en plus de leur action D2."
+      ],
+      "hint": "Interrogez-vous sur les récepteurs non dopaminergiques également activés par les alcaloïdes de l'ergot de seigle.",
+      "correct_answer": "Ils possèdent des effets $\\alpha_1$-adrénergiques et sérotoninergiques en plus de leur action D2."
+    },
+    {
+      "question": "Parmi les agonistes dopaminergiques directs centraux suivants, lequel possède l'indication spécifique de l'arrêt de la lactation physiologique du post-partum pour raison médicale ?",
+      "options": [
+        "Le ropinirole",
+        "Le lisuride",
+        "Le pramipexole",
+        "Le piribédil"
+      ],
+      "hint": "C'est une molécule appartenant à la classe des dérivés de l'ergot de seigle.",
+      "correct_answer": "Le lisuride"
+    },
+    {
+      "question": "Un patient traité par un agoniste dopaminergique direct développe une hypotension orthostatique accompagnée de troubles du rythme. À la stimulation de quel type de récepteur cet effet indésirable est-il attribué ?",
+      "options": [
+        "Aux récepteurs D1 périphériques",
+        "Aux récepteurs D2 et D3 centraux du striatum",
+        "Aux récepteurs H1 de l'endothélium vasculaire",
+        "Aux récepteurs D2 de l'area postrema"
+      ],
+      "hint": "Reliez la vasodilatation et les troubles du rythme à la localisation vasculaire et cardiaque d'une famille de récepteurs dopaminergiques.",
+      "correct_answer": "Aux récepteurs D1 périphériques"
+    },
+    {
+      "question": "Pour quelle raison la lévodopa (L-DOPA) est-elle systématiquement associée à un inhibiteur de la DOPA-décarboxylase périphérique lors de son administration ?",
+      "options": [
+        "Pour stimuler directement les récepteurs D2 post-synaptiques sans métabolisme neuronal",
+        "Pour empêcher sa dégradation mitochondriale par la MAO-B dans le striatum",
+        "Pour éviter sa transformation périphérique en dopamine et lui permettre de franchir la barrière hémato-encéphalique",
+        "Pour bloquer la recapture de la dopamine par les transporteurs DAT centraux"
+      ],
+      "hint": "Pensez à la différence de perméabilité de la barrière hémato-encéphalique entre le précurseur et le neurotransmetteur actif.",
+      "correct_answer": "Pour éviter sa transformation périphérique en dopamine et lui permettre de franchir la barrière hémato-encéphalique"
+    },
+    {
+      "question": "Parmi les inhibiteurs de la COMT (ICOMT) utilisés dans la maladie de Parkinson, lequel se distingue par sa capacité à exercer une action centrale ?",
+      "options": [
+        "L'opicapone",
+        "L'entacapone",
+        "La sélégiline",
+        "La tolcapone"
+      ],
+      "hint": "Cherchez la molécule en « -capone » qui fait exception à la localisation purement périphérique.",
+      "correct_answer": "La tolcapone"
+    },
+    {
+      "question": "Par quel double mécanisme les amphétamines amplifient-elles massivement la concentration synaptique de dopamine ?",
+      "options": [
+        "Elles bloquent les récepteurs D2 pré-synaptiques et stimulent la COMT.",
+        "Elles vident les vésicules puis provoquent une réversion des transporteurs DAT, tout en inhibant la MAO-A à forte dose.",
+        "Elles inhibent la DOPA-décarboxylase périphérique et activent directement les récepteurs D1.",
+        "Elles se comportent comme des précurseurs directs de la L-DOPA dans le striatum."
+      ],
+      "hint": "Pensez au fonctionnement inversé d'un transporteur membranaire et à l'inhibition d'une enzyme mitochondriale.",
+      "correct_answer": "Elles vident les vésicules puis provoquent une réversion des transporteurs DAT, tout en inhibant la MAO-A à forte dose."
+    },
+    {
+      "question": "Parmi les antiémétiques antagonistes des récepteurs D2 suivants, lequel reste strictement périphérique en ne franchissant pas la barrière hémato-encéphalique ?",
+      "options": [
+        "Le métoclopramide",
+        "La métopimazine",
+        "L'alizapride",
+        "La dompéridone"
+      ],
+      "hint": "Identifiez la molécule dépourvue de risque de syndrome extrapyramidal central.",
+      "correct_answer": "La dompéridone"
+    },
+    {
+      "question": "Quel médicament antagoniste dopaminergique indirect est indiqué dans la chorée de Huntington et l'hémiballisme en inhibant les transporteurs vésiculaires VMAT-1 et VMAT-2 ?",
+      "options": [
+        "La bromocriptine",
+        "La tétrabénazine",
+        "Le gamma-hydroxybutyrate (GHB)",
+        "L'amantadine"
+      ],
+      "hint": "Ne la confondez pas avec la réserpine, qui partage le même mécanisme VMAT mais n'a pas cette indication neurologique spécifique.",
+      "correct_answer": "La tétrabénazine"
+    },
+    {
+      "question": "À quelle particularité pharmacodynamique le gamma-hydroxybutyrate (GHB), utilisé dans la narcolepsie avec cataplexie, est-il soumis vis-à-vis du système dopaminergique ?",
+      "options": [
+        "Il diminue la libération de dopamine à faible dose et l'augmente à forte dose.",
+        "Il stimule la dégradation de la dopamine en HVA par activation directe de la COMT.",
+        "Il bloque la recapture de la dopamine via les transporteurs DAT neuronaux.",
+        "Il inhibe de manière irréversible les récepteurs D1 et D5 périphériques."
+      ],
+      "hint": "Son action sur la libération du médiateur s'inverse selon la quantité administrée.",
+      "correct_answer": "Il diminue la libération de dopamine à faible dose et l'augmente à forte dose."
+    },
+    {
+      "question": "Où sont exclusivement localisés les corps cellulaires des neurones histaminergiques dans le système nerveux central ?",
+      "options": [
+        "Dans les noyaux du raphé du tronc cérébral",
+        "Dans la substance noire du mésencéphale",
+        "Dans l'area postrema du tronc cérébral",
+        "Dans le noyau tubéro-mamillaire de l'hypothalamus postérieur"
+      ],
+      "hint": "Situez cette petite zone à l'arrière de l'hypothalamus.",
+      "correct_answer": "Dans le noyau tubéro-mamillaire de l'hypothalamus postérieur"
+    },
+    {
+      "question": "Quel stimulus déclenche physiologiquement l'exocytose de l'histamine par les cellules entérochromaffines-like (ECL) de la paroi gastrique ?",
+      "options": [
+        "La stimulation par la gastrine sécrétée par les cellules G",
+        "La liaison d'un allergène sur des anticorps IgE membranaires",
+        "L'inhibition de la L-histidine décarboxylase par la sérotonine",
+        "L'arrivée d'un potentiel d'action neuronal augmentant le calcium intracellulaire"
+      ],
+      "hint": "Pensez à l'hormone digestive libérée lors de la prise alimentaire.",
+      "correct_answer": "La stimulation par la gastrine sécrétée par les cellules G"
+    },
+    {
+      "question": "Qu'est-ce qui caractérise le syndrome de pseudo-allergie (ou intoxication histaminique) par rapport à une réaction allergique classique ?",
+      "options": [
+        "Une activation exclusive des récepteurs H4 hématopoïétiques sans atteinte vasculaire",
+        "Une dégranulation directe ou un apport massif d'histamine/histidine sans sensibilisation préalable par IgE",
+        "Une hypersécrétion gastrique acide isolée sans signe cutané",
+        "Une inhibition de la libération d'histamine par les neurones du noyau tubéro-mamillaire"
+      ],
+      "hint": "Comparez le rôle des anticorps dans l'allergie vraie avec l'effet direct de certains aliments ou substances.",
+      "correct_answer": "Une dégranulation directe ou un apport massif d'histamine/histidine sans sensibilisation préalable par IgE"
+    },
+    {
+      "question": "Quels effets cardiaques distincts sont respectivement induits par la stimulation des récepteurs histaminergiques H1 et H2 ?",
+      "options": [
+        "Les récepteurs H1 ont un effet chronotrope positif et les récepteurs H2 un effet dromotrope négatif.",
+        "Les récepteurs H1 ont un effet dromotrope négatif et les récepteurs H2 un effet chronotrope positif.",
+        "Les récepteurs H1 augmentent la pression artérielle par vasoconstriction et les récepteurs H2 sont inactifs sur le cœur.",
+        "Les récepteurs H1 et H2 diminuent tous deux la fréquence cardiaque par voie vagale."
+      ],
+      "hint": "Distinguez l'action sur la vitesse de conduction auriculo-ventriculaire de l'action sur la fréquence des battements.",
+      "correct_answer": "Les récepteurs H1 ont un effet dromotrope négatif et les récepteurs H2 un effet chronotrope positif."
+    },
+    {
+      "question": "Contrairement aux récepteurs H1 et H2 centraux qui maintiennent l'état d'éveil, quel est l'effet de la stimulation des récepteurs H3 ?",
+      "options": [
+        "Elle diminue la libération de neurotransmetteurs (dont l'histamine) et réduit la vigilance.",
+        "Elle active les cellules hématopoïétiques pour amplifier l'inflammation périphérique.",
+        "Elle déclenche la sécrétion d'acide chlorhydrique par les cellules pariétales.",
+        "Elle provoque une bronchoconstriction et une augmentation de la motilité intestinale."
+      ],
+      "hint": "Pensez à un autorécepteur pré-synaptique central dont l'effet sur l'éveil s'oppose à celui de H1 et H2.",
+      "correct_answer": "Elle diminue la libération de neurotransmetteurs (dont l'histamine) et réduit la vigilance."
+    },
+    {
+      "question": "Quel est le mécanisme d'action principal de la bétahistine, seul agoniste histaminergique commercialisé et indiqué dans les troubles vertigineux ?",
+      "options": [
+        "Une stimulation puissante des récepteurs H4 des cellules hématopoïétiques",
+        "Un blocage de la L-histidine décarboxylase dans le noyau tubéro-mamillaire",
+        "Un faible effet agoniste H1 combiné surtout à un effet antagoniste des récepteurs H3",
+        "Une inhibition sélective des récepteurs H2 de l'oreille interne"
+      ],
+      "hint": "Pour augmenter la libération d'histamine, cette molécule bloque un autorécepteur inhibiteur.",
+      "correct_answer": "Un faible effet agoniste H1 combiné surtout à un effet antagoniste des récepteurs H3"
+    },
+    {
+      "question": "Pourquoi les antihistaminiques H1 sont-ils qualifiés de traitements purement symptomatiques des manifestations allergiques ?",
+      "options": [
+        "Ils empêchent la liaison de la gastrine sur les cellules ECL de l'estomac.",
+        "Ils inhibent la L-histidine décarboxylase uniquement après l'apparition des symptômes.",
+        "Ils bloquent les récepteurs H1 cibles sans empêcher ni la réaction antigène-anticorps ni la libération d'histamine.",
+        "Ils ne peuvent pas franchir la barrière hémato-encéphalique pour agir sur le centre du prurit."
+      ],
+      "hint": "Situez précisément leur cible dans la cascade qui va de la rencontre de l'allergène aux signes cliniques.",
+      "correct_answer": "Ils bloquent les récepteurs H1 cibles sans empêcher ni la réaction antigène-anticorps ni la libération d'histamine."
+    },
+    {
+      "question": "Quelle propriété pharmacocinétique explique que certains antihistaminiques H1 de première génération puissent être proposés dans le traitement de l'insomnie ou de l'anxiété ?",
+      "options": [
+        "Leur capacité à stimuler la sécrétion de sérotonine dans les noyaux du raphé",
+        "Leur métabolisation rapide en L-histidine au niveau hépatique",
+        "Leur action agoniste directe sur les récepteurs H3 pré-synaptiques périphériques",
+        "Leur caractère lipophile leur permettant de franchir la barrière hémato-encéphalique et de bloquer les récepteurs H1 centraux"
+      ],
+      "hint": "Reliez la structure physico-chimique de ces molécules à l'accès au système nerveux central.",
+      "correct_answer": "Leur caractère lipophile leur permettant de franchir la barrière hémato-encéphalique et de bloquer les récepteurs H1 centraux"
+    },
+    {
+      "question": "Quel est le mécanisme d'action du chromoglycate de sodium, antihistaminique indirect utilisé par voie inhalée dans le traitement continu de l'asthme persistant ?",
+      "options": [
+        "Il bloque de manière compétitive les récepteurs H1 des muscles lisses bronchiques.",
+        "Il inhibe l'histidine décarboxylase pour stopper la synthèse d'histamine.",
+        "Il antagonise les récepteurs H4 exprimés par les cellules hématopoïétiques.",
+        "Il diminue la libération d'histamine par les mastocytes (effet antihistaminolibérateur)."
+      ],
+      "hint": "Il agit directement sur les cellules immunitaires qui stockent le médiateur dans les voies aériennes.",
+      "correct_answer": "Il diminue la libération d'histamine par les mastocytes (effet antihistaminolibérateur)."
+    },
+    {
+      "question": "Comment les antihistaminiques H2 (tels que la cimétidine et la ranitidine) exercent-ils leur effet anti-ulcéreux ?",
+      "options": [
+        "Ils s'opposent à l'action de l'histamine sur les récepteurs H2 des cellules pariétales, réduisant la libération de protons.",
+        "Ils bloquent la sécrétion de gastrine par les cellules G de l'estomac.",
+        "Ils neutralisent directement l'acidité gastrique par une réaction chimique tampon.",
+        "Ils stimulent les récepteurs M3 gastriques pour protéger la muqueuse."
+      ],
+      "hint": "Identifiez le type cellulaire gastrique qui porte les récepteurs H2 et libère les protons.",
+      "correct_answer": "Ils s'opposent à l'action de l'histamine sur les récepteurs H2 des cellules pariétales, réduisant la libération de protons."
+    },
+    {
+      "question": "Pourquoi les plaquettes sanguines contiennent-elles d'importantes quantités de sérotonine sans pour autant être capables de la synthétiser ?",
+      "options": [
+        "Elles reçoivent la sérotonine directement par des synapses des noyaux du raphé.",
+        "Elles transforment l'histamine circulante en sérotonine par méthylation.",
+        "Elles absorbent la sérotonine par diffusion passive à travers les vésicules après lyse des mastocytes.",
+        "Elles la captent via le transporteur SERT et la stockent dans des vésicules denses grâce aux transporteurs VMAT."
+      ],
+      "hint": "Pensez aux deux types de transporteurs (membranaire et vésiculaire) présents sur les plaquettes.",
+      "correct_answer": "Elles la captent via le transporteur SERT et la stockent dans des vésicules denses grâce aux transporteurs VMAT."
+    },
+    {
+      "question": "Parmi les sept familles de récepteurs sérotoninergiques, quelle est l'exception structurale majeure des récepteurs 5-HT3 ?",
+      "options": [
+        "Ce sont des récepteurs-canaux à perméabilité cationique et non des récepteurs couplés aux protéines G.",
+        "Ils sont exclusivement situés en pré-synaptique pour exercer un rétrocontrôle négatif.",
+        "Ils sont uniquement présents dans le système nerveux central et absents du tube digestif.",
+        "Ce sont les seuls récepteurs sérotoninergiques à activer la phospholipase C."
+      ],
+      "hint": "Opposez la transduction métabotropique (RCPG) à la transduction ionotropique.",
+      "correct_answer": "Ce sont des récepteurs-canaux à perméabilité cationique et non des récepteurs couplés aux protéines G."
+    },
+    {
+      "question": "Comment la stimulation des récepteurs 5-HT1B vasculaires peut-elle produire des effets opposés selon le tissu cible ?",
+      "options": [
+        "Elle entraîne une vasoconstriction sur le muscle lisse et une vasodilatation sur l'endothélium vasculaire.",
+        "Elle réduit la perméabilité capillaire en périphérie tout en l'augmentant dans le cortex.",
+        "Elle inhibe l'agrégation plaquettaire dans les gros troncs tout en l'activant dans les capillaires.",
+        "Elle provoque une vasodilatation sur les artères coronaires et une vasoconstriction uniquement dans les veines rénales."
+      ],
+      "hint": "Distinguez le tissu musculaire de la paroi vasculaire de la couche cellulaire interne au contact du sang.",
+      "correct_answer": "Elle entraîne une vasoconstriction sur le muscle lisse et une vasodilatation sur l'endothélium vasculaire."
+    },
+    {
+      "question": "Quel rôle physiologique central est principalement associé à la stimulation des récepteurs sérotoninergiques 5-HT4 et 5-HT6 ?",
+      "options": [
+        "La thermorégulation et le maintien du cycle veille-sommeil",
+        "L'apparition d'hallucinations lors d'une sur-stimulation",
+        "Le déclenchement isolé des réactions d'anxiété",
+        "La cognition, l'apprentissage, la mémorisation et un effet anorexigène"
+      ],
+      "hint": "Associez ces deux sous-types aux fonctions intellectuelles supérieures et à la prise alimentaire.",
+      "correct_answer": "La cognition, l'apprentissage, la mémorisation et un effet anorexigène"
+    },
+    {
+      "question": "Pourquoi la sérotonine ne peut-elle pas être administrée directement comme médicament à part entière, contrairement à la dopamine ?",
+      "options": [
+        "Parce qu'elle inhibe de façon irréversible les récepteurs muscariniques M2 cardiaques",
+        "Parce qu'elle est instantanément détruite par la DOPA-décarboxylase plasmatique",
+        "En raison de ses effets pléiotropiques trop nombreux et variés selon les récepteurs et localisations",
+        "Parce qu'elle ne possède aucun récepteur périphérique dans l'organisme"
+      ],
+      "hint": "Pensez au terme employé pour décrire la diversité des effets d'un médiateur selon le récepteur fixé.",
+      "correct_answer": "En raison de ses effets pléiotropiques trop nombreux et variés selon les récepteurs et localisations"
+    },
+    {
+      "question": "Quelle succession de phases vasculaires explique la physiopathologie de la crise migraineuse en lien avec la sérotonine ?",
+      "options": [
+        "Une lyse tumorale libérant massivement la sérotonine dans la circulation intracrânienne",
+        "Une vasodilatation initiale par excès de sérotonine, suivie d'une vasoconstriction douloureuse par épuisement des stocks",
+        "Une vasoconstriction permanente des artères méningées entretenue par les récepteurs 5-HT3",
+        "Une vasoconstriction initiale par excès de sérotonine, suivie d'une vasodilatation douloureuse par manque de sérotonine"
+      ],
+      "hint": "Rappelez-vous pourquoi les traitements de la crise cherchent à provoquer une vasoconstriction intracrânienne.",
+      "correct_answer": "Une vasoconstriction initiale par excès de sérotonine, suivie d'une vasodilatation douloureuse par manque de sérotonine"
+    },
+    {
+      "question": "Quels avantages cliniques et quelle contrainte pharmacocinétique caractérisent la buspirone (agoniste 5-HT1A) dans le traitement des troubles anxieux ?",
+      "options": [
+        "Elle est dépourvue d'effets sédatif et myorelaxant, mais subit un métabolisme par les CYP450 source d'interactions.",
+        "Elle est éliminée sous forme inchangée par le rein, mais entraîne une somnolence diurne marquée.",
+        "Elle agit immédiatement dès la première prise, mais provoque une dépendance physique rapide.",
+        "Elle bloque les récepteurs 5-HT2A et 5-HT2C, mais provoque des valvulopathies cardiaques."
+      ],
+      "hint": "Pensez aux effets indésirables habituels des anxiolytiques qu'elle évite, et à son enzyme d'élimination hépatique.",
+      "correct_answer": "Elle est dépourvue d'effets sédatif et myorelaxant, mais subit un métabolisme par les CYP450 source d'interactions."
+    },
+    {
+      "question": "Par quel double mécanisme les triptans (sumatriptan, zolmitriptan, naratriptan) soulagent-ils la crise migraineuse ?",
+      "options": [
+        "Par vasodilatation des vaisseaux intracrâniens et blocage des récepteurs 5-HT3 gastriques",
+        "Par blocage des récepteurs $\\alpha_1$-adrénergiques et D2 centraux",
+        "Par inhibition irréversible de la recapture de la sérotonine via le transporteur SERT",
+        "Par vasoconstriction des vaisseaux intracrâniens et inhibition de la libération de substances algogènes et inflammatoires"
+      ],
+      "hint": "Combinez l'effet sur le calibre vasculaire cérébral et l'effet sur les médiateurs locaux de la douleur.",
+      "correct_answer": "Par vasoconstriction des vaisseaux intracrâniens et inhibition de la libération de substances algogènes et inflammatoires"
+    },
+    {
+      "question": "À la stimulation continue de quel récepteur sérotoninergique les dérivés amphétaminiques anorexigènes (fenfluramine, benfluorex) doivent-ils leur toxicité responsable d'hypertension artérielle pulmonaire ?",
+      "options": [
+        "Aux récepteurs 5-HT6 de l'hippocampe",
+        "Aux récepteurs 5-HT1B au niveau pulmonaire",
+        "Aux récepteurs 5-HT3 de la zone chémoréceptrice",
+        "Aux récepteurs 5-HT4 du tube digestif"
+      ],
+      "hint": "Identifiez le sous-type de la famille 5-HT1 impliqué dans la vasoconstriction vasculaire.",
+      "correct_answer": "Aux récepteurs 5-HT1B au niveau pulmonaire"
+    },
+    {
+      "question": "Parmi les « sérotoninergiques cachés » pouvant déclencher un syndrome sérotoninergique en association, lequel agit par inhibition des monoamines oxydases ?",
+      "options": [
+        "Le lithium",
+        "Le néfopam",
+        "Le linézolide",
+        "Le millepertuis"
+      ],
+      "hint": "Pensez à un antibiotique dont l'effet enzymatique accessoire freine le catabolisme des monoamines.",
+      "correct_answer": "Le linézolide"
+    },
+    {
+      "question": "Quels sont les deux signes cliniques particuliers qui permettent de distinguer le syndrome sérotoninergique lors d'une surexposition médicamenteuse à la sérotonine ?",
+      "options": [
+        "Une agitation particulièrement marquée et une hyperthermie",
+        "Une constipation opiniâtre et une rétention aiguë d'urine",
+        "Une hypotension orthostatique isolée et une hypersomnie diurne",
+        "Une bradycardie sévère et une hypothermie"
+      ],
+      "hint": "Relevez le symptôme comportemental d'excitation et le trouble de la régulation thermique.",
+      "correct_answer": "Une agitation particulièrement marquée et une hyperthermie"
+    },
+    {
+      "question": "Quel profil d'efficacité et de tolérance présentent les antipsychotiques de 2e génération (antagonistes 5-HT2A/2C et D2) par rapport à ceux de 1re génération ?",
+      "options": [
+        "Ils agissent comme des antagonistes sérotoninergiques indirects sans franchir la barrière hémato-encéphalique.",
+        "Ils agissent uniquement sur les symptômes positifs et n'ont aucune affinité pour les récepteurs D2.",
+        "Ils entraînent plus de syndromes extrapyramidaux mais suppriment totalement tout risque métabolique.",
+        "Ils améliorent les symptômes négatifs avec moins d'effets moteurs, mais provoquent davantage d'effets indésirables métaboliques."
+      ],
+      "hint": "Comparez le déplacement du risque entre les effets moteurs extrapyramidaux et les effets métaboliques.",
+      "correct_answer": "Ils améliorent les symptômes négatifs avec moins d'effets moteurs, mais provoquent davantage d'effets indésirables métaboliques."
+    },
+    {
+      "question": "Quelle est la conséquence physiologique de la stimulation des récepteurs adrénergiques $\\alpha_2$ pré-synaptiques, majoritaires dans le système nerveux central ?",
+      "options": [
+        "Une augmentation de la fréquence et de la force de contraction cardiaques",
+        "Une vasoconstriction périphérique intense augmentant la pression artérielle",
+        "Une mydriase par contraction des fibres radiaires de l'iris",
+        "Une neuromodulation négative diminuant la libération de noradrénaline et abaissant la pression artérielle"
+      ],
+      "hint": "Pensez au rôle d'autorécepteur inhibiteur sur la terminaison sympathique.",
+      "correct_answer": "Une neuromodulation négative diminuant la libération de noradrénaline et abaissant la pression artérielle"
+    },
+    {
+      "question": "Quel effet oculaire résulte de la stimulation des récepteurs cholinergiques muscariniques M3 ?",
+      "options": [
+        "Une paralysie de l'accommodation sans modification du diamètre pupillaire",
+        "Une mydriase active accompagnée d'une élévation de la tension intra-oculaire",
+        "Une vasoconstriction des vaisseaux rétiniens médiée par le monoxyde d'azote",
+        "Un myosis par contraction du sphincter irien et une baisse de la tension intra-oculaire par dilatation du canal de Schlemm"
+      ],
+      "hint": "Reliez cet effet physiologique à l'indication ophtalmologique de la pilocarpine dans le glaucome.",
+      "correct_answer": "Un myosis par contraction du sphincter irien et une baisse de la tension intra-oculaire par dilatation du canal de Schlemm"
+    },
+    {
+      "question": "Comment agissent les médicaments sympatholytiques centraux tels que la clonidine, la rilménidine et la moxonidine pour traiter l'hypertension artérielle ?",
+      "options": [
+        "Ce sont des antagonistes des récepteurs $\\beta_1$ cardiaques dotés d'une activité sympathomimétique intrinsèque.",
+        "Ce sont des inhibiteurs directs de la tyrosine hydroxylase dans la médullosurrénale.",
+        "Ce sont des antagonistes des récepteurs $\\alpha_1$ post-synaptiques des muscles lisses vasculaires.",
+        "Ce sont des agonistes des récepteurs $\\alpha_2$ pré-synaptiques qui diminuent la synthèse et la libération des catécholamines."
+      ],
+      "hint": "Un agoniste d'un récepteur inhibiteur central aboutit à un effet lytique sur le système sympathique.",
+      "correct_answer": "Ce sont des agonistes des récepteurs $\\alpha_2$ pré-synaptiques qui diminuent la synthèse et la libération des catécholamines."
+    },
+    {
+      "question": "Quel parasympathicomimétique direct muscarinique est utilisé en collyre dans le traitement du glaucome, et quel parasympatholytique muscarinique est utilisé en collyre pour l'examen du fond d'œil ?",
+      "options": [
+        "Le tropicamide pour le glaucome et la pilocarpine pour l'examen du fond d'œil",
+        "Le suxaméthonium pour le glaucome et le trihéxyphénidyl pour l'examen du fond d'œil",
+        "La métacholine pour le glaucome et l'ipratropium pour l'examen du fond d'œil",
+        "La pilocarpine pour le glaucome et le tropicamide pour l'examen du fond d'œil"
+      ],
+      "hint": "Associez l'agoniste qui contracte le sphincter irien au glaucome et l'antagoniste mydriatique à l'examen rétinien.",
+      "correct_answer": "La pilocarpine pour le glaucome et le tropicamide pour l'examen du fond d'œil"
+    }
+  ]
+}

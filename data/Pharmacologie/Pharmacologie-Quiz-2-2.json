@@ -1,0 +1,501 @@
+{
+  "title": "Pharmacologie Quiz-1-2",
+  "type": "quiz",
+  "questions": [
+    {
+      "question": "Un patient présente brutalement un déficit neurologique focalisé lié à l'interruption du flux sanguin dans une artère à destinée cérébrale par un caillot. Quelle pathologie correspond précisément à cette situation clinique ?",
+      "options": [
+        "Un trouble neurocognitif majeur",
+        "Un syndrome confusionnel aigu",
+        "Un accident vasculaire cérébral ischémique",
+        "Une dyskinésie bucco-faciale tardive"
+      ],
+      "hint": "Distinguez les manifestations neurologiques aiguës d'origine vasculaire des troubles chroniques ou fluctuants.",
+      "correct_answer": "Un accident vasculaire cérébral ischémique"
+    },
+    {
+      "question": "Qu'est-ce qui distingue spécifiquement un trouble neurocognitif majeur d'un trouble cognitif léger ou modéré ?",
+      "options": [
+        "La présence exclusive d'une dépression ou de troubles psychotiques expliquant le déclin",
+        "Une réduction des capacités suffisamment importante pour altérer la réalisation des activités quotidiennes seul, entraînant une perte d'autonomie",
+        "L'apparition brutale de troubles de la vigilance avec recrudescence vespérale",
+        "L'atteinte isolée de la mémoire épisodique sans aucun changement de comportement"
+      ],
+      "hint": "Pensez à l'impact de ce déclin cognitif sur la vie de tous les jours du patient.",
+      "correct_answer": "Une réduction des capacités suffisamment importante pour altérer la réalisation des activités quotidiennes seul, entraînant une perte d'autonomie"
+    },
+    {
+      "question": "Dans l'évaluation des domaines atteints lors d'un trouble neurocognitif, à quoi correspondent respectivement les praxies et les gnosies ?",
+      "options": [
+        "Les praxies désignent l'expression du langage et les gnosies l'attention sélective",
+        "Les praxies désignent les activités visuo-perceptives et les gnosies la mémoire de travail",
+        "Les praxies désignent la capacité à faire (gestes) et les gnosies la capacité à savoir (reconnaître)",
+        "Les praxies désignent la reconnaissance des émotions d'autrui et les gnosies la planification"
+      ],
+      "hint": "Associez chaque terme à un verbe d'action ou de connaissance simple.",
+      "correct_answer": "Les praxies désignent la capacité à faire (gestes) et les gnosies la capacité à savoir (reconnaître)"
+    },
+    {
+      "question": "Un patient âgé traité au long cours par neuroleptiques développe des mouvements répétitifs, involontaires et irréguliers de mâchonnement et de protrusion de la langue. Quelle caractéristique clinique est attendue pour ce trouble ?",
+      "options": [
+        "Ces mouvements disparaissent pendant le sommeil et s'aggravent avec le stress",
+        "Ces mouvements persistent de manière identique pendant le sommeil profond",
+        "Ce trouble résulte d'une activation excessive des récepteurs sérotoninergiques périphériques",
+        "Ce trouble touche préférentiellement les hommes jeunes sans antécédent neurologique"
+      ],
+      "hint": "Interrogez-vous sur l'influence de l'état de veille, de la relaxation ou de l'anxiété sur ces mouvements involontaires.",
+      "correct_answer": "Ces mouvements disparaissent pendant le sommeil et s'aggravent avec le stress"
+    },
+    {
+      "question": "Un patient présente une voix rauque, cassée et enrouée liée à des contractions toniques involontaires et intermittentes des muscles laryngés après la prise de métoclopramide. Comment qualifie-t-on ce trouble ?",
+      "options": [
+        "Un torticolis spasmodique, qui est la forme la plus fréquente de dyskinésie",
+        "Une akathisie laryngée liée à une hyperactivité cholinergique périphérique",
+        "Une dysarthrie ataxique induite par l'ouverture des canaux chlorures",
+        "Une dysphonie spasmodique, qui est une forme focale de dystonie"
+      ],
+      "hint": "Reliez l'atteinte vocale (« voix rauque ») à une contraction musculaire involontaire localisée au larynx.",
+      "correct_answer": "Une dysphonie spasmodique, qui est une forme focale de dystonie"
+    },
+    {
+      "question": "Parmi les caractéristiques suivantes, laquelle permet d'identifier un syndrome confusionnel aigu chez un patient âgé ?",
+      "options": [
+        "Une absence totale d'étiologie non médicamenteuse telle qu'une infection ou un fécalome",
+        "Un déclin cognitif lentement évolutif sur plusieurs années sans trouble de la vigilance",
+        "Un début brutal ou rapidement progressif avec des symptômes fluctuants et une recrudescence vespérale",
+        "Une prise en charge pouvant être différée car il ne s'agit pas d'une urgence diagnostique"
+      ],
+      "hint": "Pensez à la temporalité d'apparition et à l'évolution des symptômes entre le matin et le soir.",
+      "correct_answer": "Un début brutal ou rapidement progressif avec des symptômes fluctuants et une recrudescence vespérale"
+    },
+    {
+      "question": "Lors d'une contraception hormonale œstroprogestative, pourquoi associe-t-on un progestatif à l'œstrogène ?",
+      "options": [
+        "Pour supprimer totalement l'apparition de « fausses règles » lors de l'arrêt mensuel",
+        "Pour augmenter davantage les taux de VLDL, de triglycérides et de HDL-cholestérol",
+        "Pour induire une hypotension artérielle protectrice contre les accidents vasculaires cérébraux",
+        "Pour tamponner l'action nocive des œstrogènes qui, bien qu'efficaces pour bloquer l'ovulation, majorent fortement le risque thrombotique"
+      ],
+      "hint": "Comparez le rôle contraceptif de l'œstrogène à ses effets indésirables cardiovasculaires.",
+      "correct_answer": "Pour tamponner l'action nocive des œstrogènes qui, bien qu'efficaces pour bloquer l'ovulation, majorent fortement le risque thrombotique"
+    },
+    {
+      "question": "Par quel mécanisme physiopathologique une thérapie par déprivation d'androgènes (ADT) utilisée dans le cancer de la prostate peut-elle favoriser la survenue d'un AVC ischémique ?",
+      "options": [
+        "Elle stimule directement les récepteurs $\\alpha_1$ adrénergiques des artères cérébrales",
+        "Elle exacerbe les troubles métaboliques, favorise une réponse pro-inflammatoire lymphocytaire et provoque une nécrose des plaques d'athérome conduisant à leur décollement",
+        "Elle bloque les canaux $NKCC1$ et $NKCC2$ endothéliaux, provoquant une hémorragie cérébrale",
+        "Elle augmente la sécrétion de testostérone, qui agit comme un facteur pro-coagulant direct"
+      ],
+      "hint": "Réfléchissez aux conséquences vasculaires et inflammatoires de la privation androgénique sur les plaques d'athérome.",
+      "correct_answer": "Elle exacerbe les troubles métaboliques, favorise une réponse pro-inflammatoire lymphocytaire et provoque une nécrose des plaques d'athérome conduisant à leur décollement"
+    },
+    {
+      "question": "Comment agissent les vasoconstricteurs ORL sur la muqueuse nasale pour lever la sensation d'obstruction nasale ?",
+      "options": [
+        "Ils bloquent les récepteurs histaminergiques $H_1$ locaux afin de réduire l'œdème muqueux",
+        "Ils stimulent les récepteurs $\\alpha$ adrénergiques majoritaires sur le plexus veineux et artériolaire, provoquant une vasoconstriction",
+        "Ils inhibent la cyclooxygénase locale pour diminuer la synthèse de prostaglandines vasodilatatrices",
+        "Ils activent préférentiellement les récepteurs $\\beta$ adrénergiques pour dilater les vaisseaux de la muqueuse"
+      ],
+      "hint": "Identifiez le type de récepteur adrénergique majoritaire dans la muqueuse nasale et son effet sur le calibre vasculaire.",
+      "correct_answer": "Ils stimulent les récepteurs $\\alpha$ adrénergiques majoritaires sur le plexus veineux et artériolaire, provoquant une vasoconstriction"
+    },
+    {
+      "question": "Pourquoi la stimulation des récepteurs $\\alpha_2$ adrénergiques par un sympathomimétique tend-elle à diminuer la pression artérielle, contrairement à la stimulation $\\alpha_1$ périphérique ?",
+      "options": [
+        "Elle provoque une vasodilatation directe des artères rénales via la synthèse de prostaglandines",
+        "Elle bloque les récepteurs muscariniques $M_2$ cardiaques pour ralentir la conduction",
+        "Elle réduit le tonus sympathique central et stimule simultanément le tonus parasympathique, diminuant ainsi la fréquence cardiaque",
+        "Elle inhibe les récepteurs $\\alpha_1$ centraux responsables de la vigilance"
+      ],
+      "hint": "Comparez l'action périphérique directe sur les vaisseaux à la régulation centrale du système nerveux autonome.",
+      "correct_answer": "Elle réduit le tonus sympathique central et stimule simultanément le tonus parasympathique, diminuant ainsi la fréquence cardiaque"
+    },
+    {
+      "question": "Parmi les vasoconstricteurs ORL suivants, lequel possède une pharmacodynamie mixte associant un agonisme entier $\\alpha_1$, $\\alpha_2$, $\\beta_1$, $\\beta_2$ à une inhibition des transporteurs sodium-dépendants de la noradrénaline, de la dopamine et de la sérotonine ?",
+      "options": [
+        "La naphazoline",
+        "L'oxymétazoline",
+        "La pseudoéphédrine",
+        "La phényléphrine"
+      ],
+      "hint": "Pensez à la molécule orale très répandue dans les spécialités contre le rhume.",
+      "correct_answer": "La pseudoéphédrine"
+    },
+    {
+      "question": "Outre les poussées hypertensives et les AVC, quel effet indésirable grave touchant la vision est associé aux vasoconstricteurs ORL ?",
+      "options": [
+        "Une mydriase paralytique chronique par blocage des récepteurs muscariniques $M_3$",
+        "Une cataracte précoce liée à une modification du bilan lipidique cristallinien",
+        "Un nystagmus rotatoire permanent par toxicité vestibulaire directe",
+        "Une neuropathie optique ischémique se manifestant par une perte soudaine de vision sous forme de scotome"
+      ],
+      "hint": "Reliez le mécanisme principal de ces médicaments (vasoconstriction) à une atteinte du nerf optique.",
+      "correct_answer": "Une neuropathie optique ischémique se manifestant par une perte soudaine de vision sous forme de scotome"
+    },
+    {
+      "question": "Quel est le mécanisme d'action cellulaire commun aux benzodiazépines (diazépam, bromazépam, lorazépam) ?",
+      "options": [
+        "Ce sont des inhibiteurs directs des canaux sodiques voltage-dépendants",
+        "Ce sont des antagonistes compétitifs des récepteurs muscariniques centraux $M_1$",
+        "Ce sont des agonistes qui favorisent l'ouverture du canal $\\text{Cl}^-$ par le GABA",
+        "Ce sont des agonistes partiels des récepteurs sérotoninergiques $5\\text{-HT}_{2A}$"
+      ],
+      "hint": "Pensez au principal neurotransmetteur inhibiteur du système nerveux central et à l'ion qui traverse le canal associé.",
+      "correct_answer": "Ce sont des agonistes qui favorisent l'ouverture du canal $\\text{Cl}^-$ par le GABA"
+    },
+    {
+      "question": "Quelle différence existe-t-il entre les effets indésirables des benzodiazépines à court terme et lors d'un usage chronique ?",
+      "options": [
+        "La tolérance partielle concerne uniquement le risque de démence à long terme",
+        "Les effets aigus (somnolence, ataxie, dysarthrie) s'atténuent avec une tolérance partielle, tandis que l'usage chronique expose à un risque de démence",
+        "La désinhibition et la baisse de vigilance sont exclusives aux traitements de longue durée",
+        "Les amnésies ne surviennent qu'après plusieurs années de traitement, jamais lors d'une prise aiguë"
+      ],
+      "hint": "Distinguez l'évolution des troubles psychomoteurs initiaux du risque neurodégénératif à long terme.",
+      "correct_answer": "Les effets aigus (somnolence, ataxie, dysarthrie) s'atténuent avec une tolérance partielle, tandis que l'usage chronique expose à un risque de démence"
+    },
+    {
+      "question": "Quel récepteur de l'acétylcholine est localisé au niveau de la *substantia nigra* dans le système nerveux central et participe à la régulation de la libération de dopamine ?",
+      "options": [
+        "Le récepteur muscarinique $M_2$",
+        "Le récepteur muscarinique $M_3$",
+        "Le récepteur nicotinique $\\alpha_1\\beta_1\\delta\\varepsilon$",
+        "Le récepteur muscarinique $M_5$"
+      ],
+      "hint": "Passez en revue les cinq sous-types de récepteurs muscariniques de $M_1$ à $M_5$.",
+      "correct_answer": "Le récepteur muscarinique $M_5$"
+    },
+    {
+      "question": "Un patient âgé reçoit plusieurs médicaments ayant une forte charge cholinergique. Lequel des tableaux cliniques suivants reflète fidèlement un syndrome anticholinergique périphérique et central ?",
+      "options": [
+        "Hypothermie profonde, hypersudation, myosis serré et bronchospasme",
+        "Hypersalivation, diarrhée motrice, incontinence par hyperactivité vésicale et bradycardie",
+        "Diminution de la pression artérielle systématiquement accompagnée d'une bradycardie réflexe",
+        "Sécheresse buccale, constipation pouvant aller jusqu'au fécalome, rétention urinaire, tachycardie et confusion"
+      ],
+      "hint": "Appliquez la formule mnémotechnique : « tout ce qui sèche, tout ce qui ralentit ».",
+      "correct_answer": "Sécheresse buccale, constipation pouvant aller jusqu'au fécalome, rétention urinaire, tachycardie et confusion"
+    },
+    {
+      "question": "Pourquoi les médicaments à propriétés anticholinergiques sont-ils considérés comme particulièrement inappropriés chez le sujet âgé ?",
+      "options": [
+        "En raison de la polymédication et des comorbidités (neurologiques, insuffisance rénale aiguë) qui majorent le risque d'interactions et de syndromes gériatriques graves",
+        "Parce qu'ils induisent systématiquement une insuffisance rénale chronique par nécrose tubulaire",
+        "Parce que la barrière hémato-encéphalique du sujet âgé bloque totalement leur passage cérébral, annulant leur efficacité",
+        "Parce qu'ils provoquent une chute brutale de la sécrétion d'acétylcholine uniquement au niveau de la plaque motrice striée"
+      ],
+      "hint": "Pensez au cumul des traitements et à la fragilité physiologique liée à l'âge.",
+      "correct_answer": "En raison de la polymédication et des comorbidités (neurologiques, insuffisance rénale aiguë) qui majorent le risque d'interactions et de syndromes gériatriques graves"
+    },
+    {
+      "question": "Quelle différence pharmacologique distingue globalement les antipsychotiques de 2e génération (atypiques) de ceux de 1re génération (classiques) ?",
+      "options": [
+        "Les antipsychotiques de 1re génération n'ont aucun effet sur les voies nigro-striées",
+        "Les antipsychotiques de 2e génération associent au blocage des récepteurs $D_2$ un antagonisme puissant des récepteurs sérotoninergiques $5\\text{-HT}_{2A}$",
+        "La rispéridone et la clozapine appartiennent aux neuroleptiques classiques de 1re génération",
+        "Les antipsychotiques de 2e génération sont des agonistes purs des récepteurs dopaminergiques $D_2$"
+      ],
+      "hint": "Identifiez le récepteur sérotoninergique majeur ciblé en plus de $D_2$ par les antipsychotiques atypiques.",
+      "correct_answer": "Les antipsychotiques de 2e génération associent au blocage des récepteurs $D_2$ un antagonisme puissant des récepteurs sérotoninergiques $5\\text{-HT}_{2A}$"
+    },
+    {
+      "question": "Comment le blocage des récepteurs dopaminergiques $D_2$ par un neuroleptique déclenche-t-il un syndrome extrapyramidal ?",
+      "options": [
+        "En stimulant massivement les récepteurs muscariniques $M_1$ par un effet agoniste direct du neuroleptique",
+        "En levant l'inhibition exercée par la dopamine sur les neurones cholinergiques, ce qui provoque une libération excessive d'acétylcholine",
+        "En bloquant directement les récepteurs nicotiniques de la jonction neuromusculaire",
+        "En inhibant la libération de sérotonine, ce qui supprime totalement la synthèse de dopamine"
+      ],
+      "hint": "Rappelez-vous la relation d'équilibre entre la dopamine et l'acétylcholine au niveau central.",
+      "correct_answer": "En levant l'inhibition exercée par la dopamine sur les neurones cholinergiques, ce qui provoque une libération excessive d'acétylcholine"
+    },
+    {
+      "question": "Un patient sous halopéridol développe au bout de deux semaines une bradykinésie, des tremblements de repos et une rigidité musculaire. Quel traitement d'urgence est classiquement utilisé pour corriger ce syndrome parkinsonien iatrogène ?",
+      "options": [
+        "L'ajout d'un second neuroleptique de 1re génération à forte dose",
+        "L'administration d'un bêtabloquant antagoniste $\\beta_1$ pour bloquer la sécrétion de prolactine",
+        "Une perfusion intraveineuse d'un agoniste muscarinique $M_1$",
+        "Une injection intramusculaire d'un médicament anticholinergique"
+      ],
+      "hint": "Pour compenser l'excès d'un neurotransmetteur moteur dans le striatum, il faut bloquer ses récepteurs.",
+      "correct_answer": "Une injection intramusculaire d'un médicament anticholinergique"
+    },
+    {
+      "question": "Concernant la chronologie et la réversibilité des effets indésirables des neuroleptiques, laquelle de ces affirmations est exacte ?",
+      "options": [
+        "La dystonie aiguë apparaît uniquement après plusieurs années d'exposition continue",
+        "L'akathisie se manifeste par une fièvre élevée, une rigidité musculaire et une élévation des protéines musculaires sériques",
+        "La sédation sous neuroleptiques est uniquement due au blocage des récepteurs $D_2$ striataux",
+        "Les dyskinésies et dystonies tardives apparaissent après plusieurs années de traitement et sont difficilement réversibles"
+      ],
+      "hint": "Distinguez les manifestations précoces (jours à semaines) des complications tardives (années).",
+      "correct_answer": "Les dyskinésies et dystonies tardives apparaissent après plusieurs années de traitement et sont difficilement réversibles"
+    },
+    {
+      "question": "Un patient traité par une forte posologie d'érythromycine (> 4 g/j) présente après 4 jours des acouphènes et une baisse de l'audition bilatérale. Quelle est l'évolution habituelle et l'exception clinique à connaître pour l'ototoxicité des macrolides ?",
+      "options": [
+        "La perte auditive est toujours unilatérale et ne touche jamais les fréquences conversationnelles",
+        "La perte auditive est généralement réversible, mais des cas irréversibles ont été rapportés sous érythromycine et azithromycine",
+        "Elle est due à un blocage avéré des co-transporteurs $NKCC2$ de la stria vascularis",
+        "Elle survient systématiquement après 30 jours de traitement, même à très faible dose"
+      ],
+      "hint": "Pensez au pronostic auditif de ces antibiotiques et aux deux molécules particulières associées à des séquelles permanentes.",
+      "correct_answer": "La perte auditive est généralement réversible, mais des cas irréversibles ont été rapportés sous érythromycine et azithromycine"
+    },
+    {
+      "question": "Pourquoi les aminosides (amikacine, gentamicine, tobramycine) nécessitent-ils un suivi thérapeutique pharmacologique (STP) lors d'administrations multiples ?",
+      "options": [
+        "Leur demi-vie dans l'oreille interne est inférieure à 24 heures, obligeant à augmenter les doses",
+        "La gentamicine est dénuée de toute toxicité rénale, seul le risque cochléaire justifie le dosage",
+        "Ils ont une zone thérapeutique étroite et une élimination très lente de l'oreille interne ($t_{1/2}$ pouvant atteindre 30 jours après doses multiples)",
+        "Ils sont intégralement métabolisés par le CYP3A4 hépatique en métabolites ototoxiques"
+      ],
+      "hint": "Associez l'étroitesse de la marge entre efficacité et toxicité à la durée de séjour du médicament dans l'oreille interne.",
+      "correct_answer": "Ils ont une zone thérapeutique étroite et une élimination très lente de l'oreille interne ($t_{1/2}$ pouvant atteindre 30 jours après doses multiples)"
+    },
+    {
+      "question": "Parmi les aminosides suivants, lequel présente une toxicité vestibulaire (vertiges, nystagmus, ataxie) équivalente à sa toxicité cochléaire ?",
+      "options": [
+        "L'amikacine",
+        "La néomycine",
+        "La streptomycine",
+        "La tobramycine"
+      ],
+      "hint": "Comparez les profils cochléaires et vestibulaires des quatre aminosides cités.",
+      "correct_answer": "La tobramycine"
+    },
+    {
+      "question": "Quel mécanisme physiopathologique principal est avancé pour expliquer l'ototoxicité des aminosides ?",
+      "options": [
+        "Un blocage réversible des récepteurs muscariniques $M_3$ de l'oreille moyenne",
+        "Un stress oxydatif (production de ROS) provoquant l'apoptose et la nécrose des cellules ciliées, des cellules marginales et de la stria vascularis",
+        "Une vasodilatation excessive de la stria vascularis par libération de prostaglandines",
+        "Une inhibition sélective des canaux MET réversible en moins de 24 heures"
+      ],
+      "hint": "Pensez aux dommages cellulaires irréversibles liés aux radicaux libres (ROS) dans la cochlée.",
+      "correct_answer": "Un stress oxydatif (production de ROS) provoquant l'apoptose et la nécrose des cellules ciliées, des cellules marginales et de la stria vascularis"
+    },
+    {
+      "question": "Un patient prenant de fortes doses d'aspirine développe des acouphènes et une perte auditive bilatérale légère à modérée. Par quel mécanisme les AINS et salicylés provoquent-ils ce trouble ?",
+      "options": [
+        "L'inhibition des cyclooxygénases diminue les prostaglandines vasodilatatrices et augmente les leucotriènes, entraînant une vasoconstriction cochléaire",
+        "Ils forment des dépôts insolubles dans la périlymphe pendant plus de 30 jours",
+        "Ils bloquent les co-transporteurs $NKCC1$ de l'endolymphe et empêchent l'élimination du sodium",
+        "L'activation de la phospholipase A2 détruit de façon irréversible les cellules de la stria vascularis"
+      ],
+      "hint": "Reliez l'inhibition de la synthèse des prostaglandines au débit sanguin dans la cochlée.",
+      "correct_answer": "L'inhibition des cyclooxygénases diminue les prostaglandines vasodilatatrices et augmente les leucotriènes, entraînant une vasoconstriction cochléaire"
+    },
+    {
+      "question": "Un patient insuffisant rénal âgé est traité simultanément par furosémide et gentamicine. Pourquoi cette association majore-t-elle fortement le risque de surdité ?",
+      "options": [
+        "La gentamicine empêche l'action diurétique du furosémide sur la branche descendante de l'anse de Henlé",
+        "Le furosémide transforme la gentamicine en un dérivé salicylé toxique dans le rein",
+        "L'insuffisance rénale protège normalement contre l'ototoxicité en accélérant l'excrétion biliaire",
+        "Le furosémide bloque les co-transporteurs $NKCC1/NKCC2$ de l'oreille interne et réduit la fonction barrière de l'endothélium, facilitant le passage de la gentamicine"
+      ],
+      "hint": "Pensez à l'effet du diurétique de l'anse sur la perméabilité vasculaire de l'oreille interne.",
+      "correct_answer": "Le furosémide bloque les co-transporteurs $NKCC1/NKCC2$ de l'oreille interne et réduit la fonction barrière de l'endothélium, facilitant le passage de la gentamicine"
+    },
+    {
+      "question": "Outre les antibiotiques, les AINS et le furosémide, quelles autres classes médicamenteuses sont reconnues comme potentiellement ototoxiques ?",
+      "options": [
+        "Les benzodiazépines de longue durée d'action et les contraceptifs œstroprogestatifs",
+        "Les agonistes de la GnRH et les anticholinergiques atropiniques",
+        "Les antihistaminiques $H_2$ et les antipsychotiques de 2e génération",
+        "Les anticancéreux de type sels de platine (cisplatine) et certains antipaludéens (méfloquine)"
+      ],
+      "hint": "Recherchez une classe utilisée en oncologie et une autre contre le paludisme.",
+      "correct_answer": "Les anticancéreux de type sels de platine (cisplatine) et certains antipaludéens (méfloquine)"
+    },
+    {
+      "question": "Lors d'une administration orale, un médicament présente une fraction résorbée $F_{Res} = 50\\%$ dans la veine porte et subit un effet de premier passage hépatique $F_{EPP} = 25\\%$. Quelle est sa biodisponibilité $F$ dans la circulation générale ?",
+      "options": [
+        "$12,5\\%$",
+        "$37,5\\%$",
+        "$75\\%$",
+        "$25\\%$"
+      ],
+      "hint": "Appliquez la formule $F = F_{Res} \\times (1 - F_{EPP})$.",
+      "correct_answer": "$37,5\\%$"
+    },
+    {
+      "question": "Concernant la liaison aux protéines plasmatiques (LPP), quelles sont les propriétés exactes de la fraction libre ($f_u$) d'un médicament ?",
+      "options": [
+        "Elle reste piégée dans le compartiment sanguin et sert uniquement de réservoir inactif",
+        "Elle ne peut pas traverser la membrane glomérulaire lors de la filtration rénale",
+        "Elle dépend exclusivement de la clairance hépatique et jamais des caractéristiques physico-chimiques",
+        "Elle est la seule fraction pharmacologiquement active, diffusible dans les tissus et éliminable"
+      ],
+      "hint": "Distinguez le rôle de réservoir de la forme liée du rôle dynamique de la forme non liée.",
+      "correct_answer": "Elle est la seule fraction pharmacologiquement active, diffusible dans les tissus et éliminable"
+    },
+    {
+      "question": "On administre $500\\text{ mg}$ d'un médicament par voie intraveineuse et on mesure une concentration sanguine de $10\\text{ mg/L}$. Quel est son volume de distribution ($V_d$) et que traduit cette valeur ?",
+      "options": [
+        "$V_d = 0,02\\text{ L}$, ce qui traduit une élimination rénale immédiate avant toute distribution",
+        "$V_d = 5000\\text{ L}$, ce qui mesure le volume réel d'eau corporelle totale du patient",
+        "$V_d = 5\\text{ L}$, ce qui indique que le médicament reste confiné dans le sang sans diffuser",
+        "$V_d = 50\\text{ L}$, ce qui indique que le médicament diffuse largement dans les tissus au-delà du secteur sanguin"
+      ],
+      "hint": "Calculez le rapport $\\text{Dose} / [C_{\\text{sang}}]$ et comparez le résultat au volume sanguin physiologique ($5\\text{ L}$).",
+      "correct_answer": "$V_d = 50\\text{ L}$, ce qui indique que le médicament diffuse largement dans les tissus au-delà du secteur sanguin"
+    },
+    {
+      "question": "Quel est l'objectif principal du métabolisme hépatique des médicaments au cours de la phase ADME ?",
+      "options": [
+        "Assurer que chaque médicament subisse obligatoirement une phase 1 puis une phase 2 sans exception",
+        "Garantir que tous les métabolites produits deviennent pharmacologiquement inactifs",
+        "Rendre systématiquement tous les médicaments plus liposolubles pour augmenter leur volume de distribution",
+        "Transformer une molécule liposoluble en un métabolite plus hydrosoluble afin de faciliter son excrétion"
+      ],
+      "hint": "Pensez au lien entre la solubilité d'une molécule et sa capacité à être éliminée dans les urines.",
+      "correct_answer": "Transformer une molécule liposoluble en un métabolite plus hydrosoluble afin de faciliter son excrétion"
+    },
+    {
+      "question": "Dans le métabolisme hépatique, comment se distinguent les réactions de phase 1 et de phase 2, et quelle enzyme joue un rôle majeur ?",
+      "options": [
+        "La phase 1 correspond à une conjugaison glucuronique et la phase 2 à une oxydation par la P-gp",
+        "La phase 1 est une fonctionnalisation (oxydation, hydrolyse...) et la phase 2 une conjugaison (fixation d'un sucre « -ose »), avec un rôle majeur du CYP450 isoforme 3A4",
+        "Les réactions de phase 2 se déroulent exclusivement dans le lumen intestinal avant toute résorption",
+        "Le CYP450 3A4 est insensible aux phénomènes d'induction ou d'inhibition enzymatique"
+      ],
+      "hint": "Associez « fonctionnalisation » et « conjugaison » à l'ordre chronologique des phases.",
+      "correct_answer": "La phase 1 est une fonctionnalisation (oxydation, hydrolyse...) et la phase 2 une conjugaison (fixation d'un sucre « -ose »), avec un rôle majeur du CYP450 isoforme 3A4"
+    },
+    {
+      "question": "Concernant les voies d'excrétion et les mécanismes rénaux d'un médicament, quelle proposition est exacte ?",
+      "options": [
+        "La filtration glomérulaire élimine préférentiellement la fraction liée aux protéines de haut poids moléculaire ($> 60\\,000\\text{ Da}$)",
+        "La clairance totale d'un médicament est toujours égale à la clairance de la créatinine",
+        "L'excrétion rénale se fait surtout sous forme inchangée (filtration de $f_u$ de $PM < 60\\,000\\text{ Da}$ et réabsorption/sécrétion actives), tandis que l'excrétion biliaire élimine surtout des métabolites conjugués",
+        "La réabsorption et la sécrétion tubulaires s'effectuent exclusivement par diffusion passive"
+      ],
+      "hint": "Vérifiez les critères de taille et de liaison protéique pour la filtration glomérulaire, ainsi que la nature des formes éliminées par le rein et la bile.",
+      "correct_answer": "L'excrétion rénale se fait surtout sous forme inchangée (filtration de $f_u$ de $PM < 60\\,000\\text{ Da}$ et réabsorption/sécrétion actives), tandis que l'excrétion biliaire élimine surtout des métabolites conjugués"
+    },
+    {
+      "question": "Comment définit-on respectivement la clairance (CL) et la demi-vie ($t_{1/2}$) d'un médicament ?",
+      "options": [
+        "La demi-vie correspond au temps nécessaire pour multiplier par 2 la liaison aux protéines plasmatiques",
+        "La clairance mesure uniquement la fraction résorbée dans la veine porte avant le passage hépatique",
+        "La clairance est le volume de sang épuré d'une substance par unité de temps, et la demi-vie est le temps nécessaire pour diviser par 2 la concentration sanguine",
+        "La clairance est le temps nécessaire pour éliminer $50\\%$ de la dose, et la demi-vie est le volume sanguin total"
+      ],
+      "hint": "Rappelez-vous les unités : un débit ($ ext{L/h}$) pour l'un, une durée pour l'autre.",
+      "correct_answer": "La clairance est le volume de sang épuré d'une substance par unité de temps, et la demi-vie est le temps nécessaire pour diviser par 2 la concentration sanguine"
+    },
+    {
+      "question": "Selon la théorie de l'occupation des récepteurs en pharmacodynamie, que représentent l'$E_{\\max}$ et la $CE_{50}$ sur une courbe sigmoïde concentration-effet ?",
+      "options": [
+        "Plus la $CE_{50}$ est élevée, plus le médicament est puissant à faible dose",
+        "L'$E_{\\max}$ mesure la puissance du médicament et la $CE_{50}$ mesure sa biodisponibilité orale",
+        "L'$E_{\\max}$ mesure l'efficacité (effet maximal lorsque tous les récepteurs sont occupés) et la $CE_{50}$ mesure la puissance (concentration donnant $50\\%$ de l'$E_{\\max}$)",
+        "La courbe de l'effet en fonction du logarithme de la concentration est strictement linéaire de zéro à l'infini"
+      ],
+      "hint": "Distinguez le plafond de la courbe (efficacité) de sa position sur l'axe horizontal (puissance).",
+      "correct_answer": "L'$E_{\\max}$ mesure l'efficacité (effet maximal lorsque tous les récepteurs sont occupés) et la $CE_{50}$ mesure la puissance (concentration donnant $50\\%$ de l'$E_{\\max}$)"
+    },
+    {
+      "question": "Quel est l'impact d'un antagoniste compétitif par rapport à un antagoniste non compétitif sur la courbe concentration-effet d'un agoniste ?",
+      "options": [
+        "L'antagoniste non compétitif augmente la puissance de l'agoniste en réduisant sa $CE_{50}$",
+        "Les deux types d'antagonistes sont toujours surmontables en augmentant suffisamment la concentration d'agoniste",
+        "L'antagoniste compétitif diminue l'$E_{\\max}$ de manière irréversible en se liant à un site allostérique différent",
+        "L'antagoniste compétitif diminue la puissance de l'agoniste ($CE_{50} \\nearrow$) de façon surmontable, alors que le non compétitif diminue à la fois la puissance ($CE_{50} \\nearrow$) et l'efficacité ($E_{\\max} \\searrow$) de façon non surmontable"
+      ],
+      "hint": "Comparez le site de fixation de chaque antagoniste et la possibilité ou non de restaurer l'$E_{\\max}$ en ajoutant de l'agoniste.",
+      "correct_answer": "L'antagoniste compétitif diminue la puissance de l'agoniste ($CE_{50} \\nearrow$) de façon surmontable, alors que le non compétitif diminue à la fois la puissance ($CE_{50} \\nearrow$) et l'efficacité ($E_{\\max} \\searrow$) de façon non surmontable"
+    },
+    {
+      "question": "Comment interpréter un « index thérapeutique étroit » pour un médicament donné ?",
+      "options": [
+        "La concentration toxique est au moins cent fois supérieure à la concentration efficace",
+        "Le médicament est totalement dépourvu d'effets indésirables quelle que soit la dose administrée",
+        "Les interactions pharmacocinétiques ont moins d'importance clinique que pour les médicaments à index large",
+        "Les courbes d'effet thérapeutique et d'effets indésirables sont proches, laissant un faible intervalle entre la concentration efficace et la concentration toxique"
+      ],
+      "hint": "Visualisez la distance entre la courbe d'effet thérapeutique et la courbe d'effet indésirable.",
+      "correct_answer": "Les courbes d'effet thérapeutique et d'effets indésirables sont proches, laissant un faible intervalle entre la concentration efficace et la concentration toxique"
+    },
+    {
+      "question": "Parmi les trois grands types d'interactions médicamenteuses, qu'est-ce qui caractérise une interaction pharmacodynamique ?",
+      "options": [
+        "L'activité d'un médicament amplifie ou s'oppose aux effets d'un autre médicament sans que sa pharmacocinétique (PK) soit modifiée",
+        "Un médicament inhibe le CYP3A4 hépatique et augmente ainsi la concentration sanguine d'un autre médicament",
+        "Un médicament bloque la pompe d'efflux P-gp intestinale pour augmenter la biodisponibilité d'un autre",
+        "Deux médicaments précipitent ensemble dans une même seringue avant l'injection"
+      ],
+      "hint": "Distinguez ce qui modifie le devenir du médicament dans l'organisme (PK) de ce qui modifie son action sur les cibles (PD).",
+      "correct_answer": "L'activité d'un médicament amplifie ou s'oppose aux effets d'un autre médicament sans que sa pharmacocinétique (PK) soit modifiée"
+    },
+    {
+      "question": "Pourquoi un même neurotransmetteur comme l'acétylcholine peut-il ralentir le cœur, augmenter la salivation et contracter un muscle squelettique ?",
+      "options": [
+        "Parce que chaque médicament ne peut jamais interagir avec des récepteurs collatéraux",
+        "Parce que l'acétylcholine se transforme en noradrénaline au niveau cardiaque",
+        "Parce que la fixation d'un agoniste sur n'importe quel récepteur est toujours excitatrice",
+        "Parce qu'un neurotransmetteur produit des effets différents selon le type de récepteur ($M_2$, $M_3$ ou nicotinique) et le tissu cible"
+      ],
+      "hint": "Rappelez-vous la règle : « 1 neurotransmetteur = multiples effets ».",
+      "correct_answer": "Parce qu'un neurotransmetteur produit des effets différents selon le type de récepteur ($M_2$, $M_3$ ou nicotinique) et le tissu cible"
+    },
+    {
+      "question": "Un médicament entraîne une diminution de la fréquence cardiaque, une augmentation de la salivation et une augmentation de la motricité digestive. Quel système et quel type d'action sont en jeu ?",
+      "options": [
+        "Une stimulation (effet agoniste) du système orthosympathique",
+        "Une stimulation (effet agoniste) du système parasympathique",
+        "Un blocage (effet antagoniste) des récepteurs muscariniques $M_2$ et $M_3$",
+        "Une stimulation sélective des récepteurs adrénergiques $\\beta_2$"
+      ],
+      "hint": "Identifiez la branche du système nerveux autonome associée au repos et à la digestion.",
+      "correct_answer": "Une stimulation (effet agoniste) du système parasympathique"
+    },
+    {
+      "question": "Quel est le rôle des récepteurs histaminergiques $H_1$ et $H_2$, et pourquoi certains antihistaminiques $H_1$ de 1re génération provoquent-ils une sécheresse buccale et une somnolence ?",
+      "options": [
+        "$H_1$ stimule la sécrétion acide gastrique et $H_2$ provoque le prurit et l'œdème allergique",
+        "Les anti-$H_1$ de 1re génération stimulent les récepteurs muscariniques $M_3$ en périphérie",
+        "$H_1$ intervient dans les réactions allergiques et la veille/sommeil, $H_2$ dans l'acidité gastrique ; les anti-$H_1$ de 1re génération manquent de spécificité et bloquent aussi les récepteurs muscariniques",
+        "La somnolence résulte d'une activation des récepteurs $\\alpha_1$ centraux par l'histamine"
+      ],
+      "hint": "Pensez à la notion de « manque de spécificité » sur des récepteurs collatéraux.",
+      "correct_answer": "$H_1$ intervient dans les réactions allergiques et la veille/sommeil, $H_2$ dans l'acidité gastrique ; les anti-$H_1$ de 1re génération manquent de spécificité et bloquent aussi les récepteurs muscariniques"
+    },
+    {
+      "question": "Quel sous-type de récepteur sérotoninergique est spécifiquement impliqué dans la transmission des signaux de nausées et de vomissements ?",
+      "options": [
+        "Le récepteur $M_2$",
+        "Le récepteur $5\\text{-HT}_3$",
+        "Le récepteur $5\\text{-HT}_{2A}$",
+        "Le récepteur $H_2$"
+      ],
+      "hint": "Cherchez le sous-type de récepteur 5-HT numéroté 3.",
+      "correct_answer": "Le récepteur $5\\text{-HT}_3$"
+    },
+    {
+      "question": "Parmi les cinq récepteurs dopaminergiques ($D_1$ à $D_5$), lesquels sont excitateurs (augmentent l'AMPc) et lesquels sont inhibiteurs (réduisent l'AMPc) ?",
+      "options": [
+        "$D_1$, $D_2$ et $D_3$ sont excitateurs, tandis que $D_4$ et $D_5$ sont inhibiteurs",
+        "Tous les récepteurs dopaminergiques de $D_1$ à $D_5$ sont exclusivement inhibiteurs",
+        "Seul le récepteur $D_2$ est inhibiteur, les quatre autres étant excitateurs",
+        "$D_1$ et $D_5$ sont excitateurs (augmentent l'AMPc), tandis que $D_2$, $D_3$ et $D_4$ sont inhibiteurs (réduisent l'AMPc)"
+      ],
+      "hint": "Regroupez les récepteurs 1 et 5 d'un côté, et 2, 3 et 4 de l'autre.",
+      "correct_answer": "$D_1$ et $D_5$ sont excitateurs (augmentent l'AMPc), tandis que $D_2$, $D_3$ et $D_4$ sont inhibiteurs (réduisent l'AMPc)"
+    },
+    {
+      "question": "Un médicament stimule les récepteurs adrénergiques $\\alpha_1$ de l'œil et $\\beta_2$ des bronches, tout en freinant la motricité intestinale. À quelle division du système nerveux autonome ces effets correspondent-ils ?",
+      "options": [
+        "Au système dopaminergique tubéro-infundibulaire",
+        "Au système nerveux orthosympathique",
+        "Au système histaminergique périphérique",
+        "Au système nerveux parasympathique"
+      ],
+      "hint": "Identifiez le système qui prépare l'organisme à l'action (« fuite ou combat »).",
+      "correct_answer": "Au système nerveux orthosympathique"
+    }
+  ]
+}

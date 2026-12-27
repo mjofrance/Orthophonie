@@ -434,6 +434,21 @@
       "name": "Pharmacologie",
       "items": [
         {
+          "title": "CFUO 2ème année - UE 2.7 Pharmacologie (Janvier 2021)",
+          "href": "./data/Pharmacologie/Pharmacologie-QCM-Royal.json",
+          "type": "quiz"
+        },
+        {
+          "title": "Pharmacologie Quiz-1-2",
+          "href": "./data/Pharmacologie/Pharmacologie-Quiz-1-2.json",
+          "type": "quiz"
+        },
+        {
+          "title": "Pharmacologie Quiz-1-2",
+          "href": "./data/Pharmacologie/Pharmacologie-Quiz-2-2.json",
+          "type": "quiz"
+        },
+        {
           "title": "Pharmacologie-Flashcards 1/2",
           "href": "./data/Pharmacologie/Pharmacologie-Flashcards-1-2.json",
           "type": "flashcards"
