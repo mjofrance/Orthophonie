@@ -23,10 +23,18 @@ document.addEventListener('DOMContentLoaded', async () => {
     let score = 0;
     let answered = false;
 
+    function normalizeCorrectAnswers(correctAnswer) {
+      if (Array.isArray(correctAnswer)) return correctAnswer.map(answer => String(answer).trim());
+      if (typeof correctAnswer !== 'string') return [];
+      const answers = correctAnswer.split(/\s*;\s*/).map(answer => answer.trim()).filter(Boolean);
+      return answers.length > 1 ? answers : [correctAnswer.trim()];
+    }
+
     function renderQuestion() {
       answered = false;
       const question = quiz.questions[index];
-      const multipleAnswers = Array.isArray(question.correct_answer);
+      const correctAnswers = normalizeCorrectAnswers(question.correct_answer);
+      const multipleAnswers = correctAnswers.length > 1;
       content.innerHTML = `
         <div class="generic-progress">Question ${index + 1} / ${quiz.questions.length}</div>
         <div class="progress-track" aria-hidden="true"><div class="progress-bar" style="width:${Math.round(index / quiz.questions.length * 100)}%"></div></div>
@@ -77,7 +85,6 @@ document.addEventListener('DOMContentLoaded', async () => {
       content.querySelector('#validate-button').addEventListener('click', () => {
         if (selected.length === 0 || answered) return;
         answered = true;
-        const correctAnswers = multipleAnswers ? question.correct_answer : [question.correct_answer];
         const chosenAnswers = selected.map(option => option.textContent);
         const isCorrect = multipleAnswers
           ? chosenAnswers.length === correctAnswers.length && chosenAnswers.every(answer => correctAnswers.includes(answer))
