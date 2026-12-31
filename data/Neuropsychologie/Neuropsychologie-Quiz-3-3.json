@@ -162,7 +162,11 @@
         "Le neurofeedback, qui permet au patient d'apprendre à contrôler son activité cérébrale grâce à un retour en temps réel."
       ],
       "hint": "Vérifiez si chaque outil technologique est décrit selon sa fonction réelle sans exagération de son autonomie.",
-      "correct_answer": "La stimulation transcrânienne (tDCS, TMS), qui module de façon non invasive l'excitabilité corticale pour potentialiser la rééducation."
+      "correct_answer": [
+        "La stimulation transcrânienne (tDCS, TMS), qui module de façon non invasive l'excitabilité corticale pour potentialiser la rééducation.",
+        "La réalité virtuelle, qui offre des environnements immersifs pour une pratique intensive en contexte écologique contrôlé.",
+        "Le neurofeedback, qui permet au patient d'apprendre à contrôler son activité cérébrale grâce à un retour en temps réel."
+      ]
     },
     {
       "question": "Un centre d'accueil de jour organise des ateliers hebdomadaires en petit groupe pour des personnes âgées présentant des troubles cognitifs légers, centrés sur le plaisir, les capacités préservées et les échanges sociaux, sans protocole d'entraînement intensif. De quelle modalité d'intervention s'agit-il ?",

@@ -77,7 +77,10 @@
         "L'approche quantitative présente l'avantage d'être objective, mais elle reste par nature restrictive."
       ],
       "hint": "Comparez le couple « exhaustif mais subjectif » avec le couple « objectif mais restrictif ».",
-      "correct_answer": "L'approche qualitative permet d'appréhender la personne dans sa globalité avec des données difficilement quantifiables."
+      "correct_answer": [
+        "L'approche qualitative permet d'appréhender la personne dans sa globalité avec des données difficilement quantifiables.",
+        "L'approche quantitative présente l'avantage d'être objective, mais elle reste par nature restrictive."
+      ]
     },
     {
       "question": "Pendant la passation d'une épreuve chronométrée de cubes, un patient semble découragé. Par empathie, le psychologue lui dit « C'est très bien, continuez comme ça, vous y êtes presque ! » et lui accorde dix secondes supplémentaires. Quelle règle fondamentale vient-il d'enfreindre ?",
@@ -154,7 +157,10 @@
         "Il est recommandé de recueillir si possible plusieurs avis différents auprès de l'entourage."
       ],
       "hint": "Pensez aux situations où le patient ne peut pas rendre compte de son état de manière fiable, et à la façon de sécuriser le regard d'un tiers.",
-      "correct_answer": "L'hétéro-évaluation est adaptée aux patients déments ou qui nient leurs troubles, chez qui l'auto-évaluation manque d'objectivité."
+      "correct_answer": [
+        "L'hétéro-évaluation est adaptée aux patients déments ou qui nient leurs troubles, chez qui l'auto-évaluation manque d'objectivité.",
+        "Il est recommandé de recueillir si possible plusieurs avis différents auprès de l'entourage."
+      ]
     },
     {
       "question": "Une équipe spécialisée reçoit un jeune enfant sans langage oral pour une suspicion de trouble du spectre de l'autisme. Elle utilise du matériel ludique précis (poupées, bulles, jouets) dans un cadre codifié pour observer ses réactions sociales. À quel type de test ce dispositif correspond-il ?",
@@ -286,7 +292,10 @@
         "Obtenir le consentement éclairé du patient et garantir la confidentialité ainsi que la sécurité de ses données."
       ],
       "hint": "Appuyez-vous sur les principes éthiques liés au respect du patient, à la rigueur scientifique et à la gestion des données.",
-      "correct_answer": "Agir en se fondant sur des preuves scientifiques actuelles et dans les limites de ses compétences."
+      "correct_answer": [
+        "Agir en se fondant sur des preuves scientifiques actuelles et dans les limites de ses compétences.",
+        "Obtenir le consentement éclairé du patient et garantir la confidentialité ainsi que la sécurité de ses données."
+      ]
     }
   ]
 }

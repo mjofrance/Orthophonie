@@ -93,7 +93,9 @@ document.addEventListener('DOMContentLoaded', async () => {
 
         content.querySelectorAll('.option').forEach(option => {
           option.disabled = true;
-          if (correctAnswers.includes(option.textContent)) option.classList.add('correct');
+          option.classList.remove('selected', 'incorrect');
+          option.setAttribute('aria-checked', 'false');
+          if (correctAnswers.includes(option.textContent.trim())) option.classList.add('correct');
           else if (selected.includes(option)) option.classList.add('incorrect');
         });
 

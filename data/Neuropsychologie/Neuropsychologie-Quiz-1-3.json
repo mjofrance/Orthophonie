@@ -60,6 +60,7 @@
       "hint": "Considérez la courbe d'apprentissage, la sensibilité aux indices et le taux d'intrusions.",
       "correct_answer": [
         "Une très faible amélioration des performances lors de la présentation d'indiçages.",
+        "Une courbe d'apprentissage en plateau et un rappel différé très déficitaire.",
         "La présence fréquente d'intrusions lors des épreuves de rappel."
       ]
     },
@@ -317,11 +318,7 @@
         "La voie d'assemblage phonologique exclusivement."
       ],
       "hint": "Réfléchissez à l'impact des états internes de l'individu lors d'une tâche difficile.",
-      "correct_answer": [
-        "L'effort mental déployé et les émotions ressenties par le sujet.",
-        "Le nombre exact de neurones situés dans le lobe occipital.",
-        "La voie d'assemblage phonologique exclusivement."
-      ]
+      "correct_answer": "L'effort mental déployé et les émotions ressenties par le sujet."
     }
   ]
 }

@@ -11,11 +11,7 @@
         "L'œstrogène et la progestérone"
       ],
       "hint": "Pensez aux hormones hypophysaires antérieures et postérieures impliquées dans la lactation.",
-      "correct_answer": [
-        "Le cortisol et l'adrénaline",
-        "La FSH et la LH",
-        "L'œstrogène et la progestérone"
-      ]
+      "correct_answer": "La prolactine et l'ocytocine"
     },
     {
       "question": "De la naissance au premier mois de vie, quel est le nombre recommandé de tétées efficaces par jour pour assurer une bonne conduite de l'allaitement ?",
@@ -37,7 +33,11 @@
         "Un frein de langue serré"
       ],
       "hint": "Identifiez les facteurs oro-myo-faciaux réduisant l'efficacité de la prise en bouche de l'aréole et la dynamique linguale.",
-      "correct_answer": "Une rétrognathie"
+      "correct_answer": [
+        "Une rétrognathie",
+        "Des claquements de langue fréquents durant la tétée",
+        "Un frein de langue serré"
+      ]
     },
     {
       "question": "Lors de l'examen de la production vocale chez un patient présentant une suspicion d'insuffisance vélaire, quelle épreuve phonétique est préconisée pour démasquer la fuite nasale et les mécanismes compensatoires ?",
@@ -204,8 +204,8 @@
       ],
       "hint": "Sélectionnez les règles d'introduction progressive des saveurs et les modes de présentation admis entre 4 et 6 mois.",
       "correct_answer": [
-        "Débuter la diversification entre 4 et 6 mois de vie",
-        "Introduire un seul légume ou un seul fruit à la fois sur plusieurs jours consécutifs"
+        "Mélanger systématiquement plusieurs fruits et légumes dès le premier jour de diversification",
+        "Proposer soit la voie classique (cuillère/purée), soit la diversification menée par l'enfant (DME/main)"
       ]
     },
     {

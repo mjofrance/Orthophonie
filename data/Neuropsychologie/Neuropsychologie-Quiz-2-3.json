@@ -495,7 +495,9 @@
         "La recherche de doubles dissociations, les méthodes expérimentales et l'imagerie cérébrale ; réparties sur deux hémisphères divisés en lobes frontal, pariétal, temporal et occipital"
       ],
       "hint": "Rappelez-vous les 4 grands lobes visibles en vue latérale du cerveau et les 3 outils méthodologiques cités en conclusion de l'introduction à la neuropsychologie.",
-      "correct_answer": "La recherche de doubles dissociations, les méthodes expérimentales et l'imagerie cérébrale ; réparties sur deux hémisphères divisés en lobes frontal, pariétal, temporal et occipital"
+      "correct_answer": [
+        "La recherche de doubles dissociations, les méthodes expérimentales et l'imagerie cérébrale ; réparties sur deux hémisphères divisés en lobes frontal, pariétal, temporal et occipital"
+      ]
     }
   ]
 }
